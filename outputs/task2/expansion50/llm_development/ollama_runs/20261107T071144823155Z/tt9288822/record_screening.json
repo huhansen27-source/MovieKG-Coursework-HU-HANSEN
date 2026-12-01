@@ -1,0 +1,61 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "identity_needs_review",
+      "reasons": [
+        "novel_type_title_or_author_not_aligned"
+      ]
+    },
+    {
+      "document_id": "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "source_guarded",
+      "reasons": [
+        "development_stage_identity_requires_review"
+      ]
+    }
+  ],
+  "invalid_entities": 0,
+  "invalid_relations": 0,
+  "raw_relations": 2,
+  "raw_supported_relations": 2,
+  "relation_outcomes": {
+    "identity_needs_review": 1,
+    "source_guarded": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

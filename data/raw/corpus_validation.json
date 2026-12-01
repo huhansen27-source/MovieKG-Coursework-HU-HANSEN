@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-10-23T20:41:25.072278+00:00",
+  "database": "task1-rebuild-check",
+  "document_count": 5,
+  "movie_identity_checks_passed": true,
+  "checks": [
+    {
+      "movie_id": "tt1160419",
+      "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+      "word_count": 18,
+      "checksum_passed": true,
+      "span_boundaries_passed": true,
+      "metadata_consistent": true,
+      "adaptation_wording_present": true,
+      "split": "development"
+    },
+    {
+      "movie_id": "tt15239678",
+      "document_id": "doc:sha256:71343eda3e08b3c7aeac3cd979eed32727c8a22156bf70566a64e28f42c951cd",
+      "word_count": 19,
+      "checksum_passed": true,
+      "span_boundaries_passed": true,
+      "metadata_consistent": true,
+      "adaptation_wording_present": true,
+      "split": "development"
+    },
+    {
+      "movie_id": "tt6571548",
+      "document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+      "word_count": 10,
+      "checksum_passed": true,
+      "span_boundaries_passed": true,
+      "metadata_consistent": true,
+      "adaptation_wording_present": true,
+      "split": "development"
+    },
+    {
+      "movie_id": "tt7846844",
+      "document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+      "word_count": 24,
+      "checksum_passed": true,
+      "span_boundaries_passed": true,
+      "metadata_consistent": true,
+      "adaptation_wording_present": true,
+      "split": "development"
+    },
+    {
+      "movie_id": "tt14138650",
+      "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+      "word_count": 22,
+      "checksum_passed": true,
+      "span_boundaries_passed": true,
+      "metadata_consistent": true,
+      "adaptation_wording_present": true,
+      "split": "development"
+    }
+  ],
+  "graph_state": {
+    "Work": 0,
+    "BASED_ON": 0
+  },
+  "limitations": "Local integrity, adaptation-wording and graph-identity checks only. Source passages were inspected separately; this script does not refetch or prove web authenticity, grant a license, produce extraction results or create human gold labels.",
+  "passed": true
+}

@@ -1,0 +1,208 @@
+[
+  {
+    "document_id": "doc:sha256:814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88",
+    "movie_id": "tt13186604",
+    "movie_title": "Uglies",
+    "movie_year": 2024,
+    "title": "Uglies (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Uglies_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Uglies+%28film%29&oldid=1374013872",
+    "source_revision_id": "1374013872",
+    "retrieved_at_utc": "2026-11-07T08:47:29.547433+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Uglies is a 2024 American science fiction drama film directed by McG and written by Jacob Forman, Vanessa Taylor, and Whit Anderson. Based on the novel of the same name by Scott Westerfeld, the plot centers around a future post-apocalyptic dystopian society in which people are considered \"ugly\" until they become \"pretty\" by enduring extensive cosmetic surgery at the age of 16. The film stars Joey King, Keith Powers, Chase Stokes, Brianne Tju, Jan Luis Castellanos, Charmin Lee, and Laverne Cox. Uglies was released by Netflix on September 13, 2024, and received negative reviews from critics.\n",
+    "text_sha256": "814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt13186604_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 596
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "science fiction drama film",
+        "target_url": "https://en.wikipedia.org/wiki/Science_fiction_drama_film",
+        "observed_target_title": "Science fiction drama film"
+      },
+      {
+        "anchor_text": "McG",
+        "target_url": "https://en.wikipedia.org/wiki/McG",
+        "observed_target_title": "McG"
+      },
+      {
+        "anchor_text": "Vanessa Taylor",
+        "target_url": "https://en.wikipedia.org/wiki/Vanessa_Taylor",
+        "observed_target_title": "Vanessa Taylor"
+      },
+      {
+        "anchor_text": "novel of the same name",
+        "target_url": "https://en.wikipedia.org/wiki/Uglies",
+        "observed_target_title": "Uglies"
+      },
+      {
+        "anchor_text": "Scott Westerfeld",
+        "target_url": "https://en.wikipedia.org/wiki/Scott_Westerfeld",
+        "observed_target_title": "Scott Westerfeld"
+      },
+      {
+        "anchor_text": "dystopian society",
+        "target_url": "https://en.wikipedia.org/wiki/Dystopian_novel",
+        "observed_target_title": "Dystopian novel"
+      },
+      {
+        "anchor_text": "cosmetic surgery",
+        "target_url": "https://en.wikipedia.org/wiki/Cosmetic_surgery",
+        "observed_target_title": "Cosmetic surgery"
+      },
+      {
+        "anchor_text": "Joey King",
+        "target_url": "https://en.wikipedia.org/wiki/Joey_King",
+        "observed_target_title": "Joey King"
+      },
+      {
+        "anchor_text": "Keith Powers",
+        "target_url": "https://en.wikipedia.org/wiki/Keith_Powers",
+        "observed_target_title": "Keith Powers"
+      },
+      {
+        "anchor_text": "Chase Stokes",
+        "target_url": "https://en.wikipedia.org/wiki/Chase_Stokes",
+        "observed_target_title": "Chase Stokes"
+      },
+      {
+        "anchor_text": "Brianne Tju",
+        "target_url": "https://en.wikipedia.org/wiki/Brianne_Tju",
+        "observed_target_title": "Brianne Tju"
+      },
+      {
+        "anchor_text": "Laverne Cox",
+        "target_url": "https://en.wikipedia.org/wiki/Laverne_Cox",
+        "observed_target_title": "Laverne Cox"
+      },
+      {
+        "anchor_text": "Netflix",
+        "target_url": "https://en.wikipedia.org/wiki/Netflix",
+        "observed_target_title": "Netflix"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt13186604"
+    ],
+    "source_api_response_sha256": "2ea1749629253d348a61d77a1e5048dd578b27c99cd3b2a3f4c64326a79b68cd",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:f43810d64d0e24b604a21e20bc72b2fd5b913c5e3c40bb08788a23c26f509a4c",
+    "movie_id": "tt13186604",
+    "movie_title": "Uglies",
+    "movie_year": 2024,
+    "title": "Uglies (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Uglies_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Uglies+%28film%29&oldid=1374013872",
+    "source_revision_id": "1374013872",
+    "retrieved_at_utc": "2026-11-07T08:47:29.547433+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In the future, the world has fallen into chaos after exhausting all natural resources. To keep humanity alive, scientists first create genetically modified orchids that are a new energy source, and second, a surgical procedure to enhance human beings in both appearance and fitness to prevent prejudice and discrimination. The surgery is performed on \"Uglies\" when they are sixteen before allowing them to go to the city, where celebrations occur among the \"Pretties.\"\n",
+    "text_sha256": "f43810d64d0e24b604a21e20bc72b2fd5b913c5e3c40bb08788a23c26f509a4c",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt13186604_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 1",
+        "local_start": 0,
+        "local_end": 468
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "genetically modified",
+        "target_url": "https://en.wikipedia.org/wiki/Genetically_modified_crops",
+        "observed_target_title": "Genetically modified crops"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt13186604"
+    ],
+    "source_api_response_sha256": "2ea1749629253d348a61d77a1e5048dd578b27c99cd3b2a3f4c64326a79b68cd",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:099ed988b6bb2c61b53ff8e6a323f0c5192386df99b72087232721965a89c990",
+    "movie_id": "tt13186604",
+    "movie_title": "Uglies",
+    "movie_year": 2024,
+    "title": "Uglies (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Uglies_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Uglies+%28film%29&oldid=1374013872",
+    "source_revision_id": "1374013872",
+    "retrieved_at_utc": "2026-11-07T08:47:29.547433+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In 2006, a feature film adaptation of Uglies was announced to be in development when 20th Century Fox purchased the film rights to the novel, with John Davis attached as producer. In September 2020, the project re-entered development with Joey King signing on to star in the lead role as Tally Youngblood and serve as executive producer for the film. King signed onto the project, after previously being a fan of the Uglies novels.\n",
+    "text_sha256": "099ed988b6bb2c61b53ff8e6a323f0c5192386df99b72087232721965a89c990",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt13186604_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 11",
+        "local_start": 0,
+        "local_end": 431
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Uglies",
+        "target_url": "https://en.wikipedia.org/wiki/Uglies",
+        "observed_target_title": "Uglies"
+      },
+      {
+        "anchor_text": "20th Century Fox",
+        "target_url": "https://en.wikipedia.org/wiki/20th_Century_Fox",
+        "observed_target_title": "20th Century Fox"
+      },
+      {
+        "anchor_text": "John Davis",
+        "target_url": "https://en.wikipedia.org/wiki/John_Davis_(producer)",
+        "observed_target_title": "John Davis (producer)"
+      },
+      {
+        "anchor_text": "Joey King",
+        "target_url": "https://en.wikipedia.org/wiki/Joey_King",
+        "observed_target_title": "Joey King"
+      },
+      {
+        "anchor_text": "Uglies novels",
+        "target_url": "https://en.wikipedia.org/wiki/Uglies_(novel_series)",
+        "observed_target_title": "Uglies (novel series)"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt13186604"
+    ],
+    "source_api_response_sha256": "2ea1749629253d348a61d77a1e5048dd578b27c99cd3b2a3f4c64326a79b68cd",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

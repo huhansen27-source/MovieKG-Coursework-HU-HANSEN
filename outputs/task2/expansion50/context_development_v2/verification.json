@@ -1,0 +1,28 @@
+{
+  "verified_at_utc": "2026-11-06T21:39:12.292844+00:00",
+  "passed": true,
+  "frozen_prediction_artifacts_verified": 28,
+  "uncertain_regressions_protected": true,
+  "run_hashes_valid": true,
+  "exact_replay_recorded": true,
+  "observed_unittest_runs": [
+    {
+      "file": "tests/test_context_extraction_v2.py",
+      "test_cases": 13,
+      "observed_exit_code": 0,
+      "sha256": "5fe55fee95e7c3ec7dad18ff3b1d0b8711947d66dc0548ffffb68a491ad61a5e"
+    },
+    {
+      "file": "tests/test_llm_development_contract.py",
+      "test_cases": 6,
+      "observed_exit_code": 0,
+      "sha256": "e3a6fb5cacd864aa0e315bfbca2e3a47a4c220799066f787cd3f5af4e7919434"
+    }
+  ],
+  "total_observed_tests_passed": 19,
+  "test_evidence": "Observed unittest executions in this session; synthetic tests, not human reference labels.",
+  "llm_requests_prepared": 30,
+  "llm_api_calls": 0,
+  "final_method_freeze_complete": false,
+  "new_evaluation_prose_accessed": false
+}

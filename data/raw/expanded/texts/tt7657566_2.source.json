@@ -1,0 +1,54 @@
+{
+  "document_id": "doc:sha256:95d1c22fc76428a8386f30babbfd6bfadf9241910f5597c21f19bcdd7b10980a",
+  "movie_id": "tt7657566",
+  "movie_title": "Death on the Nile",
+  "movie_year": 2022,
+  "title": "Death on the Nile (2022 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Death_on_the_Nile_(2022_film)",
+  "source_revision_id": "1380145082",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Death+on+the+Nile+%282022+film%29&oldid=1380145082",
+  "retrieved_at_utc": "2026-10-23T21:47:55.696646+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "95d1c22fc76428a8386f30babbfd6bfadf9241910f5597c21f19bcdd7b10980a",
+  "text": "Flashback to Belgium at the Yser Bridge on October 31, 1914, in the front lines of World War I. Hercule Poirot's captain has been given a mission considered certain death for all of his men. Poirot suggests his captain follow a strategy that will accomplish the mission safely. It succeeds, but when his captain steps on a mine, Poirot is caught in the explosion. His fiancée Katherine visits him in the hospital, who reassures him that she still loves him despite his facial injury and that he can grow a moustache to conceal it.\n",
+  "local_text_path": "data/raw/expanded/texts/tt7657566_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 3",
+      "local_start": 0,
+      "local_end": 530
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Yser Bridge",
+      "target_url": "https://en.wikipedia.org/wiki/Yser_Front",
+      "observed_target_title": "Yser Front"
+    },
+    {
+      "anchor_text": "World War I",
+      "target_url": "https://en.wikipedia.org/wiki/World_War_I",
+      "observed_target_title": "World War I"
+    },
+    {
+      "anchor_text": "Hercule Poirot",
+      "target_url": "https://en.wikipedia.org/wiki/Hercule_Poirot",
+      "observed_target_title": "Hercule Poirot"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "7ccc60178f20253f27b953286f0e6d5097d912b4165883257ac904c9077c9dfc",
+  "observed_imdb_ids": [
+    "tt7657566"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

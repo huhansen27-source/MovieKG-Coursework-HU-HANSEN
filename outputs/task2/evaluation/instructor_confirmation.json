@@ -1,0 +1,12 @@
+{
+  "status": "pending",
+  "confirmed_by": null,
+  "confirmed_at": null,
+  "proposed": {
+    "total_films": 25,
+    "development_films": 15,
+    "evaluation_films": 10,
+    "evaluation_passages": 30
+  },
+  "notes": "No instructor confirmation has been received; do not mark this scope approved."
+}

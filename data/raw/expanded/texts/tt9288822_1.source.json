@@ -1,0 +1,154 @@
+{
+  "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+  "movie_id": "tt9288822",
+  "movie_title": "The Wonder",
+  "movie_year": 2022,
+  "title": "The Wonder (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Wonder_(film)",
+  "source_revision_id": "1374005102",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Wonder+%28film%29&oldid=1374005102",
+  "retrieved_at_utc": "2026-10-23T21:32:53.845862+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+  "text": "The Wonder is a 2022 period psychological drama film directed by Sebastián Lelio. Emma Donoghue, Lelio, and Alice Birch wrote the screenplay based on the 2016 novel of the same name by Donoghue. Set shortly after the Great Famine, it follows an English nurse sent to a rural Irish village to observe a young 'fasting girl', who is seemingly able to miraculously survive without eating. Florence Pugh leads an ensemble cast that includes Tom Burke, Niamh Algar, Elaine Cassidy, Dermot Crowley, Brían F. O'Byrne, David Wilmot, Ruth Bradley, Caolán Byrne, Josie Walker, Ciarán Hinds, Toby Jones, and Kíla Lord Cassidy.\n",
+  "local_text_path": "data/raw/expanded/texts/tt9288822_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 615
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "period",
+      "target_url": "https://en.wikipedia.org/wiki/Historical_drama",
+      "observed_target_title": "Historical drama"
+    },
+    {
+      "anchor_text": "psychological drama",
+      "target_url": "https://en.wikipedia.org/wiki/Psychological_drama",
+      "observed_target_title": "Psychological drama"
+    },
+    {
+      "anchor_text": "Sebastián Lelio",
+      "target_url": "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Lelio",
+      "observed_target_title": "Sebastián Lelio"
+    },
+    {
+      "anchor_text": "Emma Donoghue",
+      "target_url": "https://en.wikipedia.org/wiki/Emma_Donoghue",
+      "observed_target_title": "Emma Donoghue"
+    },
+    {
+      "anchor_text": "Alice Birch",
+      "target_url": "https://en.wikipedia.org/wiki/Alice_Birch",
+      "observed_target_title": "Alice Birch"
+    },
+    {
+      "anchor_text": "screenplay",
+      "target_url": "https://en.wikipedia.org/wiki/Screenplay",
+      "observed_target_title": "Screenplay"
+    },
+    {
+      "anchor_text": "2016 novel of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/The_Wonder_(Donoghue_novel)",
+      "observed_target_title": "The Wonder (Donoghue novel)"
+    },
+    {
+      "anchor_text": "Great Famine",
+      "target_url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+      "observed_target_title": "Great Famine (Ireland)"
+    },
+    {
+      "anchor_text": "fasting girl",
+      "target_url": "https://en.wikipedia.org/wiki/Fasting_girl",
+      "observed_target_title": "Fasting girl"
+    },
+    {
+      "anchor_text": "miraculously survive without eating",
+      "target_url": "https://en.wikipedia.org/wiki/Anorexia_mirabilis",
+      "observed_target_title": "Anorexia mirabilis"
+    },
+    {
+      "anchor_text": "Florence Pugh",
+      "target_url": "https://en.wikipedia.org/wiki/Florence_Pugh",
+      "observed_target_title": "Florence Pugh"
+    },
+    {
+      "anchor_text": "ensemble cast",
+      "target_url": "https://en.wikipedia.org/wiki/Ensemble_cast",
+      "observed_target_title": "Ensemble cast"
+    },
+    {
+      "anchor_text": "Tom Burke",
+      "target_url": "https://en.wikipedia.org/wiki/Tom_Burke_(actor)",
+      "observed_target_title": "Tom Burke (actor)"
+    },
+    {
+      "anchor_text": "Niamh Algar",
+      "target_url": "https://en.wikipedia.org/wiki/Niamh_Algar",
+      "observed_target_title": "Niamh Algar"
+    },
+    {
+      "anchor_text": "Elaine Cassidy",
+      "target_url": "https://en.wikipedia.org/wiki/Elaine_Cassidy",
+      "observed_target_title": "Elaine Cassidy"
+    },
+    {
+      "anchor_text": "Dermot Crowley",
+      "target_url": "https://en.wikipedia.org/wiki/Dermot_Crowley",
+      "observed_target_title": "Dermot Crowley"
+    },
+    {
+      "anchor_text": "Brían F. O'Byrne",
+      "target_url": "https://en.wikipedia.org/wiki/Br%C3%ADan_F._O%27Byrne",
+      "observed_target_title": "Brían F. O'Byrne"
+    },
+    {
+      "anchor_text": "David Wilmot",
+      "target_url": "https://en.wikipedia.org/wiki/David_Wilmot_(actor)",
+      "observed_target_title": "David Wilmot (actor)"
+    },
+    {
+      "anchor_text": "Ruth Bradley",
+      "target_url": "https://en.wikipedia.org/wiki/Ruth_Bradley",
+      "observed_target_title": "Ruth Bradley"
+    },
+    {
+      "anchor_text": "Josie Walker",
+      "target_url": "https://en.wikipedia.org/wiki/Josie_Walker",
+      "observed_target_title": "Josie Walker"
+    },
+    {
+      "anchor_text": "Ciarán Hinds",
+      "target_url": "https://en.wikipedia.org/wiki/Ciar%C3%A1n_Hinds",
+      "observed_target_title": "Ciarán Hinds"
+    },
+    {
+      "anchor_text": "Toby Jones",
+      "target_url": "https://en.wikipedia.org/wiki/Toby_Jones",
+      "observed_target_title": "Toby Jones"
+    },
+    {
+      "anchor_text": "Kíla Lord Cassidy",
+      "target_url": "https://en.wikipedia.org/wiki/K%C3%ADla_Lord_Cassidy",
+      "observed_target_title": "Kíla Lord Cassidy"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "6864d8ded8f7ccb1d5452e46d1f990d0bef46e38ff6e96a16fd502af41cb54a2",
+  "observed_imdb_ids": [
+    "tt9288822"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

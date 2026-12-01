@@ -1,0 +1,101 @@
+{
+  "version": "fresh-exact-spans-v1",
+  "development_films": 30,
+  "fresh_evaluation_films": 10,
+  "fresh_documents": 30,
+  "historical_evaluation_excluded": true,
+  "choices": [
+    {
+      "movie_id": "tt10655524",
+      "movie_title": "It Ends with Us",
+      "movie_year": 2024,
+      "wikipedia_page": "It_Ends_with_Us_(film)"
+    },
+    {
+      "movie_id": "tt13186604",
+      "movie_title": "Uglies",
+      "movie_year": 2024,
+      "wikipedia_page": "Uglies_(film)"
+    },
+    {
+      "movie_id": "tt9466114",
+      "movie_title": "The Idea of You",
+      "movie_year": 2024,
+      "wikipedia_page": "The_Idea_of_You_(film)"
+    },
+    {
+      "movie_id": "tt26736843",
+      "movie_title": "The Watchers",
+      "movie_year": 2024,
+      "wikipedia_page": "The_Watchers_(film)"
+    },
+    {
+      "movie_id": "tt10245072",
+      "movie_title": "Salem's Lot",
+      "movie_year": 2024,
+      "wikipedia_page": "'Salem's_Lot_(film)"
+    },
+    {
+      "movie_id": "tt12810074",
+      "movie_title": "Nightbitch",
+      "movie_year": 2024,
+      "wikipedia_page": "Nightbitch_(film)"
+    },
+    {
+      "movie_id": "tt29439114",
+      "movie_title": "The Room Next Door",
+      "movie_year": 2024,
+      "wikipedia_page": "The_Room_Next_Door"
+    },
+    {
+      "movie_id": "tt20194882",
+      "movie_title": "Lonely Planet",
+      "movie_year": 2024,
+      "wikipedia_page": "Lonely_Planet_(film)"
+    },
+    {
+      "movie_id": "tt31434639",
+      "movie_title": "Warfare",
+      "movie_year": 2025,
+      "wikipedia_page": "Warfare_(film)"
+    },
+    {
+      "movie_id": "tt7737800",
+      "movie_title": "Woman of the Hour",
+      "movie_year": 2023,
+      "wikipedia_page": "Woman_of_the_Hour"
+    }
+  ],
+  "model": {
+    "name": "qwen3.5:9b",
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "ollama_version": "0.40.15",
+    "decoding": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 3600,
+      "think": false,
+      "structured_output": true
+    },
+    "provider": "local_ollama",
+    "server_profile": "loopback; flash attention; Q8 KV cache; single parallel request"
+  },
+  "methods": [
+    "baseline",
+    "improved",
+    "context",
+    "qwen",
+    "qwen_rule_screened"
+  ],
+  "selection": "For each pinned article, first eligible lead, plot and production paragraphs. Use the unchanged structural selector fallback when sections are absent. No selection by adaptation cues.",
+  "entity_score": "Exact typed spans: document, Movie or novel Work, inclusive start and exclusive end in Unicode code points.",
+  "text_relation_score": "Exact textual Movie-to-novel Work endpoint spans and BASED_ON direction.",
+  "grounded_relation_score": "Text relation plus correct canonical movie and Work IDs; reference pairs with unresolved IDs are counted separately.",
+  "identity_policy": "Fixed development registries only. Novel identities not in the registry can stay unresolved; no gold-to-prediction linking or evaluation-derived registry additions.",
+  "qwen_policy": "Retain original server response and per-record verbatim grounding. Qwen scores supported novel relations with valid endpoints; screened Qwen additionally requires same-passage contextual rule agreement.",
+  "failure_policy": "Invalid spans are excluded individually and counted. Any failed request/document envelope blocks complete aggregate scoring until the same frozen request is rerun.",
+  "reference_policy": "Blind human review. All documents require sign-off, including explicit negative confirmation. Do not expose any predictions in the annotation packet.",
+  "training_and_tuning": "No new evaluation text, prediction or label may be used to revise these methods. Further changes require a distinct benchmark.",
+  "sampling_limits": "Purposive sample, one publisher, not representative of all movies. Earlier evaluated films are a separate historical comparison."
+}

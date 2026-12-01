@@ -1,0 +1,20 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:ae3091723ec65dcd2ed4e3750cace5bb5916c48532b46ccaec780c3b130b8e8a",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    }
+  ],
+  "invalid_entities": 0,
+  "invalid_relations": 0,
+  "raw_relations": 0,
+  "raw_supported_relations": 0,
+  "relation_outcomes": {},
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

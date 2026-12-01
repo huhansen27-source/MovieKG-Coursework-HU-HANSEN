@@ -1,0 +1,73 @@
+{
+  "movie_id": "tt1312221",
+  "documents": [
+    {
+      "document_id": "doc:sha256:3b39f08e3d6327fb8635ced68cc8faa6aec31edd4b0602b6849ebcae07a456f4",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 124,
+          "end": 154,
+          "text": "the 1818 novel by Mary Shelley",
+          "canonical_title": null,
+          "author": "Mary Shelley",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt1312221",
+          "work_title": "the 1818 novel by Mary Shelley",
+          "work_author": "Mary Shelley",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 115,
+            "end": 154,
+            "text": "based on the 1818 novel by Mary Shelley"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:3b39f08e3d6327fb8635ced68cc8faa6aec31edd4b0602b6849ebcae07a456f4",
+              "start": 115,
+              "end": 154,
+              "text": "based on the 1818 novel by Mary Shelley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:df5fcf0fb8f032982dc43dcc1cdd3abf0233f56c932b289e970bc8646ff0a858",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 45,
+          "end": 57,
+          "text": "Frankenstein",
+          "canonical_title": null,
+          "author": null,
+          "kind": null
+        }
+      ],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:06eaddbcb72d25902523378bc1259b6911e07c178062de6fad84a8c1790d5135",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 12,
+          "text": "Frankenstein",
+          "canonical_title": null,
+          "author": null,
+          "kind": null
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

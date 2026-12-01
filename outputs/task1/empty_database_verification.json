@@ -1,0 +1,115 @@
+{
+  "database": "task1-rebuild-check",
+  "checked_at_utc": "2026-10-23T20:16:23.990026+00:00",
+  "expected_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570
+  },
+  "checks": [
+    {
+      "file": "movies_nodes.csv",
+      "type": "Movie",
+      "csv_rows": 123293,
+      "graph_rows": 123293,
+      "source_checksum_matches": true,
+      "csv_content_sha256": "c134f615bc077c0a19ad74bfc88ff1f8fa8bb319fd96278965fd788c41f9a7dc",
+      "graph_content_sha256": "c134f615bc077c0a19ad74bfc88ff1f8fa8bb319fd96278965fd788c41f9a7dc",
+      "content_matches": true,
+      "counts_match": true
+    },
+    {
+      "file": "persons_nodes.csv",
+      "type": "Person",
+      "csv_rows": 745175,
+      "graph_rows": 745175,
+      "source_checksum_matches": true,
+      "csv_content_sha256": "7862307906642832101072297b56385cbed17d4ff7db0b27eb8f55c73fc771b1",
+      "graph_content_sha256": "7862307906642832101072297b56385cbed17d4ff7db0b27eb8f55c73fc771b1",
+      "content_matches": true,
+      "counts_match": true
+    },
+    {
+      "file": "movie_person_edges.csv",
+      "type": "PARTICIPATED_IN",
+      "csv_rows": 1538570,
+      "graph_rows": 1538570,
+      "source_checksum_matches": true,
+      "csv_content_sha256": "817854f8999649a8c8dfce4145a7149f7f6475e38c358781fdbf49f79f6ac839",
+      "graph_content_sha256": "817854f8999649a8c8dfce4145a7149f7f6475e38c358781fdbf49f79f6ac839",
+      "content_matches": true,
+      "counts_match": true
+    }
+  ],
+  "started_empty": true,
+  "import_counts_match": true,
+  "creation_counters_match": true,
+  "actual_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570
+  },
+  "constraints": [
+    {
+      "name": "movie_tconst",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Movie"
+      ],
+      "properties": [
+        "tconst"
+      ]
+    },
+    {
+      "name": "person_nconst",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Person"
+      ],
+      "properties": [
+        "nconst"
+      ]
+    }
+  ],
+  "unique_imdb_constraints_present": true,
+  "sample_query": [
+    {
+      "movie_id": "tt1160419",
+      "title": "Dune: Part One",
+      "person_id": "nm0000849",
+      "person": "Javier Bardem",
+      "role": "actor"
+    },
+    {
+      "movie_id": "tt1160419",
+      "title": "Dune: Part One",
+      "person_id": "nm0000982",
+      "person": "Josh Brolin",
+      "role": "actor"
+    },
+    {
+      "movie_id": "tt1160419",
+      "title": "Dune: Part One",
+      "person_id": "nm0001745",
+      "person": "Stellan Skarsgård",
+      "role": "actor"
+    },
+    {
+      "movie_id": "tt1160419",
+      "title": "Dune: Part One",
+      "person_id": "nm0001877",
+      "person": "Hans Zimmer",
+      "role": "composer"
+    },
+    {
+      "movie_id": "tt1160419",
+      "title": "Dune: Part One",
+      "person_id": "nm0135847",
+      "person": "Joseph M. Caracciolo Jr.",
+      "role": "producer"
+    }
+  ],
+  "no_extra_nodes_or_relationships": true,
+  "passed": true,
+  "comparison_rules": "Compare every exported property and directed relationship in sorted order; blank optional CSV values and missing properties are equivalent; years are integers."
+}

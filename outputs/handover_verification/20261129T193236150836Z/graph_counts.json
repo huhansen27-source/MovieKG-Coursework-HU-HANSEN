@@ -1,0 +1,25 @@
+{
+  "run_at_utc": "2026-11-29T19:32:36.150836+00:00",
+  "database": "neo4j",
+  "counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24
+  },
+  "based_on_by_status": {
+    "accepted": 25,
+    "withdrawn": 1
+  },
+  "based_on_total": 26,
+  "query_rows": {
+    "q1": 15,
+    "q2": 15,
+    "q3": 9,
+    "q4": 2,
+    "q5": 1,
+    "q4_corpus": 27,
+    "q5_corpus": 1
+  },
+  "q5_work": "Dune"
+}

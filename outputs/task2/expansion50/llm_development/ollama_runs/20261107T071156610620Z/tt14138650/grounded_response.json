@@ -1,0 +1,142 @@
+{
+  "movie_id": "tt14138650",
+  "documents": [
+    {
+      "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 17,
+          "text": "The Pale Blue Eye",
+          "canonical_title": "The Pale Blue Eye",
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 89,
+          "end": 119,
+          "text": "the 2006 novel by Louis Bayard",
+          "canonical_title": null,
+          "author": "Louis Bayard",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt14138650",
+          "work_title": null,
+          "work_author": "Louis Bayard",
+          "work_kind": "novel",
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 76,
+            "end": 120,
+            "text": "adapted from the 2006 novel by Louis Bayard."
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+              "start": 76,
+              "end": 120,
+              "text": "adapted from the 2006 novel by Louis Bayard."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 17,
+          "text": "The Pale Blue Eye",
+          "canonical_title": "The Pale Blue Eye",
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 124,
+          "end": 154,
+          "text": "the 2006 novel by Louis Bayard",
+          "canonical_title": null,
+          "author": "Louis Bayard",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt14138650",
+          "work_title": null,
+          "work_author": "Louis Bayard",
+          "work_kind": "novel",
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 111,
+            "end": 155,
+            "text": "adapted from the 2006 novel by Louis Bayard."
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326",
+              "start": 111,
+              "end": 155,
+              "text": "adapted from the 2006 novel by Louis Bayard."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:b86a9c4ff56956cd7555786aebfe65415d2d99a26a5dbc245a1b509152d6422a",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:bfa2950a2485d385f2e372d3739ca27a042065b410998fe5385542249fa90d6b",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 69,
+          "end": 106,
+          "text": "Louis Bayard's novel of the same name",
+          "canonical_title": null,
+          "author": "Louis Bayard",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "uncertain",
+          "subject_movie_id": null,
+          "work_title": null,
+          "work_author": "Louis Bayard",
+          "work_kind": "novel",
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 55,
+            "end": 106,
+            "text": "adaptation of Louis Bayard's novel of the same name"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:bfa2950a2485d385f2e372d3739ca27a042065b410998fe5385542249fa90d6b",
+              "start": 55,
+              "end": 106,
+              "text": "adaptation of Louis Bayard's novel of the same name"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

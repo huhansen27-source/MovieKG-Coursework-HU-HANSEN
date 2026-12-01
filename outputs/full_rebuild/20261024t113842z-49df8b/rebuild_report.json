@@ -1,0 +1,21 @@
+{
+  "status": "interrupted_by_automatic_review",
+  "started_at_utc": "2026-10-24T11:38:42.586288+00:00",
+  "database": "moviekg-full-20261024t113842z-49df8b",
+  "run_directory": "outputs/full_rebuild/20261024t113842z-49df8b",
+  "source_database": "neo4j",
+  "original_database_preserved": true,
+  "new_model_calls": 0,
+  "external_data_downloads": 0,
+  "steps": [],
+  "original_counts_before": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 7,
+    "BASED_ON": 8
+  },
+  "empty_database_verified": true,
+  "interrupted_at_utc": "2026-10-24T11:40:56.376760+00:00",
+  "reason": "Previous shell command included a database credential; automatic review rejected possible credential exposure through execution telemetry. No successful rebuild is claimed. The created database is retained."
+}

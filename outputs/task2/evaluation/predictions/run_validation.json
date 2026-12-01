@@ -1,0 +1,40 @@
+{
+  "batch_id": "20261023T214900Z_c4b2939d",
+  "runs": [
+    {
+      "run_id": "20261023T214900Z_c4b2939d_baseline",
+      "variant": "baseline",
+      "hashes_valid": true,
+      "exact_raw_replay": true,
+      "exact_evidence_replay": true,
+      "span_validation": true,
+      "decision_files_valid": true,
+      "decision_counts": {
+        "accepted": 0,
+        "rejected": 0,
+        "unresolved": 11
+      },
+      "candidates": 11,
+      "accepted": 0,
+      "graph_or_model_calls_during_replay": 0
+    },
+    {
+      "run_id": "20261023T214900Z_c4b2939d_improved",
+      "variant": "improved",
+      "hashes_valid": true,
+      "exact_raw_replay": true,
+      "exact_evidence_replay": true,
+      "span_validation": true,
+      "decision_files_valid": true,
+      "decision_counts": {
+        "accepted": 0,
+        "rejected": 1,
+        "unresolved": 15
+      },
+      "candidates": 16,
+      "accepted": 0,
+      "graph_or_model_calls_during_replay": 0
+    }
+  ],
+  "passed": true
+}

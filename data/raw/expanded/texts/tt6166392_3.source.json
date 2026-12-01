@@ -1,0 +1,69 @@
+{
+  "document_id": "doc:sha256:934053bd416215f764cbb6dc33af184479e3f3c186b1c7dbd8a2770755bfa49d",
+  "movie_id": "tt6166392",
+  "movie_title": "Wonka",
+  "movie_year": 2023,
+  "title": "Wonka (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Wonka_(film)",
+  "source_revision_id": "1380021459",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Wonka+%28film%29&oldid=1380021459",
+  "retrieved_at_utc": "2026-10-23T21:48:12.461057+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "934053bd416215f764cbb6dc33af184479e3f3c186b1c7dbd8a2770755bfa49d",
+  "text": "In September 2021, it was announced Keegan-Michael Key, Sally Hawkins, Rowan Atkinson, Olivia Colman, and Jim Carter were among the newest additions to the cast, with Farnaby also set for a role. Unlike the 1971 and 2005 films, Wonka is the first film to not feature the Oompa-Loompas portrayed by dwarf actors. The casting of Hugh Grant as Lofty generated backlash from the dwarfism community.\n",
+  "local_text_path": "data/raw/expanded/texts/tt6166392_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production / Casting",
+      "source_locator": "eligible rendered body paragraph 9",
+      "local_start": 0,
+      "local_end": 394
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Keegan-Michael Key",
+      "target_url": "https://en.wikipedia.org/wiki/Keegan-Michael_Key",
+      "observed_target_title": "Keegan-Michael Key"
+    },
+    {
+      "anchor_text": "Sally Hawkins",
+      "target_url": "https://en.wikipedia.org/wiki/Sally_Hawkins",
+      "observed_target_title": "Sally Hawkins"
+    },
+    {
+      "anchor_text": "Rowan Atkinson",
+      "target_url": "https://en.wikipedia.org/wiki/Rowan_Atkinson",
+      "observed_target_title": "Rowan Atkinson"
+    },
+    {
+      "anchor_text": "Olivia Colman",
+      "target_url": "https://en.wikipedia.org/wiki/Olivia_Colman",
+      "observed_target_title": "Olivia Colman"
+    },
+    {
+      "anchor_text": "Jim Carter",
+      "target_url": "https://en.wikipedia.org/wiki/Jim_Carter_(actor)",
+      "observed_target_title": "Jim Carter (actor)"
+    },
+    {
+      "anchor_text": "Hugh Grant",
+      "target_url": "https://en.wikipedia.org/wiki/Hugh_Grant",
+      "observed_target_title": "Hugh Grant"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "e1f0916c8186340f20c0035c3722c983b984c8e59b8d359dde19b13c3c0a73af",
+  "observed_imdb_ids": [
+    "tt6166392"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

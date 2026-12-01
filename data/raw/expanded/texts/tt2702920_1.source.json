@@ -1,0 +1,79 @@
+{
+  "document_id": "doc:sha256:700af937aca386987df91a9bbaaefaccbba84d08c762294a12053e40be2b6065",
+  "movie_id": "tt2702920",
+  "movie_title": "The Secret Garden",
+  "movie_year": 2020,
+  "title": "The Secret Garden (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Secret_Garden_(2020_film)",
+  "source_revision_id": "1347802980",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Secret+Garden+%282020+film%29&oldid=1347802980",
+  "retrieved_at_utc": "2026-10-23T21:48:27.801602+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "700af937aca386987df91a9bbaaefaccbba84d08c762294a12053e40be2b6065",
+  "text": "The Secret Garden is a 2020 British fantasy drama film based on the 1911 novel of the same name by Frances Hodgson Burnett, the fourth film adaptation. Directed by Marc Munden and adapted by Jack Thorne, it stars Dixie Egerickx, Colin Firth and Julie Walters. Set in 1947 in England, it follows a young orphan who is sent to live with her uncle, only to discover a magical garden at his estate.\n",
+  "local_text_path": "data/raw/expanded/texts/tt2702920_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 394
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "fantasy drama",
+      "target_url": "https://en.wikipedia.org/wiki/Fantasy_drama",
+      "observed_target_title": "Fantasy drama"
+    },
+    {
+      "anchor_text": "novel of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/The_Secret_Garden",
+      "observed_target_title": "The Secret Garden"
+    },
+    {
+      "anchor_text": "Frances Hodgson Burnett",
+      "target_url": "https://en.wikipedia.org/wiki/Frances_Hodgson_Burnett",
+      "observed_target_title": "Frances Hodgson Burnett"
+    },
+    {
+      "anchor_text": "Marc Munden",
+      "target_url": "https://en.wikipedia.org/wiki/Marc_Munden",
+      "observed_target_title": "Marc Munden"
+    },
+    {
+      "anchor_text": "Jack Thorne",
+      "target_url": "https://en.wikipedia.org/wiki/Jack_Thorne",
+      "observed_target_title": "Jack Thorne"
+    },
+    {
+      "anchor_text": "Dixie Egerickx",
+      "target_url": "https://en.wikipedia.org/wiki/Dixie_Egerickx",
+      "observed_target_title": "Dixie Egerickx"
+    },
+    {
+      "anchor_text": "Colin Firth",
+      "target_url": "https://en.wikipedia.org/wiki/Colin_Firth",
+      "observed_target_title": "Colin Firth"
+    },
+    {
+      "anchor_text": "Julie Walters",
+      "target_url": "https://en.wikipedia.org/wiki/Julie_Walters",
+      "observed_target_title": "Julie Walters"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "81f28ce336e1ed4236cf8e14dd74a83211d6e95c3f6c08f2e7a8205fc684a3d4",
+  "observed_imdb_ids": [
+    "tt2702920"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

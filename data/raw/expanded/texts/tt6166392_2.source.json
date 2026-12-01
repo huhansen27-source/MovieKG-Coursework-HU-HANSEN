@@ -1,0 +1,54 @@
+{
+  "document_id": "doc:sha256:a74ff7e8f93665049dd6bb946759962f4c016038ac195d8781e01440197d32a0",
+  "movie_id": "tt6166392",
+  "movie_title": "Wonka",
+  "movie_year": 2023,
+  "title": "Wonka (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Wonka_(film)",
+  "source_revision_id": "1380021459",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Wonka+%28film%29&oldid=1380021459",
+  "retrieved_at_utc": "2026-10-23T21:48:12.459592+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "a74ff7e8f93665049dd6bb946759962f4c016038ac195d8781e01440197d32a0",
+  "text": "Willy Wonka, a young chocolatier, arrives at the Galéries Gourmet with dreams of establishing his own chocolate shop. Wonka is coerced to stay at Mrs. Scrubitt's boarding house by her co-worker, Bleacher, and unknowingly signs a predatory contract due to his illiteracy. The next day, he introduces \"hoverchocs\", which make the consumer fly, but rival chocolatiers Arthur Slugworth, Gerald Prodnose, and Felix Fickelgruber have Wonka's earnings confiscated by Officer Affable for selling without a shop. Unable to pay the contract's exorbitant fees, Wonka is forced to work in Scrubbitt's launderette alongside her foster daughter, Noodle, and fellow captives Abacus Crunch, Piper Benz, Larry Chucklesworth, and Lottie Bell.\n",
+  "local_text_path": "data/raw/expanded/texts/tt6166392_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 3",
+      "local_start": 0,
+      "local_end": 724
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Willy Wonka",
+      "target_url": "https://en.wikipedia.org/wiki/Willy_Wonka",
+      "observed_target_title": "Willy Wonka"
+    },
+    {
+      "anchor_text": "chocolatier",
+      "target_url": "https://en.wikipedia.org/wiki/Chocolatier",
+      "observed_target_title": "Chocolatier"
+    },
+    {
+      "anchor_text": "Arthur Slugworth",
+      "target_url": "https://en.wikipedia.org/wiki/Arthur_Slugworth",
+      "observed_target_title": "Arthur Slugworth"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "e1f0916c8186340f20c0035c3722c983b984c8e59b8d359dde19b13c3c0a73af",
+  "observed_imdb_ids": [
+    "tt6166392"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

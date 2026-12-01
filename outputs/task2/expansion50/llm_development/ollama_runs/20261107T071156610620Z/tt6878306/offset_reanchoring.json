@@ -1,0 +1,100 @@
+[
+  {
+    "document_id": "doc:sha256:97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+    "original": [
+      0,
+      24
+    ],
+    "grounded": [
+      0,
+      17
+    ],
+    "text": "News of the World",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+    "original": [
+      103,
+      125
+    ],
+    "grounded": [
+      0,
+      17
+    ],
+    "text": "News of the World",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+    "original": [
+      92,
+      125
+    ],
+    "grounded": [
+      94,
+      152
+    ],
+    "text": "based on the 2016 novel of the same name by Paulette Jiles",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+    "original": [
+      92,
+      125
+    ],
+    "grounded": [
+      94,
+      152
+    ],
+    "text": "based on the 2016 novel of the same name by Paulette Jiles",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:2e7c60e3074762001f7120bd4e3368eaf870c7890f31a2fbaad526d0bd272fea",
+    "original": [
+      76,
+      98
+    ],
+    "grounded": [
+      82,
+      102
+    ],
+    "text": "Paulette Jiles novel",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:2e7c60e3074762001f7120bd4e3368eaf870c7890f31a2fbaad526d0bd272fea",
+    "original": [
+      54,
+      98
+    ],
+    "grounded": [
+      64,
+      102
+    ],
+    "text": "adaptation of the Paulette Jiles novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:2e7c60e3074762001f7120bd4e3368eaf870c7890f31a2fbaad526d0bd272fea",
+    "original": [
+      54,
+      98
+    ],
+    "grounded": [
+      64,
+      102
+    ],
+    "text": "adaptation of the Paulette Jiles novel",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

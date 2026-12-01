@@ -1,0 +1,65 @@
+{
+  "model": "qwen3.5:9b",
+  "model_metadata": {
+    "name": "qwen3.5:9b",
+    "model": "qwen3.5:9b",
+    "modified_at": "2026-11-07T01:00:11.0442017+03:00",
+    "size": 6550825550,
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "ollama_version": "0.40.15",
+  "provider": "local_ollama",
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 3600,
+    "think": false,
+    "structured_output": true
+  },
+  "scope": "development_only",
+  "requests_sha256": "bfa5829ccae95c1b8b252955683822409ae830a3929c377d97fca774ea833ae9",
+  "requests_planned": 1,
+  "results": [
+    {
+      "movie_id": "tt9288822",
+      "request_id": "llm-dev-request:sha256:9423edf2457b1dd05f9f2e7dfa936a606bb21e24da823b6b81144afa25cb13a1",
+      "status": "structure_and_spans_valid",
+      "elapsed_seconds": 78.407,
+      "done_reason": "stop",
+      "prompt_tokens": 1060,
+      "output_tokens": 704,
+      "reanchored_spans": 7,
+      "entities": 3,
+      "relations": 2,
+      "structure_and_exact_spans_valid": true,
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    }
+  ],
+  "graph_import_performed": false
+}

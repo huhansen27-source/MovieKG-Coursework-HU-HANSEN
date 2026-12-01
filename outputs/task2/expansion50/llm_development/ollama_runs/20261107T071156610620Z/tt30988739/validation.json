@@ -1,0 +1,25 @@
+{
+  "movie_id": "tt30988739",
+  "request_id": "llm-dev-request:sha256:edbadf282811951b1f3ee103e9b40826564099880a817a76bed77835d66cb53f",
+  "status": "screened_with_record_errors",
+  "response_source": "archived_raw",
+  "reused_from": "MovieKG-Coursework\\outputs\\task2\\expansion50\\llm_development\\ollama_runs\\20261107T070611904028Z\\tt30988739",
+  "elapsed_seconds": 0.016,
+  "done_reason": "stop",
+  "prompt_tokens": 860,
+  "output_tokens": 247,
+  "reanchored_spans": 1,
+  "document_coverage_valid": true,
+  "invalid_entities": 1,
+  "invalid_relations": 0,
+  "raw_relations": 0,
+  "raw_supported_relations": 0,
+  "relation_outcomes": {},
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false,
+  "relation_status_counts": {
+    "supported": 0,
+    "uncertain": 0,
+    "negated": 0
+  }
+}

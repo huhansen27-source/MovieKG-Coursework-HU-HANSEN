@@ -1,0 +1,119 @@
+{
+  "document_id": "doc:sha256:417ee453487f069d7ee9a33fc1d2bf0cfe5db6fbb8bc59a2293117b1e055bf42",
+  "movie_id": "tt13456318",
+  "movie_title": "Persuasion",
+  "movie_year": 2022,
+  "title": "Persuasion (2022 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Persuasion_(2022_film)",
+  "source_revision_id": "1370736769",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Persuasion+%282022+film%29&oldid=1370736769",
+  "retrieved_at_utc": "2026-10-23T21:47:50.950187+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "417ee453487f069d7ee9a33fc1d2bf0cfe5db6fbb8bc59a2293117b1e055bf42",
+  "text": "In April 2021, it was announced Dakota Johnson had joined the cast of the film, with Carrie Cracknell directing from a screenplay by Ron Bass and Alice Victoria Winslow, based on the novel of the same name by Jane Austen, with Netflix set to distribute. In May 2021, Henry Golding, Cosmo Jarvis, Richard E. Grant, Nikki Amuka-Bird, Ben Bailey Smith, Izuka Hoyle, Mia McKenna-Bruce, and Nia Towle joined the cast of the film. In June 2021, Edward Bluemel, Lydia Rose Bewley, and Yolanda Kettle joined the cast of the film.\n",
+  "local_text_path": "data/raw/expanded/texts/tt13456318_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production",
+      "source_locator": "eligible rendered body paragraph 10",
+      "local_start": 0,
+      "local_end": 521
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Dakota Johnson",
+      "target_url": "https://en.wikipedia.org/wiki/Dakota_Johnson",
+      "observed_target_title": "Dakota Johnson"
+    },
+    {
+      "anchor_text": "Carrie Cracknell",
+      "target_url": "https://en.wikipedia.org/wiki/Carrie_Cracknell",
+      "observed_target_title": "Carrie Cracknell"
+    },
+    {
+      "anchor_text": "Ron Bass",
+      "target_url": "https://en.wikipedia.org/wiki/Ron_Bass",
+      "observed_target_title": "Ron Bass"
+    },
+    {
+      "anchor_text": "novel of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/Persuasion_(novel)",
+      "observed_target_title": "Persuasion (novel)"
+    },
+    {
+      "anchor_text": "Jane Austen",
+      "target_url": "https://en.wikipedia.org/wiki/Jane_Austen",
+      "observed_target_title": "Jane Austen"
+    },
+    {
+      "anchor_text": "Netflix",
+      "target_url": "https://en.wikipedia.org/wiki/Netflix",
+      "observed_target_title": "Netflix"
+    },
+    {
+      "anchor_text": "Henry Golding",
+      "target_url": "https://en.wikipedia.org/wiki/Henry_Golding",
+      "observed_target_title": "Henry Golding"
+    },
+    {
+      "anchor_text": "Cosmo Jarvis",
+      "target_url": "https://en.wikipedia.org/wiki/Cosmo_Jarvis",
+      "observed_target_title": "Cosmo Jarvis"
+    },
+    {
+      "anchor_text": "Richard E. Grant",
+      "target_url": "https://en.wikipedia.org/wiki/Richard_E._Grant",
+      "observed_target_title": "Richard E. Grant"
+    },
+    {
+      "anchor_text": "Nikki Amuka-Bird",
+      "target_url": "https://en.wikipedia.org/wiki/Nikki_Amuka-Bird",
+      "observed_target_title": "Nikki Amuka-Bird"
+    },
+    {
+      "anchor_text": "Ben Bailey Smith",
+      "target_url": "https://en.wikipedia.org/wiki/Ben_Bailey_Smith",
+      "observed_target_title": "Ben Bailey Smith"
+    },
+    {
+      "anchor_text": "Izuka Hoyle",
+      "target_url": "https://en.wikipedia.org/wiki/Izuka_Hoyle",
+      "observed_target_title": "Izuka Hoyle"
+    },
+    {
+      "anchor_text": "Mia McKenna-Bruce",
+      "target_url": "https://en.wikipedia.org/wiki/Mia_McKenna-Bruce",
+      "observed_target_title": "Mia McKenna-Bruce"
+    },
+    {
+      "anchor_text": "Edward Bluemel",
+      "target_url": "https://en.wikipedia.org/wiki/Edward_Bluemel",
+      "observed_target_title": "Edward Bluemel"
+    },
+    {
+      "anchor_text": "Lydia Rose Bewley",
+      "target_url": "https://en.wikipedia.org/wiki/Lydia_Rose_Bewley",
+      "observed_target_title": "Lydia Rose Bewley"
+    },
+    {
+      "anchor_text": "Yolanda Kettle",
+      "target_url": "https://en.wikipedia.org/wiki/Yolanda_Kettle",
+      "observed_target_title": "Yolanda Kettle"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "a16f173e427f2530b0ab378fd1c1742bb37aec538bf09cf2b7abf0c31b4fa221",
+  "observed_imdb_ids": [
+    "tt13456318"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

@@ -1,0 +1,42 @@
+{
+  "document_id": "doc:sha256:71343eda3e08b3c7aeac3cd979eed32727c8a22156bf70566a64e28f42c951cd",
+  "movie_id": "tt15239678",
+  "movie_title": "Dune: Part Two",
+  "movie_year": 2024,
+  "source_url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Dune:_Part_Two&oldid=1380719911",
+  "source_revision_id": "1380719911",
+  "title": "Dune: Part Two",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "retrieved_at": "2026-10-23",
+  "retrieved_at_utc": "2026-10-23T20:39:01.099135+00:00",
+  "retrieval_timestamp_scope": "Collection-session completion; not an HTTP modification timestamp.",
+  "local_text_path": "data/raw/texts/tt15239678.txt",
+  "text_sha256": "71343eda3e08b3c7aeac3cd979eed32727c8a22156bf70566a64e28f42c951cd",
+  "text": "Dune: Part Two\n\nis the second film in a two-part adaptation of Frank Herbert's 1965 science fiction novel Dune\n",
+  "split": "development",
+  "language": "en",
+  "content_scope": "short_verbatim_body_excerpts_not_full_article",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "opening paragraph, movie title",
+      "local_start": 0,
+      "local_end": 14
+    },
+    {
+      "section": "Lead",
+      "source_locator": "opening paragraph, adaptation clause",
+      "local_start": 16,
+      "local_end": 110
+    }
+  ],
+  "body_links": [],
+  "access_notes": "Public article body accessed without sign-in or bypass. Original prose only; no images, infobox data or third-party quotation blocks copied.",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_guidance_url": "https://en.wikipedia.org/wiki/Wikipedia:Reusing_Wikipedia_content",
+  "attribution_notice": "Excerpted from the Wikipedia article \"Dune: Part Two\" by Wikipedia contributors, available under CC BY-SA 4.0. Source: https://en.wikipedia.org/w/index.php?title=Dune:_Part_Two&oldid=1380719911",
+  "changes": "Selected exact prose substrings; removed rendered hyperlink markup; joined separate source spans with a blank line and added one final LF. No sentence rewriting or generated factual text."
+}

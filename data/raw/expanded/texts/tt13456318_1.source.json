@@ -1,0 +1,94 @@
+{
+  "document_id": "doc:sha256:6f9bc6d8f906c0564ce418fd5e7d3975ec20b5a9e60e66aa8b2c247826bf3b67",
+  "movie_id": "tt13456318",
+  "movie_title": "Persuasion",
+  "movie_year": 2022,
+  "title": "Persuasion (2022 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Persuasion_(2022_film)",
+  "source_revision_id": "1370736769",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Persuasion+%282022+film%29&oldid=1370736769",
+  "retrieved_at_utc": "2026-10-23T21:47:50.947964+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "6f9bc6d8f906c0564ce418fd5e7d3975ec20b5a9e60e66aa8b2c247826bf3b67",
+  "text": "Persuasion is a 2022 American historical romance film based on Jane Austen's 1817 novel of the same name. It was directed by Carrie Cracknell from a screenplay by Ron Bass and Alice Victoria Winslow. The film stars Dakota Johnson, Cosmo Jarvis, Nikki Amuka-Bird, Mia McKenna-Bruce, Richard E. Grant, and Henry Golding.\n",
+  "local_text_path": "data/raw/expanded/texts/tt13456318_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 318
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "historical romance",
+      "target_url": "https://en.wikipedia.org/wiki/Historical_romance",
+      "observed_target_title": "Historical romance"
+    },
+    {
+      "anchor_text": "Jane Austen",
+      "target_url": "https://en.wikipedia.org/wiki/Jane_Austen",
+      "observed_target_title": "Jane Austen"
+    },
+    {
+      "anchor_text": "novel of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/Persuasion_(novel)",
+      "observed_target_title": "Persuasion (novel)"
+    },
+    {
+      "anchor_text": "Carrie Cracknell",
+      "target_url": "https://en.wikipedia.org/wiki/Carrie_Cracknell",
+      "observed_target_title": "Carrie Cracknell"
+    },
+    {
+      "anchor_text": "Ron Bass",
+      "target_url": "https://en.wikipedia.org/wiki/Ron_Bass",
+      "observed_target_title": "Ron Bass"
+    },
+    {
+      "anchor_text": "Dakota Johnson",
+      "target_url": "https://en.wikipedia.org/wiki/Dakota_Johnson",
+      "observed_target_title": "Dakota Johnson"
+    },
+    {
+      "anchor_text": "Cosmo Jarvis",
+      "target_url": "https://en.wikipedia.org/wiki/Cosmo_Jarvis",
+      "observed_target_title": "Cosmo Jarvis"
+    },
+    {
+      "anchor_text": "Nikki Amuka-Bird",
+      "target_url": "https://en.wikipedia.org/wiki/Nikki_Amuka-Bird",
+      "observed_target_title": "Nikki Amuka-Bird"
+    },
+    {
+      "anchor_text": "Mia McKenna-Bruce",
+      "target_url": "https://en.wikipedia.org/wiki/Mia_McKenna-Bruce",
+      "observed_target_title": "Mia McKenna-Bruce"
+    },
+    {
+      "anchor_text": "Richard E. Grant",
+      "target_url": "https://en.wikipedia.org/wiki/Richard_E._Grant",
+      "observed_target_title": "Richard E. Grant"
+    },
+    {
+      "anchor_text": "Henry Golding",
+      "target_url": "https://en.wikipedia.org/wiki/Henry_Golding",
+      "observed_target_title": "Henry Golding"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "a16f173e427f2530b0ab378fd1c1742bb37aec538bf09cf2b7abf0c31b4fa221",
+  "observed_imdb_ids": [
+    "tt13456318"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

@@ -1,0 +1,28 @@
+﻿director_id,director_name,movie_id,movie_title,year,work_id,work_title,work_kind,author,author_status,evidence_id,relation_type
+nm0001060,Chris Columbus,tt12001534,The Thursday Murder Club,2025,work:reviewed:sha256:a8cc36609678fa74106afb4b,The Thursday Murder Club,novel,Richard Osman,named,dev50_c013_p01,adaptation_of
+nm0074163,Edward Berger,tt1016150,All Quiet on the Western Front,2022,work:erich-maria-remarque:all-quiet-on-the-western-front,All Quiet on the Western Front,novel,Erich Maria Remarque,named,human-review:sha256:8129f3098e53ce0f33eef7da7151a86b3cb0c2447f5a3b0cdf85cbaccb8387a5,adaptation_of
+nm0074163,Edward Berger,tt20215234,Conclave,2024,work:reviewed:sha256:9824a8e79fa77c7cc95c8e2a,Conclave,novel,Robert Harris,named,dev50_c003_p01,adaptation_of
+nm0094435,Bong Joon Ho,tt12299608,Mickey 17,2025,work:reviewed:sha256:88b84eef914f8b60e75982fa,Mickey7,novel,Edward Ashton,named,dev50_c007_p01,adaptation_of
+nm0102873,Harry Bradbeer,tt7846844,Enola Holmes,2020,work:nancy-springer:the-case-of-the-missing-marquess,The Case of the Missing Marquess,novel,Nancy Springer,named,evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391,adaptation_of
+nm0133326,Sebastián Lelio,tt9288822,The Wonder,2022,work:emma-donoghue:the-wonder,The Wonder,novel,Emma Donoghue,named,human-review:sha256:fbe9f6cea7b88344dea9f7ae04831968db550f1459e6fedd6b6f59c006a8c887,adaptation_of
+nm0178376,Scott Cooper,tt14138650,The Pale Blue Eye,2022,work:louis-bayard:the-pale-blue-eye,The Pale Blue Eye,novel,Louis Bayard,named,evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d,adaptation_of
+nm0339030,Paul Greengrass,tt6878306,News of the World,2020,work:paulette-jiles:news-of-the-world,News of the World,novel,Paulette Jiles,named,evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19,adaptation_of
+nm0348993,Mark Gustafson,tt1488589,Guillermo del Toro's Pinocchio,2022,work:reviewed:sha256:018f73f3f0fe2a56e2434a2b,The Adventures of Pinocchio,novel,Carlo Collodi,named,dev50_c002_p01,loose_adaptation_of
+nm0369949,James Hawes,tt0899043,The Amateur,2025,work:reviewed:sha256:61a712e39ea0e9564b037163,The Amateur,novel,Robert Littell,named,dev50_c008_p01,adaptation_of
+nm0569166,Scott McGehee,tt18108824,The Friend,2024,work:reviewed:sha256:906ff21f81614f8468195836,The Friend,novel,Sigrid Nunez,named,dev50_c009_p01,adaptation_of
+nm0719307,Johan Renck,tt11097384,Spaceman,2024,work:reviewed:sha256:72b71105b91e3408454213e7,Spaceman of Bohemia,novel,Jaroslav Kalfař,named,dev50_c005_p01,adaptation_of
+nm0761498,Chris Sanders,tt29623480,The Wild Robot,2024,work:reviewed:sha256:debbbbbecacfa8d826e07298,The Wild Robot,novel,Peter Brown,named,dev50_c006_p01,adaptation_of
+nm0796117,M. Night Shyamalan,tt15679400,Knock at the Cabin,2023,work:paul-g-tremblay:the-cabin-at-the-end-of-the-world,The Cabin at the End of the World,novel,Paul G. Tremblay,named,human-review:sha256:c3ff38f37bba3c293ebe2dbba31256c69c2d965a21a94e6d7d6b856ae8c80575,adaptation_of
+nm0796915,David Siegel,tt18108824,The Friend,2024,work:reviewed:sha256:906ff21f81614f8468195836,The Friend,novel,Sigrid Nunez,named,dev50_c009_p01,adaptation_of
+nm0868219,Guillermo del Toro,tt1488589,Guillermo del Toro's Pinocchio,2022,work:reviewed:sha256:018f73f3f0fe2a56e2434a2b,The Adventures of Pinocchio,novel,Carlo Collodi,named,dev50_c002_p01,loose_adaptation_of
+nm0868219,Guillermo del Toro,tt1312221,Frankenstein,2025,work:reviewed:sha256:e72a73095b87ac80e40dd657,Frankenstein,novel,Mary Shelley,named,dev50_c011_p01,adaptation_of
+nm0898288,Denis Villeneuve,tt1160419,Dune: Part One,2021,work:frank-herbert:dune,Dune,novel,Frank Herbert,named,evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb,adaptation_of
+nm0898288,Denis Villeneuve,tt15239678,Dune: Part Two,2024,work:frank-herbert:dune,Dune,novel,Frank Herbert,named,evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec,adaptation_of
+nm1023919,Ramin Bahrani,tt6571548,The White Tiger,2021,work:aravind-adiga:the-white-tiger,The White Tiger,novel,Aravind Adiga,named,evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f,adaptation_of
+nm1108007,David Lowery,tt9243804,The Green Knight,2021,work:anonymous:sir-gawain-and-the-green-knight,Sir Gawain and the Green Knight,poem,,anonymous,import-v2:721ed3d740f3b03b7aca84da23af879000638e5586af2e270fcd43817dafe1bb:rel_020,adaptation_of
+nm1296554,Ben Wheatley,tt2235695,Rebecca,2020,work:daphne-du-maurier:rebecca,Rebecca,novel,Daphne du Maurier,named,evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1,adaptation_of
+nm1349376,Francis Lawrence,tt10374610,The Long Walk,2025,work:reviewed:sha256:84f9a9c51126fed0548792ca,The Long Walk,novel,Stephen King,named,dev50_c012_p01,adaptation_of
+nm2127315,Autumn de Wilde,tt9214832,Emma.,2020,work:jane-austen:emma,Emma,novel,Jane Austen,named,human-review:sha256:aa3c4792e8f944f193d7041835ca1ed69ac6d4800fae71868c5006cf9f72d618,adaptation_of
+nm3229507,Olivia Newman,tt9411972,Where the Crawdads Sing,2022,work:delia-owens:where-the-crawdads-sing,Where the Crawdads Sing,novel,Delia Owens,named,evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589,adaptation_of
+nm3500190,Alessandro Genovesi,tt29114029,The Tearsmith,2024,work:reviewed:sha256:d3422723bdfa41b6e3f06009,Fabbricante di lacrime,novel,Erin Doom,named,dev50_c010_p01,adaptation_of
+nm8840476,RaMell Ross,tt23055660,Nickel Boys,2024,work:reviewed:sha256:31f10f00a1180da96db8eedc,The Nickel Boys,novel,Colson Whitehead,named,dev50_c004_p01,adaptation_of

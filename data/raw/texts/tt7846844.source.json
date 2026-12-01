@@ -1,0 +1,49 @@
+{
+  "document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+  "movie_id": "tt7846844",
+  "movie_title": "Enola Holmes",
+  "movie_year": 2020,
+  "source_url": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Enola_Holmes_(film)&oldid=1381147107",
+  "source_revision_id": "1381147107",
+  "title": "Enola Holmes (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "retrieved_at": "2026-10-23",
+  "retrieved_at_utc": "2026-10-23T20:39:01.099135+00:00",
+  "retrieval_timestamp_scope": "Collection-session completion; not an HTTP modification timestamp.",
+  "local_text_path": "data/raw/texts/tt7846844.txt",
+  "text_sha256": "8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+  "text": "the first novel in The Enola Holmes Mysteries series by Nancy Springer.\n\nThe film adapts the first book, The Case of the Missing Marquess\n",
+  "split": "development",
+  "language": "en",
+  "content_scope": "short_verbatim_body_excerpts_not_full_article",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "opening paragraph, novel-series and author clause",
+      "local_start": 0,
+      "local_end": 71
+    },
+    {
+      "section": "Production",
+      "source_locator": "first development paragraph, specific book clause",
+      "local_start": 73,
+      "local_end": 137
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "The Case of the Missing Marquess",
+      "target_url": "https://en.wikipedia.org/wiki/The_Enola_Holmes_Mysteries",
+      "observed_target_title": "The Enola Holmes Mysteries",
+      "note": "The specific-book link redirects to the series article; do not treat the series itself as the target novel."
+    }
+  ],
+  "access_notes": "Public article body accessed without sign-in or bypass. Original prose only; no images, infobox data or third-party quotation blocks copied.",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_guidance_url": "https://en.wikipedia.org/wiki/Wikipedia:Reusing_Wikipedia_content",
+  "attribution_notice": "Excerpted from the Wikipedia article \"Enola Holmes (film)\" by Wikipedia contributors, available under CC BY-SA 4.0. Source: https://en.wikipedia.org/w/index.php?title=Enola_Holmes_(film)&oldid=1381147107",
+  "changes": "Selected exact prose substrings; removed rendered hyperlink markup; joined separate source spans with a blank line and added one final LF. No sentence rewriting or generated factual text."
+}

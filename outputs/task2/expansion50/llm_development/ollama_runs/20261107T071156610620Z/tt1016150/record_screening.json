@@ -1,0 +1,63 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+      "record_type": "entities",
+      "raw_index": 2,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+      "record_type": "entities",
+      "raw_index": 3,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "rule_aligned_candidate",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:acdc1eb5fc32f63f673af1dff32623dbd53f5b215864b2043d077b08023669e3",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    }
+  ],
+  "invalid_entities": 0,
+  "invalid_relations": 0,
+  "raw_relations": 1,
+  "raw_supported_relations": 1,
+  "relation_outcomes": {
+    "rule_aligned_candidate": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

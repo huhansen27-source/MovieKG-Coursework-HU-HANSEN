@@ -1,0 +1,100 @@
+[
+  {
+    "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+    "original": [
+      0,
+      23
+    ],
+    "grounded": [
+      0,
+      18
+    ],
+    "text": "Knock at the Cabin",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+    "original": [
+      143,
+      182
+    ],
+    "grounded": [
+      248,
+      281
+    ],
+    "text": "The Cabin at the End of the World",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+    "original": [
+      126,
+      182
+    ],
+    "grounded": [
+      218,
+      301
+    ],
+    "text": "It is based on the 2018 novel The Cabin at the End of the World by Paul G. Tremblay",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+    "original": [
+      143,
+      182
+    ],
+    "grounded": [
+      248,
+      281
+    ],
+    "text": "The Cabin at the End of the World",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+    "original": [
+      52,
+      91
+    ],
+    "grounded": [
+      61,
+      94
+    ],
+    "text": "The Cabin at the End of the World",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+    "original": [
+      38,
+      91
+    ],
+    "grounded": [
+      0,
+      111
+    ],
+    "text": "Knock at the Cabin is an adaptation of the 2018 horror novel The Cabin at the End of the World by Paul Tremblay",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+    "original": [
+      52,
+      91
+    ],
+    "grounded": [
+      61,
+      94
+    ],
+    "text": "The Cabin at the End of the World",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

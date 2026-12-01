@@ -1,0 +1,156 @@
+[
+  {
+    "document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+    "original": [
+      20,
+      59
+    ],
+    "grounded": [
+      19,
+      52
+    ],
+    "text": "The Enola Holmes Mysteries series",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+    "original": [
+      73,
+      104
+    ],
+    "grounded": [
+      105,
+      137
+    ],
+    "text": "The Case of the Missing Marquess",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+    "original": [
+      50,
+      104
+    ],
+    "grounded": [
+      73,
+      137
+    ],
+    "text": "The film adapts the first book, The Case of the Missing Marquess",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+    "original": [
+      20,
+      59
+    ],
+    "grounded": [
+      0,
+      71
+    ],
+    "text": "the first novel in The Enola Holmes Mysteries series by Nancy Springer.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:072ca88b6f974bfd231a59f07fa599a48505be0a49104b35923cbd06a3af81c8",
+    "original": [
+      196,
+      225
+    ],
+    "grounded": [
+      273,
+      306
+    ],
+    "text": "The Enola Holmes Mysteries series",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:072ca88b6f974bfd231a59f07fa599a48505be0a49104b35923cbd06a3af81c8",
+    "original": [
+      176,
+      225
+    ],
+    "grounded": [
+      242,
+      325
+    ],
+    "text": "that adapts the first novel in The Enola Holmes Mysteries series by Nancy Springer.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:072ca88b6f974bfd231a59f07fa599a48505be0a49104b35923cbd06a3af81c8",
+    "original": [
+      196,
+      225
+    ],
+    "grounded": [
+      273,
+      306
+    ],
+    "text": "The Enola Holmes Mysteries series",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:797fbf92d3a98c74a2e18c0f096efd87fe4eb8356bd873a1f32c69f710255a74",
+    "original": [
+      96,
+      125
+    ],
+    "grounded": [
+      55,
+      81
+    ],
+    "text": "The Enola Holmes Mysteries",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:797fbf92d3a98c74a2e18c0f096efd87fe4eb8356bd873a1f32c69f710255a74",
+    "original": [
+      139,
+      170
+    ],
+    "grounded": [
+      273,
+      305
+    ],
+    "text": "The Case of the Missing Marquess",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:797fbf92d3a98c74a2e18c0f096efd87fe4eb8356bd873a1f32c69f710255a74",
+    "original": [
+      127,
+      170
+    ],
+    "grounded": [
+      241,
+      305
+    ],
+    "text": "The film adapts the first book, The Case of the Missing Marquess",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:797fbf92d3a98c74a2e18c0f096efd87fe4eb8356bd873a1f32c69f710255a74",
+    "original": [
+      96,
+      125
+    ],
+    "grounded": [
+      39,
+      99
+    ],
+    "text": "the book series The Enola Holmes Mysteries by Nancy Springer",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b",
+    "original": [
+      0,
+      15
+    ],
+    "grounded": [
+      0,
+      12
+    ],
+    "text": "The Watchers",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b",
+    "original": [
+      203,
+      216
+    ],
+    "grounded": [
+      218,
+      223
+    ],
+    "text": "novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b",
+    "original": [
+      195,
+      230
+    ],
+    "grounded": [
+      196,
+      239
+    ],
+    "text": "and based on the 2021 novel by A. M. Shine.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b",
+    "original": [
+      195,
+      230
+    ],
+    "grounded": [
+      196,
+      239
+    ],
+    "text": "and based on the 2021 novel by A. M. Shine.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:f94dce805510280ae128f0d41a44a5ace7deaee14a774dcd3c01f714693bb890",
+    "original": [
+      56,
+      71
+    ],
+    "grounded": [
+      61,
+      73
+    ],
+    "text": "The Watchers",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

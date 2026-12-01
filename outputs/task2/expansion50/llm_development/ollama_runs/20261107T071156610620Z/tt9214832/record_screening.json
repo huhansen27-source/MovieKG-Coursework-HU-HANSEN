@@ -1,0 +1,39 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:52c5c799052c7b5af3089e16d9f80dbf7d27b7b9a06c11da9b7e95fd6dcb9024",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:52c5c799052c7b5af3089e16d9f80dbf7d27b7b9a06c11da9b7e95fd6dcb9024",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:52c5c799052c7b5af3089e16d9f80dbf7d27b7b9a06c11da9b7e95fd6dcb9024",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "rule_aligned_candidate",
+      "reasons": []
+    }
+  ],
+  "invalid_entities": 0,
+  "invalid_relations": 0,
+  "raw_relations": 1,
+  "raw_supported_relations": 1,
+  "relation_outcomes": {
+    "rule_aligned_candidate": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

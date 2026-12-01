@@ -1,0 +1,119 @@
+{
+  "document_id": "doc:sha256:01045748a19295b694ca3c2a48321717e28167c760ecf3cd48a8a95d8a92904b",
+  "movie_id": "tt4244994",
+  "movie_title": "The Last Duel",
+  "movie_year": 2021,
+  "title": "The Last Duel (2021 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Last_Duel_(2021_film)",
+  "source_revision_id": "1381473408",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Last+Duel+%282021+film%29&oldid=1381473408",
+  "retrieved_at_utc": "2026-10-23T21:32:43.779182+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "01045748a19295b694ca3c2a48321717e28167c760ecf3cd48a8a95d8a92904b",
+  "text": "The Last Duel is a 2021 epic historical drama film directed by Ridley Scott from a screenplay by Nicole Holofcener, Ben Affleck, and Matt Damon, based on the 2004 book The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France by Eric Jager. Set in 14th century France, the film stars Damon as Jean de Carrouges, a knight who challenges his former friend, squire Jacques le Gris (Adam Driver), to a judicial duel after Jean's wife, Marguerite (Jodie Comer), accuses Jacques of raping her. The events leading up to the duel are divided into three distinct chapters, reflecting the contradictory perspectives of the three main characters. Affleck also stars in a supporting role as Count Pierre d'Alençon.\n",
+  "local_text_path": "data/raw/expanded/texts/tt4244994_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 730
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "epic",
+      "target_url": "https://en.wikipedia.org/wiki/Epic_film",
+      "observed_target_title": "Epic film"
+    },
+    {
+      "anchor_text": "historical drama",
+      "target_url": "https://en.wikipedia.org/wiki/Historical_drama",
+      "observed_target_title": "Historical drama"
+    },
+    {
+      "anchor_text": "[6]",
+      "target_url": "https://en.wikipedia.org/wiki/The_Last_Duel_(2021_film)",
+      "observed_target_title": "[6]"
+    },
+    {
+      "anchor_text": "Ridley Scott",
+      "target_url": "https://en.wikipedia.org/wiki/Ridley_Scott",
+      "observed_target_title": "Ridley Scott"
+    },
+    {
+      "anchor_text": "Nicole Holofcener",
+      "target_url": "https://en.wikipedia.org/wiki/Nicole_Holofcener",
+      "observed_target_title": "Nicole Holofcener"
+    },
+    {
+      "anchor_text": "Ben Affleck",
+      "target_url": "https://en.wikipedia.org/wiki/Ben_Affleck",
+      "observed_target_title": "Ben Affleck"
+    },
+    {
+      "anchor_text": "Matt Damon",
+      "target_url": "https://en.wikipedia.org/wiki/Matt_Damon",
+      "observed_target_title": "Matt Damon"
+    },
+    {
+      "anchor_text": "Eric Jager",
+      "target_url": "https://en.wikipedia.org/wiki/Eric_Jager",
+      "observed_target_title": "Eric Jager"
+    },
+    {
+      "anchor_text": "14th century France",
+      "target_url": "https://en.wikipedia.org/wiki/France_in_the_Middle_Ages",
+      "observed_target_title": "France in the Middle Ages"
+    },
+    {
+      "anchor_text": "Jean de Carrouges",
+      "target_url": "https://en.wikipedia.org/wiki/Jean_de_Carrouges",
+      "observed_target_title": "Jean de Carrouges"
+    },
+    {
+      "anchor_text": "Jacques le Gris",
+      "target_url": "https://en.wikipedia.org/wiki/Jacques_le_Gris",
+      "observed_target_title": "Jacques le Gris"
+    },
+    {
+      "anchor_text": "Adam Driver",
+      "target_url": "https://en.wikipedia.org/wiki/Adam_Driver",
+      "observed_target_title": "Adam Driver"
+    },
+    {
+      "anchor_text": "judicial duel",
+      "target_url": "https://en.wikipedia.org/wiki/Trial_by_combat",
+      "observed_target_title": "Trial by combat"
+    },
+    {
+      "anchor_text": "Marguerite",
+      "target_url": "https://en.wikipedia.org/wiki/Marguerite_de_Carrouges",
+      "observed_target_title": "Marguerite de Carrouges"
+    },
+    {
+      "anchor_text": "Jodie Comer",
+      "target_url": "https://en.wikipedia.org/wiki/Jodie_Comer",
+      "observed_target_title": "Jodie Comer"
+    },
+    {
+      "anchor_text": "Pierre d'Alençon",
+      "target_url": "https://en.wikipedia.org/wiki/Peter_II,_Count_of_Alen%C3%A7on",
+      "observed_target_title": "Peter II, Count of Alençon"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "6b648b577c030973ceb597b42804d8b19156b4b5e6e611d13ffdecb3acb68aac",
+  "observed_imdb_ids": [
+    "tt4244994"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-11-06T21:01:41.200205+00:00",
+  "purpose": "Development provenance checkpoint, not a declaration that a new final-evaluation method is frozen.",
+  "hashes": {
+    "data/raw/expansion50/development/documents_complete.jsonl": "676d40fe778dfdb27b83eefebb4f921647709b3f63733dfc4650075dcda85535",
+    "data/processed/work_registry_expansion50_development_v1.jsonl": "82d8ab66d3350b8587125ac016d4fa9081b558044fd84f361f26fa0cae928f39",
+    "scripts/text_extraction.py": "38ce3117a3d946e63a4aee1db4191c9d03ff83b3d3298639823e0f849a9572d4",
+    "scripts/run_text_extraction.py": "6b13b9fab834cfc96593a101ee4871ae9e0121f6e54fbf18435bdf8f74681ff6",
+    "outputs/task1/movies_nodes.csv": "46a5b439866d7b6eaba9caaf2418a4d23756ce5bdc42cd1c7a544a87cb984b38"
+  }
+}

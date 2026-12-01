@@ -1,0 +1,14 @@
+{
+  "created": {
+    "nodes_created": 4,
+    "relationships_created": 4,
+    "human_evidence_added": 24
+  },
+  "counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 23,
+    "BASED_ON": 25
+  }
+}

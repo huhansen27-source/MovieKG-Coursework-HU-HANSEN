@@ -1,0 +1,105 @@
+{
+  "movie_id": "tt9411972",
+  "documents": [
+    {
+      "document_id": "doc:sha256:72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 23,
+          "text": "Where the Crawdads Sing",
+          "canonical_title": "Where the Crawdads Sing",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 75,
+          "end": 100,
+          "text": "2018 novel by Delia Owens",
+          "canonical_title": "Where the Crawdads Sing",
+          "author": "Delia Owens",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt9411972",
+          "work_title": "Where the Crawdads Sing",
+          "work_author": "Delia Owens",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 62,
+            "end": 100,
+            "text": "based on the 2018 novel by Delia Owens"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+              "start": 62,
+              "end": 100,
+              "text": "based on the 2018 novel by Delia Owens"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:d45efc0d253c370a8e5ddc096b106f43dc6cf5276d1de251a02d4dc380c3e487",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 412,
+          "end": 423,
+          "text": "\"Kya\" Clark",
+          "canonical_title": null,
+          "author": null,
+          "kind": "character"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:e12c669607d3bab7606751af8f5a3bd6931cf81e3fdd6590979f8804321abfb4",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 101,
+          "end": 156,
+          "text": "Delia Owens' best-selling novel Where the Crawdads Sing",
+          "canonical_title": "Where the Crawdads Sing",
+          "author": "Delia Owens",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt9411972",
+          "work_title": "Where the Crawdads Sing",
+          "work_author": "Delia Owens",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 72,
+            "end": 156,
+            "text": "adapt the film adaptation of Delia Owens' best-selling novel Where the Crawdads Sing"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:e12c669607d3bab7606751af8f5a3bd6931cf81e3fdd6590979f8804321abfb4",
+              "start": 72,
+              "end": 156,
+              "text": "adapt the film adaptation of Delia Owens' best-selling novel Where the Crawdads Sing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "movie_id": "tt13186604",
+  "documents": [
+    {
+      "document_id": "doc:sha256:814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:f43810d64d0e24b604a21e20bc72b2fd5b913c5e3c40bb08788a23c26f509a4c",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:099ed988b6bb2c61b53ff8e6a323f0c5192386df99b72087232721965a89c990",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "development_films": 30,
+  "evaluation_films_reserved": 20,
+  "available_documents": 61,
+  "complete_paragraphs": 55,
+  "excerpt_documents": 6,
+  "planned_complete_paragraphs": 90,
+  "additional_complete_paragraphs_needed": 35,
+  "registry_works": 24,
+  "body_links_preserved_for_legacy_only": true,
+  "evaluation_texts_accessed": false,
+  "frozen_inputs_modified": false,
+  "graph_writes": false,
+  "source_scope_counts": {
+    "short_verbatim_body_excerpts_not_full_article": 5,
+    "one_complete_rendered_body_paragraph": 55,
+    "short_verbatim_supplementary_body_excerpt": 1
+  },
+  "interpretation": "Availability checkpoint, not completed expanded corpus. Reviewed identities can aid development matching; candidate counts are not independent accuracy metrics."
+}

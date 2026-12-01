@@ -1,0 +1,213 @@
+[
+  {
+    "document_id": "doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946",
+    "movie_id": "tt12810074",
+    "movie_title": "Nightbitch",
+    "movie_year": 2024,
+    "title": "Nightbitch (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Nightbitch_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Nightbitch+%28film%29&oldid=1378815128",
+    "source_revision_id": "1378815128",
+    "retrieved_at_utc": "2026-11-07T08:49:10.964755+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Nightbitch is a 2024 American black comedy body horror film written, produced and directed by Marielle Heller, based on the 2021 novel by Rachel Yoder. The film stars Amy Adams, Scoot McNairy, Arleigh Snowden, Emmett Snowden, Zoë Chao, Mary Holland, Archana Rajan, and Jessica Harper.\n",
+    "text_sha256": "4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt12810074_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 284
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "black comedy",
+        "target_url": "https://en.wikipedia.org/wiki/Black_comedy",
+        "observed_target_title": "Black comedy"
+      },
+      {
+        "anchor_text": "body horror",
+        "target_url": "https://en.wikipedia.org/wiki/Body_horror",
+        "observed_target_title": "Body horror"
+      },
+      {
+        "anchor_text": "Marielle Heller",
+        "target_url": "https://en.wikipedia.org/wiki/Marielle_Heller",
+        "observed_target_title": "Marielle Heller"
+      },
+      {
+        "anchor_text": "the 2021 novel",
+        "target_url": "https://en.wikipedia.org/wiki/Nightbitch",
+        "observed_target_title": "Nightbitch"
+      },
+      {
+        "anchor_text": "Rachel Yoder",
+        "target_url": "https://en.wikipedia.org/wiki/Rachel_Yoder",
+        "observed_target_title": "Rachel Yoder"
+      },
+      {
+        "anchor_text": "Amy Adams",
+        "target_url": "https://en.wikipedia.org/wiki/Amy_Adams",
+        "observed_target_title": "Amy Adams"
+      },
+      {
+        "anchor_text": "Scoot McNairy",
+        "target_url": "https://en.wikipedia.org/wiki/Scoot_McNairy",
+        "observed_target_title": "Scoot McNairy"
+      },
+      {
+        "anchor_text": "Zoë Chao",
+        "target_url": "https://en.wikipedia.org/wiki/Zo%C3%AB_Chao",
+        "observed_target_title": "Zoë Chao"
+      },
+      {
+        "anchor_text": "Mary Holland",
+        "target_url": "https://en.wikipedia.org/wiki/Mary_Holland",
+        "observed_target_title": "Mary Holland"
+      },
+      {
+        "anchor_text": "Jessica Harper",
+        "target_url": "https://en.wikipedia.org/wiki/Jessica_Harper",
+        "observed_target_title": "Jessica Harper"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt12810074"
+    ],
+    "source_api_response_sha256": "4241ce86373394eaef1cb544bf9c4ee5848c20dc6c70ba06b1019a56d0594039",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:7e8869865b073a60ba76e4fee5b6366c065a0c72f76aa5e4024cef883ef14faa",
+    "movie_id": "tt12810074",
+    "movie_title": "Nightbitch",
+    "movie_year": 2024,
+    "title": "Nightbitch (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Nightbitch_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Nightbitch+%28film%29&oldid=1378815128",
+    "source_revision_id": "1378815128",
+    "retrieved_at_utc": "2026-11-07T08:49:10.964755+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Mother has paused her career as an artist to become a stay-at-home mom for her two-year-old son. Because her husband is away on work trips most of the time, she is responsible for the majority of the caregiving for the boy. Feeling isolated from her artistic identity and resentful of what she sees as the expectation to be friends with other mothers, she frequently fantasizes about lashing out at those around her. She begins to experience surreal physical changes, including patches of fur on her body, the growth of a tail and additional nipples, and heightened senses. Although she initially dismisses these developments as symptoms of emotional stress and perimenopause, she soon becomes convinced that she is turning into a dog.\n",
+    "text_sha256": "7e8869865b073a60ba76e4fee5b6366c065a0c72f76aa5e4024cef883ef14faa",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt12810074_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 735
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "perimenopause",
+        "target_url": "https://en.wikipedia.org/wiki/Perimenopause",
+        "observed_target_title": "Perimenopause"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt12810074"
+    ],
+    "source_api_response_sha256": "4241ce86373394eaef1cb544bf9c4ee5848c20dc6c70ba06b1019a56d0594039",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:aac66b4697fdfb48f062867d4a1eb62d6d597dbda002742a0db723fb08c54165",
+    "movie_id": "tt12810074",
+    "movie_title": "Nightbitch",
+    "movie_year": 2024,
+    "title": "Nightbitch (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Nightbitch_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Nightbitch+%28film%29&oldid=1378815128",
+    "source_revision_id": "1378815128",
+    "retrieved_at_utc": "2026-11-07T08:49:10.964755+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In July 2020, Annapurna Pictures acquired the film rights to the then-unpublished Nightbitch, written by Rachel Yoder, with Amy Adams attached to star and produce. Stacy O'Neil of Adams' Bond Group Entertainment production company co-produced the film alongside Megan Ellison, Sue Naegle and Sammy Scher, while Yoder served as executive producer. Can You Ever Forgive Me? filmmaker Marielle Heller connected with Yoder's novel and began to develop the film alongside Adams during the COVID-19 pandemic.\n",
+    "text_sha256": "aac66b4697fdfb48f062867d4a1eb62d6d597dbda002742a0db723fb08c54165",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt12810074_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 6",
+        "local_start": 0,
+        "local_end": 502
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Annapurna Pictures",
+        "target_url": "https://en.wikipedia.org/wiki/Annapurna_Pictures",
+        "observed_target_title": "Annapurna Pictures"
+      },
+      {
+        "anchor_text": "Nightbitch",
+        "target_url": "https://en.wikipedia.org/wiki/Nightbitch",
+        "observed_target_title": "Nightbitch"
+      },
+      {
+        "anchor_text": "Rachel Yoder",
+        "target_url": "https://en.wikipedia.org/wiki/Rachel_Yoder",
+        "observed_target_title": "Rachel Yoder"
+      },
+      {
+        "anchor_text": "Amy Adams",
+        "target_url": "https://en.wikipedia.org/wiki/Amy_Adams",
+        "observed_target_title": "Amy Adams"
+      },
+      {
+        "anchor_text": "Megan Ellison",
+        "target_url": "https://en.wikipedia.org/wiki/Megan_Ellison",
+        "observed_target_title": "Megan Ellison"
+      },
+      {
+        "anchor_text": "Sue Naegle",
+        "target_url": "https://en.wikipedia.org/wiki/Sue_Naegle",
+        "observed_target_title": "Sue Naegle"
+      },
+      {
+        "anchor_text": "Can You Ever Forgive Me?",
+        "target_url": "https://en.wikipedia.org/wiki/Can_You_Ever_Forgive_Me%3F",
+        "observed_target_title": "Can You Ever Forgive Me?"
+      },
+      {
+        "anchor_text": "Marielle Heller",
+        "target_url": "https://en.wikipedia.org/wiki/Marielle_Heller",
+        "observed_target_title": "Marielle Heller"
+      },
+      {
+        "anchor_text": "COVID-19 pandemic",
+        "target_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "observed_target_title": "COVID-19 pandemic"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt12810074"
+    ],
+    "source_api_response_sha256": "4241ce86373394eaef1cb544bf9c4ee5848c20dc6c70ba06b1019a56d0594039",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "file": "movies_nodes.csv",
+      "rows": 123293,
+      "row_count_match": true,
+      "sha256_match": true,
+      "missing_ids_or_endpoints": 0,
+      "duplicate_node_ids": 0
+    },
+    {
+      "file": "persons_nodes.csv",
+      "rows": 745175,
+      "row_count_match": true,
+      "sha256_match": true,
+      "missing_ids_or_endpoints": 0,
+      "duplicate_node_ids": 0
+    },
+    {
+      "file": "movie_person_edges.csv",
+      "rows": 1538570,
+      "row_count_match": true,
+      "sha256_match": true,
+      "missing_ids_or_endpoints": 0,
+      "duplicate_node_ids": 0
+    }
+  ],
+  "expected_counts_match": true,
+  "passed": true
+}

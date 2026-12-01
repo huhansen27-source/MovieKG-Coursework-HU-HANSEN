@@ -1,0 +1,223 @@
+[
+  {
+    "document_id": "doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b",
+    "movie_id": "tt26736843",
+    "movie_title": "The Watchers",
+    "movie_year": 2024,
+    "title": "The Watchers (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Watchers_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Watchers+%28film%29&oldid=1378832047",
+    "source_revision_id": "1378832047",
+    "retrieved_at_utc": "2026-11-07T08:47:39.747424+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "The Watchers is a 2024 American supernatural horror fantasy film written for the screen and directed by Ishana Night Shyamalan in her directorial debut, produced by her father M. Night Shyamalan, and based on the 2021 novel by A. M. Shine. It stars Dakota Fanning, Georgina Campbell, Olwen Fouéré, Hannah Howland, and Oliver Finnegan, and follows Mina, a 28-year-old artist who becomes lost in a vast, untouched forest in the west of Ireland. Seeking shelter, she becomes trapped alongside three strangers who are stalked by mysterious creatures every night.\n",
+    "text_sha256": "f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt26736843_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 558
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "supernatural horror",
+        "target_url": "https://en.wikipedia.org/wiki/Supernatural_horror_film",
+        "observed_target_title": "Supernatural horror film"
+      },
+      {
+        "anchor_text": "fantasy film",
+        "target_url": "https://en.wikipedia.org/wiki/Fantasy_film",
+        "observed_target_title": "Fantasy film"
+      },
+      {
+        "anchor_text": "Ishana Night Shyamalan",
+        "target_url": "https://en.wikipedia.org/wiki/Ishana_Night_Shyamalan",
+        "observed_target_title": "Ishana Night Shyamalan"
+      },
+      {
+        "anchor_text": "M. Night Shyamalan",
+        "target_url": "https://en.wikipedia.org/wiki/M._Night_Shyamalan",
+        "observed_target_title": "M. Night Shyamalan"
+      },
+      {
+        "anchor_text": "Dakota Fanning",
+        "target_url": "https://en.wikipedia.org/wiki/Dakota_Fanning",
+        "observed_target_title": "Dakota Fanning"
+      },
+      {
+        "anchor_text": "Georgina Campbell",
+        "target_url": "https://en.wikipedia.org/wiki/Georgina_Campbell",
+        "observed_target_title": "Georgina Campbell"
+      },
+      {
+        "anchor_text": "Olwen Fouéré",
+        "target_url": "https://en.wikipedia.org/wiki/Olwen_Fou%C3%A9r%C3%A9",
+        "observed_target_title": "Olwen Fouéré"
+      },
+      {
+        "anchor_text": "Oliver Finnegan",
+        "target_url": "https://en.wikipedia.org/wiki/Oliver_Finnegan",
+        "observed_target_title": "Oliver Finnegan"
+      },
+      {
+        "anchor_text": "Ireland",
+        "target_url": "https://en.wikipedia.org/wiki/Ireland",
+        "observed_target_title": "Ireland"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt26736843"
+    ],
+    "source_api_response_sha256": "8f2331dffbc2bf24fd8551a042b4b5bda381fced91de324fac92afd9d85334ba",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:2d5ef176b695c5d7b0170d54ea2357e70239582411da8c33a041b67b38b9f03f",
+    "movie_id": "tt26736843",
+    "movie_title": "The Watchers",
+    "movie_year": 2024,
+    "title": "The Watchers (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Watchers_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Watchers+%28film%29&oldid=1378832047",
+    "source_revision_id": "1378832047",
+    "retrieved_at_utc": "2026-11-07T08:47:39.747424+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "At a pet shop in Galway, Mina is asked to deliver a golden conure parrot to a zoo near Belfast. Midway through the journey, her car breaks down in a forest. As she tries to find her way, she encounters a bunker with an old woman named Madeline who tells her to get inside if she wants to live.\n",
+    "text_sha256": "2d5ef176b695c5d7b0170d54ea2357e70239582411da8c33a041b67b38b9f03f",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt26736843_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 293
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Galway",
+        "target_url": "https://en.wikipedia.org/wiki/Galway",
+        "observed_target_title": "Galway"
+      },
+      {
+        "anchor_text": "golden conure",
+        "target_url": "https://en.wikipedia.org/wiki/Golden_conure",
+        "observed_target_title": "Golden conure"
+      },
+      {
+        "anchor_text": "Belfast",
+        "target_url": "https://en.wikipedia.org/wiki/Belfast",
+        "observed_target_title": "Belfast"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt26736843"
+    ],
+    "source_api_response_sha256": "8f2331dffbc2bf24fd8551a042b4b5bda381fced91de324fac92afd9d85334ba",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:f94dce805510280ae128f0d41a44a5ace7deaee14a774dcd3c01f714693bb890",
+    "movie_id": "tt26736843",
+    "movie_title": "The Watchers",
+    "movie_year": 2024,
+    "title": "The Watchers (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Watchers_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Watchers+%28film%29&oldid=1378832047",
+    "source_revision_id": "1378832047",
+    "retrieved_at_utc": "2026-11-07T08:47:39.747424+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In February 2023, New Line Cinema announced it would produce The Watchers, written and directed by Ishana Night Shyamalan in her feature directorial debut. That April, Dakota Fanning and Georgina Campbell joined the cast. Principal photography took place in Dublin, Wicklow and Galway from July to September 2023. In mid-July, production was granted an interim agreement to continue filming during the 2023 SAG-AFTRA strike. The film was self-financed by Ishana's father, M. Night Shyamalan, and sold to Warner Bros. for $30 million.\n",
+    "text_sha256": "f94dce805510280ae128f0d41a44a5ace7deaee14a774dcd3c01f714693bb890",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt26736843_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 12",
+        "local_start": 0,
+        "local_end": 533
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "New Line Cinema",
+        "target_url": "https://en.wikipedia.org/wiki/New_Line_Cinema",
+        "observed_target_title": "New Line Cinema"
+      },
+      {
+        "anchor_text": "Ishana Night Shyamalan",
+        "target_url": "https://en.wikipedia.org/wiki/Ishana_Night_Shyamalan",
+        "observed_target_title": "Ishana Night Shyamalan"
+      },
+      {
+        "anchor_text": "Dakota Fanning",
+        "target_url": "https://en.wikipedia.org/wiki/Dakota_Fanning",
+        "observed_target_title": "Dakota Fanning"
+      },
+      {
+        "anchor_text": "Georgina Campbell",
+        "target_url": "https://en.wikipedia.org/wiki/Georgina_Campbell",
+        "observed_target_title": "Georgina Campbell"
+      },
+      {
+        "anchor_text": "Principal photography",
+        "target_url": "https://en.wikipedia.org/wiki/Principal_photography",
+        "observed_target_title": "Principal photography"
+      },
+      {
+        "anchor_text": "Dublin",
+        "target_url": "https://en.wikipedia.org/wiki/Dublin",
+        "observed_target_title": "Dublin"
+      },
+      {
+        "anchor_text": "Wicklow",
+        "target_url": "https://en.wikipedia.org/wiki/Wicklow",
+        "observed_target_title": "Wicklow"
+      },
+      {
+        "anchor_text": "Galway",
+        "target_url": "https://en.wikipedia.org/wiki/Galway",
+        "observed_target_title": "Galway"
+      },
+      {
+        "anchor_text": "2023 SAG-AFTRA strike",
+        "target_url": "https://en.wikipedia.org/wiki/2023_SAG-AFTRA_strike",
+        "observed_target_title": "2023 SAG-AFTRA strike"
+      },
+      {
+        "anchor_text": "M. Night Shyamalan",
+        "target_url": "https://en.wikipedia.org/wiki/M._Night_Shyamalan",
+        "observed_target_title": "M. Night Shyamalan"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt26736843"
+    ],
+    "source_api_response_sha256": "8f2331dffbc2bf24fd8551a042b4b5bda381fced91de324fac92afd9d85334ba",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "validated_at_utc": "2026-10-24T11:23:46.793253+00:00",
+  "archive_replay_passed": true,
+  "facts": 8,
+  "works": 7,
+  "only_development_inputs": true,
+  "unique_evidence_and_endpoint_pairs": true,
+  "tampered_bundle_rejected_before_database_use": true,
+  "new_scripts_compile": true,
+  "live_graph_integration_test": "BLOCKED: stopped database and DBMS launcher log access denied",
+  "all_five_queries_executed": false
+}

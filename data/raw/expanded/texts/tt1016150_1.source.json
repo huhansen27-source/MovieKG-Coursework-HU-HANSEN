@@ -1,0 +1,104 @@
+{
+  "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+  "movie_id": "tt1016150",
+  "movie_title": "All Quiet on the Western Front",
+  "movie_year": 2022,
+  "title": "All Quiet on the Western Front (2022 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(2022_film)",
+  "source_revision_id": "1380212508",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=All+Quiet+on+the+Western+Front+%282022+film%29&oldid=1380212508",
+  "retrieved_at_utc": "2026-10-23T21:33:11.207864+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+  "text": "All Quiet on the Western Front (German: Im Westen nichts Neues, lit. 'Nothing New in the West') is a 2022 German epic anti-war film based on the 1929 novel of the same name by Erich Maria Remarque. It is the third film adaptation of the book, after the 1930 and 1979 versions. Co-written, directed and co-produced by Edward Berger, it stars Felix Kammerer, Albrecht Schuch, Daniel Brühl, Sebastian Hülk, Aaron Hilmer, Edin Hasanovic, and Devid Striesow.\n",
+  "local_text_path": "data/raw/expanded/texts/tt1016150_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 453
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "German",
+      "target_url": "https://en.wikipedia.org/wiki/German_language",
+      "observed_target_title": "German language"
+    },
+    {
+      "anchor_text": "lit.",
+      "target_url": "https://en.wikipedia.org/wiki/Literal_translation",
+      "observed_target_title": "Literal translation"
+    },
+    {
+      "anchor_text": "anti-war film",
+      "target_url": "https://en.wikipedia.org/wiki/List_of_anti-war_films",
+      "observed_target_title": "List of anti-war films"
+    },
+    {
+      "anchor_text": "the 1929 novel",
+      "target_url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front",
+      "observed_target_title": "All Quiet on the Western Front"
+    },
+    {
+      "anchor_text": "Erich Maria Remarque",
+      "target_url": "https://en.wikipedia.org/wiki/Erich_Maria_Remarque",
+      "observed_target_title": "Erich Maria Remarque"
+    },
+    {
+      "anchor_text": "1930",
+      "target_url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(1930_film)",
+      "observed_target_title": "All Quiet on the Western Front (1930 film)"
+    },
+    {
+      "anchor_text": "1979",
+      "target_url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(1979_film)",
+      "observed_target_title": "All Quiet on the Western Front (1979 film)"
+    },
+    {
+      "anchor_text": "Edward Berger",
+      "target_url": "https://en.wikipedia.org/wiki/Edward_Berger",
+      "observed_target_title": "Edward Berger"
+    },
+    {
+      "anchor_text": "Felix Kammerer",
+      "target_url": "https://en.wikipedia.org/wiki/Felix_Kammerer",
+      "observed_target_title": "Felix Kammerer"
+    },
+    {
+      "anchor_text": "Albrecht Schuch",
+      "target_url": "https://en.wikipedia.org/wiki/Albrecht_Schuch",
+      "observed_target_title": "Albrecht Schuch"
+    },
+    {
+      "anchor_text": "Daniel Brühl",
+      "target_url": "https://en.wikipedia.org/wiki/Daniel_Br%C3%BChl",
+      "observed_target_title": "Daniel Brühl"
+    },
+    {
+      "anchor_text": "Aaron Hilmer",
+      "target_url": "https://en.wikipedia.org/wiki/Aaron_Hilmer",
+      "observed_target_title": "Aaron Hilmer"
+    },
+    {
+      "anchor_text": "Devid Striesow",
+      "target_url": "https://en.wikipedia.org/wiki/Devid_Striesow",
+      "observed_target_title": "Devid Striesow"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "ee66a9ca1c2d2796e1d2c011fbd093af78899a9d5d8c50cb7677a746cc411362",
+  "observed_imdb_ids": [
+    "tt1016150"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

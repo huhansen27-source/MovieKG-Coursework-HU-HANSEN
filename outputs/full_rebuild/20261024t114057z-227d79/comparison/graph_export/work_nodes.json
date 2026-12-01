@@ -1,0 +1,65 @@
+[
+  {
+    "properties": {
+      "work_id": "work:aravind-adiga:the-white-tiger",
+      "aliases": [],
+      "author": "Aravind Adiga",
+      "kind": "novel",
+      "title": "The White Tiger"
+    }
+  },
+  {
+    "properties": {
+      "work_id": "work:daphne-du-maurier:rebecca",
+      "aliases": [],
+      "author": "Daphne du Maurier",
+      "kind": "novel",
+      "title": "Rebecca"
+    }
+  },
+  {
+    "properties": {
+      "work_id": "work:delia-owens:where-the-crawdads-sing",
+      "aliases": [],
+      "author": "Delia Owens",
+      "kind": "novel",
+      "title": "Where the Crawdads Sing"
+    }
+  },
+  {
+    "properties": {
+      "work_id": "work:frank-herbert:dune",
+      "aliases": [],
+      "author": "Frank Herbert",
+      "kind": "novel",
+      "title": "Dune"
+    }
+  },
+  {
+    "properties": {
+      "work_id": "work:louis-bayard:the-pale-blue-eye",
+      "aliases": [],
+      "author": "Louis Bayard",
+      "kind": "novel",
+      "title": "The Pale Blue Eye"
+    }
+  },
+  {
+    "properties": {
+      "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+      "aliases": [],
+      "author": "Nancy Springer",
+      "kind": "novel",
+      "title": "The Case of the Missing Marquess"
+    }
+  },
+  {
+    "properties": {
+      "work_id": "work:paulette-jiles:news-of-the-world",
+      "aliases": [],
+      "author": "Paulette Jiles",
+      "kind": "novel",
+      "title": "News of the World"
+    }
+  }
+]

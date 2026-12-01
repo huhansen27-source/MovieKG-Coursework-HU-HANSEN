@@ -1,0 +1,67 @@
+{
+  "frozen_at_utc": "2026-10-23T21:49:01.224068+00:00",
+  "freeze_sha256": "2da9814f76ecece39cfe505381da045550d699efc2c80a197e5faf4c5ca79eca",
+  "dataset_lock_sha256": "e1b4688882f876d52ad25958c598ee1e8da42a4bb29cccb7cc31490f7d2b7978",
+  "evaluation_sha256": "33ad3582b291d72838486c5d5f096ff7a58ee57c666bca4fe7007090ee5769f8",
+  "status": "raw_and_adapted_predictions_frozen_before_human_correction",
+  "methods": [
+    {
+      "variant": "baseline",
+      "run_id": "20261023T214900Z_c4b2939d_baseline",
+      "run_directory": "outputs/task2/evaluation/predictions/runs/20261023T214900Z_c4b2939d_baseline",
+      "prediction_path": "outputs/task2/evaluation/predictions/runs/20261023T214900Z_c4b2939d_baseline/entity_relation_predictions.jsonl",
+      "artifact_hashes": {
+        "accepted_results.csv": "c9fb78c3092d059df7cbf8318abfda6ae8847ce449b8588ca4e069bce4bda13c",
+        "entity_relation_predictions.jsonl": "f96466e03123f8bbd54e59554d9384a1cf04f3bd31745bb21bdc382107931642",
+        "evidence.jsonl": "4a8a555afd810e1e0384a95fd6f5ffae9eae28adc7b5c5c2d8d455ed51395699",
+        "extraction_results.csv": "14f93ff44bbe146792e63808bb846f1356590beb44250dd4806972d62c920083",
+        "input_documents.jsonl": "33ad3582b291d72838486c5d5f096ff7a58ee57c666bca4fe7007090ee5769f8",
+        "input_work_registry.jsonl": "d22546a070556378c9a8c85490275ce91270be01bc5bb65c38eaebf72d3d5fb5",
+        "movie_identity_snapshot.json": "4844b8215b6ede1492feb3a16c154b1819d3b6fd15ed4bc9e7fa9b2c0f5f3028",
+        "raw_candidates.jsonl": "c0f2b18909a5559404f1bb1079dc2cf87110ea9bd7b534c037c7be77850bf81a",
+        "rejected_candidates.csv": "c9fb78c3092d059df7cbf8318abfda6ae8847ce449b8588ca4e069bce4bda13c",
+        "rules.json": "28fdaf72168ad95a252b60b4ec8ef416c76091158fe913492e6649e4ed37be64",
+        "run.json": "2d6418095f3e8737abec2ff60474b71e55e4498b2a2347a3a818220f3297f33a",
+        "run_text_extraction.py": "6b13b9fab834cfc96593a101ee4871ae9e0121f6e54fbf18435bdf8f74681ff6",
+        "text_extraction.py": "38ce3117a3d946e63a4aee1db4191c9d03ff83b3d3298639823e0f849a9572d4",
+        "unresolved_matches.csv": "14f93ff44bbe146792e63808bb846f1356590beb44250dd4806972d62c920083"
+      },
+      "raw_candidates": 11,
+      "accepted": 0,
+      "rejected": 0,
+      "unresolved_candidates": 11,
+      "entity_mentions": 21,
+      "textual_relations": 7,
+      "unresolved_entity_mentions": 13
+    },
+    {
+      "variant": "improved",
+      "run_id": "20261023T214900Z_c4b2939d_improved",
+      "run_directory": "outputs/task2/evaluation/predictions/runs/20261023T214900Z_c4b2939d_improved",
+      "prediction_path": "outputs/task2/evaluation/predictions/runs/20261023T214900Z_c4b2939d_improved/entity_relation_predictions.jsonl",
+      "artifact_hashes": {
+        "accepted_results.csv": "c9fb78c3092d059df7cbf8318abfda6ae8847ce449b8588ca4e069bce4bda13c",
+        "entity_relation_predictions.jsonl": "af8a4cd89ab762dba1f5f6ed44a3e2d81bc8153eabbf905b76888cf67ba946f6",
+        "evidence.jsonl": "aafeccb8b2e64e8d4a803e55b7422145374b58e0a484f1ab9ea780f0e6bbfc85",
+        "extraction_results.csv": "20e021529d2c6181d0f0522fc4607833038f8ecd56bd73f850bb89fec5c53cdb",
+        "input_documents.jsonl": "33ad3582b291d72838486c5d5f096ff7a58ee57c666bca4fe7007090ee5769f8",
+        "input_work_registry.jsonl": "d22546a070556378c9a8c85490275ce91270be01bc5bb65c38eaebf72d3d5fb5",
+        "movie_identity_snapshot.json": "4844b8215b6ede1492feb3a16c154b1819d3b6fd15ed4bc9e7fa9b2c0f5f3028",
+        "raw_candidates.jsonl": "e5dbc2b01d8683c8af317fbb8dade2a6329a395f885c62a0f7536500566fd699",
+        "rejected_candidates.csv": "4b86642351c6d7e2edcd0b05fcf03eee5b59f679b18e2cd98e5c2a729d48efab",
+        "rules.json": "ed868770bffd9921341c222add8481a6209de194886426801091d5d68cb5c9c1",
+        "run.json": "0bc2c0860bdebbdd47c971024eba770d42feba655fe59e3bb2877fd9125a89f9",
+        "run_text_extraction.py": "6b13b9fab834cfc96593a101ee4871ae9e0121f6e54fbf18435bdf8f74681ff6",
+        "text_extraction.py": "38ce3117a3d946e63a4aee1db4191c9d03ff83b3d3298639823e0f849a9572d4",
+        "unresolved_matches.csv": "74799213253e5c55c9d7d74a099b5349698840bc9161f46bad649f30b121edb9"
+      },
+      "raw_candidates": 16,
+      "accepted": 0,
+      "rejected": 1,
+      "unresolved_candidates": 15,
+      "entity_mentions": 27,
+      "textual_relations": 8,
+      "unresolved_entity_mentions": 19
+    }
+  ]
+}

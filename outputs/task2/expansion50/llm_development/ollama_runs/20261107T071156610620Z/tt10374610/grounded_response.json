@@ -1,0 +1,72 @@
+{
+  "movie_id": "tt10374610",
+  "documents": [
+    {
+      "document_id": "doc:sha256:3d01c444e3405e50bff1c4994d684e2970b1b1af8927f885748c46df29923928",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 13,
+          "text": "The Long Walk",
+          "canonical_title": "The Long Walk",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 123,
+          "end": 133,
+          "text": "1979 novel",
+          "canonical_title": "The Long Walk",
+          "author": "Stephen King",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt10374610",
+          "work_title": "The Long Walk",
+          "work_author": "Stephen King",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 104,
+            "end": 150,
+            "text": "It is based on the 1979 novel by Stephen King."
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:3d01c444e3405e50bff1c4994d684e2970b1b1af8927f885748c46df29923928",
+              "start": 104,
+              "end": 150,
+              "text": "It is based on the 1979 novel by Stephen King."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:023ac4e990983e997588bdf85dabdcfaea7111e5ef590ac593b097bbcee8cf0a",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:7fd55c5266c51ff48dd19092f29bce4473b5ce850545be9b0980808b178336c6",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 328,
+          "end": 341,
+          "text": "The Long Walk",
+          "canonical_title": "The Long Walk",
+          "author": null,
+          "kind": "film"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

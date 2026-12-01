@@ -1,0 +1,44 @@
+[
+  {
+    "document_id": "doc:sha256:86b512955c861776726ea26948fb56b45a93c1f3230d824fb96d7f68c7a47121",
+    "original": [
+      0,
+      17
+    ],
+    "grounded": [
+      0,
+      13
+    ],
+    "text": "Lonely Planet",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:796911b072855a1a9eaec7e917ab25767487c48b36babb35b48684b9b2a83998",
+    "original": [
+      145,
+      160
+    ],
+    "grounded": [
+      123,
+      135
+    ],
+    "text": "latest novel",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:463fd70ff24c2c6c5061ad9fddef02472b6af3419deeaaf81130fafee9175d14",
+    "original": [
+      106,
+      124
+    ],
+    "grounded": [
+      68,
+      79
+    ],
+    "text": "debut novel",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

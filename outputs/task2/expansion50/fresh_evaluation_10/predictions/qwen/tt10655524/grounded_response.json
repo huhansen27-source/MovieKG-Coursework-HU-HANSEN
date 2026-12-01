@@ -1,0 +1,72 @@
+{
+  "movie_id": "tt10655524",
+  "documents": [
+    {
+      "document_id": "doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 15,
+          "text": "It Ends with Us",
+          "canonical_title": "It Ends with Us",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 129,
+          "end": 134,
+          "text": "novel",
+          "canonical_title": "It Ends with Us",
+          "author": "Colleen Hoover",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt10655524",
+          "work_title": "It Ends with Us",
+          "work_author": "Colleen Hoover",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 111,
+            "end": 152,
+            "text": "based on the 2016 novel by Colleen Hoover"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+              "start": 111,
+              "end": 152,
+              "text": "based on the 2016 novel by Colleen Hoover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:c70f3abf15f89d8b5494770ec51ffec120a49f83b459b9714bc8045eea77076e",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:c4dcbcceec48c0614d372af32a66a9310dbfb6139fc370364f1295f23678fda1",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 42,
+          "end": 47,
+          "text": "novel",
+          "canonical_title": null,
+          "author": null,
+          "kind": "novel"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "collected_at_utc": "2026-10-23T20:39:01.099135+00:00",
+  "split": "development",
+  "count": 5,
+  "limitations": "Short positive development snippets, not full articles, representative corpus, extraction results or held-out evaluation annotations.",
+  "films": [
+    {
+      "movie_id": "tt1160419",
+      "movie_title": "Dune: Part One",
+      "movie_year": 2021,
+      "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+      "source_url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+      "candidate_work_title": "Dune",
+      "candidate_work_author": "Frank Herbert",
+      "candidate_work_kind": "novel",
+      "adaptation_check": "Explicit adaptation wording observed in article prose; source context retained.",
+      "check_method": "Assistant source inspection; not human gold annotation or automated extraction output.",
+      "selection_note": "The adaptation clause has an anaphoric subject; resolve the movie using article title/year and the preceding on-screen title. The linked novel identifies the work.",
+      "saved_word_count": 18
+    },
+    {
+      "movie_id": "tt15239678",
+      "movie_title": "Dune: Part Two",
+      "movie_year": 2024,
+      "document_id": "doc:sha256:71343eda3e08b3c7aeac3cd979eed32727c8a22156bf70566a64e28f42c951cd",
+      "source_url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+      "candidate_work_title": "Dune",
+      "candidate_work_author": "Frank Herbert",
+      "candidate_work_kind": "novel",
+      "adaptation_check": "Explicit adaptation wording observed in article prose; source context retained.",
+      "check_method": "Assistant source inspection; not human gold annotation or automated extraction output.",
+      "selection_note": "The prose explicitly identifies a two-part literary adaptation, not merely a sequel relationship.",
+      "saved_word_count": 19
+    },
+    {
+      "movie_id": "tt6571548",
+      "movie_title": "The White Tiger",
+      "movie_year": 2021,
+      "document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+      "source_url": "https://en.wikipedia.org/wiki/The_White_Tiger_(2021_film)",
+      "candidate_work_title": "The White Tiger",
+      "candidate_work_author": "Aravind Adiga",
+      "candidate_work_kind": "novel",
+      "adaptation_check": "Explicit adaptation wording observed in article prose; source context retained.",
+      "check_method": "Assistant source inspection; not human gold annotation or automated extraction output.",
+      "selection_note": "The work title is resolved through the body hyperlink, not supplied as missing prose. Preserve the link context for later matching.",
+      "saved_word_count": 10
+    },
+    {
+      "movie_id": "tt7846844",
+      "movie_title": "Enola Holmes",
+      "movie_year": 2020,
+      "document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+      "source_url": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)",
+      "candidate_work_title": "The Case of the Missing Marquess",
+      "candidate_work_author": "Nancy Springer",
+      "candidate_work_kind": "novel",
+      "adaptation_check": "Explicit adaptation wording observed in article prose; source context retained.",
+      "check_method": "Assistant source inspection; not human gold annotation or automated extraction output.",
+      "selection_note": "Two distinct source spans identify the author/type and specific first book. The original novel is not titled Enola Holmes; the series is not the Work target.",
+      "saved_word_count": 24
+    },
+    {
+      "movie_id": "tt14138650",
+      "movie_title": "The Pale Blue Eye",
+      "movie_year": 2022,
+      "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+      "source_url": "https://en.wikipedia.org/wiki/The_Pale_Blue_Eye",
+      "candidate_work_title": "The Pale Blue Eye",
+      "candidate_work_author": "Louis Bayard",
+      "candidate_work_kind": "novel",
+      "adaptation_check": "Explicit adaptation wording observed in article prose; source context retained.",
+      "check_method": "Assistant source inspection; not human gold annotation or automated extraction output.",
+      "selection_note": "Use the IMDb/theatrical year 2022; Netflix streaming began in 2023. The novel title is resolved from the source body link and same-title context.",
+      "saved_word_count": 22
+    }
+  ]
+}

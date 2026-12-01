@@ -1,0 +1,64 @@
+{
+  "methods": {
+    "baseline": {
+      "predicted_relations": 5,
+      "missing_movie_id": 0,
+      "missing_work_id": 5,
+      "both_ids_present": 0,
+      "exact_text_matches": 2,
+      "exact_text_matches_missing_work_id": 2,
+      "exact_text_matches_missing_movie_id": 0
+    },
+    "improved": {
+      "predicted_relations": 5,
+      "missing_movie_id": 0,
+      "missing_work_id": 5,
+      "both_ids_present": 0,
+      "exact_text_matches": 2,
+      "exact_text_matches_missing_work_id": 2,
+      "exact_text_matches_missing_movie_id": 0
+    },
+    "context": {
+      "predicted_relations": 5,
+      "missing_movie_id": 0,
+      "missing_work_id": 5,
+      "both_ids_present": 0,
+      "exact_text_matches": 5,
+      "exact_text_matches_missing_work_id": 5,
+      "exact_text_matches_missing_movie_id": 0
+    },
+    "qwen": {
+      "predicted_relations": 4,
+      "missing_movie_id": 0,
+      "missing_work_id": 4,
+      "both_ids_present": 0,
+      "exact_text_matches": 0,
+      "exact_text_matches_missing_work_id": 0,
+      "exact_text_matches_missing_movie_id": 0
+    },
+    "qwen_rule_screened": {
+      "predicted_relations": 0,
+      "missing_movie_id": 0,
+      "missing_work_id": 0,
+      "both_ids_present": 0,
+      "exact_text_matches": 0,
+      "exact_text_matches_missing_work_id": 0,
+      "exact_text_matches_missing_movie_id": 0
+    }
+  },
+  "reference_work_ids": [
+    "work:a-m-shine:the-watchers",
+    "work:colleen-hoover:it-ends-with-us",
+    "work:rachel-yoder:nightbitch",
+    "work:robinne-lee:the-idea-of-you",
+    "work:scott-westerfeld:uglies",
+    "work:sigrid-nunez:what-are-you-going-through",
+    "work:stephen-king:salems-lot"
+  ],
+  "reference_work_ids_present_by_registry": {
+    "baseline_registry.jsonl": [],
+    "context_registry.jsonl": []
+  },
+  "prediction_lock_sha256": "2733d3f955f0184c3ef03c486bb1bcb68571ac50a707a82f252329422c2de3a4",
+  "gold_sha256": "926330996aa92f276590491ed5836a9a9ea37786e17987ca2af6e4e97ddde301"
+}

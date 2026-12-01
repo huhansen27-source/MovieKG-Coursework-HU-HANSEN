@@ -1,0 +1,58 @@
+[
+  {
+    "document_id": "doc:sha256:08473f99778809591e20aa6b4356fc41a23379dcba5c01c51184ce7b40dcdf8f",
+    "original": [
+      63,
+      89
+    ],
+    "grounded": [
+      77,
+      92
+    ],
+    "text": "The Nickel Boys",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:08473f99778809591e20aa6b4356fc41a23379dcba5c01c51184ce7b40dcdf8f",
+    "original": [
+      49,
+      103
+    ],
+    "grounded": [
+      53,
+      112
+    ],
+    "text": "based on the 2019 novel The Nickel Boys by Colson Whitehead",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:08473f99778809591e20aa6b4356fc41a23379dcba5c01c51184ce7b40dcdf8f",
+    "original": [
+      49,
+      103
+    ],
+    "grounded": [
+      53,
+      112
+    ],
+    "text": "based on the 2019 novel The Nickel Boys by Colson Whitehead",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:df79752fff9b7dfdc04956162a1799094b6cf55c4e9beefc12fa3fc549308b60",
+    "original": [
+      0,
+      12
+    ],
+    "grounded": [
+      0,
+      11
+    ],
+    "text": "Nickel Boys",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

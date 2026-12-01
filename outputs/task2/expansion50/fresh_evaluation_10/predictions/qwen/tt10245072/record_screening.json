@@ -1,0 +1,67 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "source_guarded",
+      "reasons": [
+        "explicit_subject_conflicts_with_article_movie"
+      ]
+    },
+    {
+      "document_id": "doc:sha256:2143abe8c695aaf8231bd3d71d247f5c0436ead67dcaa0f9c832a87e65fb8e42",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:2143abe8c695aaf8231bd3d71d247f5c0436ead67dcaa0f9c832a87e65fb8e42",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    },
+    {
+      "document_id": "doc:sha256:2143abe8c695aaf8231bd3d71d247f5c0436ead67dcaa0f9c832a87e65fb8e42",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    }
+  ],
+  "invalid_entities": 1,
+  "invalid_relations": 1,
+  "raw_relations": 2,
+  "raw_supported_relations": 2,
+  "relation_outcomes": {
+    "source_guarded": 1,
+    "invalid_record": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

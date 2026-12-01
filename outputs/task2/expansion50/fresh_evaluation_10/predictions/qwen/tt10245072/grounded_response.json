@@ -1,0 +1,72 @@
+{
+  "movie_id": "tt10245072",
+  "documents": [
+    {
+      "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 12,
+          "text": "'Salem's Lot",
+          "canonical_title": null,
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 115,
+          "end": 120,
+          "text": "novel",
+          "canonical_title": "'Salem's Lot",
+          "author": "Stephen King",
+          "kind": "Novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt10245072",
+          "work_title": "'Salem's Lot",
+          "work_author": "Stephen King",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 115,
+            "end": 120,
+            "text": "novel"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+              "start": 97,
+              "end": 136,
+              "text": "based on the 1975 novel by Stephen King"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:9b75931695d9fae9c967f5f1005a369da72c570402cb355bc2d7238e1908bc97",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:2143abe8c695aaf8231bd3d71d247f5c0436ead67dcaa0f9c832a87e65fb8e42",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 12,
+          "text": "'Salem's Lot",
+          "canonical_title": null,
+          "author": null,
+          "kind": null
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

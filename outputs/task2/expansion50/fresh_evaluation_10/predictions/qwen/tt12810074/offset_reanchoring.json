@@ -1,0 +1,86 @@
+[
+  {
+    "document_id": "doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946",
+    "original": [
+      96,
+      105
+    ],
+    "grounded": [
+      0,
+      10
+    ],
+    "text": "Nightbitch",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946",
+    "original": [
+      96,
+      105
+    ],
+    "grounded": [
+      0,
+      10
+    ],
+    "text": "Nightbitch",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946",
+    "original": [
+      84,
+      123
+    ],
+    "grounded": [
+      111,
+      166
+    ],
+    "text": "based on the 2021 novel by Rachel Yoder. The film stars",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:aac66b4697fdfb48f062867d4a1eb62d6d597dbda002742a0db723fb08c54165",
+    "original": [
+      71,
+      80
+    ],
+    "grounded": [
+      82,
+      92
+    ],
+    "text": "Nightbitch",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:aac66b4697fdfb48f062867d4a1eb62d6d597dbda002742a0db723fb08c54165",
+    "original": [
+      71,
+      80
+    ],
+    "grounded": [
+      82,
+      92
+    ],
+    "text": "Nightbitch",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:aac66b4697fdfb48f062867d4a1eb62d6d597dbda002742a0db723fb08c54165",
+    "original": [
+      59,
+      126
+    ],
+    "grounded": [
+      14,
+      117
+    ],
+    "text": "Annapurna Pictures acquired the film rights to the then-unpublished Nightbitch, written by Rachel Yoder",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

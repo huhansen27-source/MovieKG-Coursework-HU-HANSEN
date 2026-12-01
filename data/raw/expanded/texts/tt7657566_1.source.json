@@ -1,0 +1,69 @@
+{
+  "document_id": "doc:sha256:8eee959996526c030f34b8a730b6e3be18acbc2c39b1e1434a4602d5978d2b86",
+  "movie_id": "tt7657566",
+  "movie_title": "Death on the Nile",
+  "movie_year": 2022,
+  "title": "Death on the Nile (2022 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Death_on_the_Nile_(2022_film)",
+  "source_revision_id": "1380145082",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Death+on+the+Nile+%282022+film%29&oldid=1380145082",
+  "retrieved_at_utc": "2026-10-23T21:47:55.695654+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "8eee959996526c030f34b8a730b6e3be18acbc2c39b1e1434a4602d5978d2b86",
+  "text": "Death on the Nile is a 2022 mystery film directed by Kenneth Branagh from a screenplay by Michael Green, based on the 1937 novel of the same name by Agatha Christie, and the second big screen adaptation of Christie's novel, following the 1978 film.\n",
+  "local_text_path": "data/raw/expanded/texts/tt7657566_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 248
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "mystery film",
+      "target_url": "https://en.wikipedia.org/wiki/Mystery_film",
+      "observed_target_title": "Mystery film"
+    },
+    {
+      "anchor_text": "Kenneth Branagh",
+      "target_url": "https://en.wikipedia.org/wiki/Kenneth_Branagh",
+      "observed_target_title": "Kenneth Branagh"
+    },
+    {
+      "anchor_text": "Michael Green",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Green_(writer)",
+      "observed_target_title": "Michael Green (writer)"
+    },
+    {
+      "anchor_text": "of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/Death_on_the_Nile",
+      "observed_target_title": "Death on the Nile"
+    },
+    {
+      "anchor_text": "Agatha Christie",
+      "target_url": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "observed_target_title": "Agatha Christie"
+    },
+    {
+      "anchor_text": "1978 film",
+      "target_url": "https://en.wikipedia.org/wiki/Death_on_the_Nile_(1978_film)",
+      "observed_target_title": "Death on the Nile (1978 film)"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "7ccc60178f20253f27b953286f0e6d5097d912b4165883257ac904c9077c9dfc",
+  "observed_imdb_ids": [
+    "tt7657566"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

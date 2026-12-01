@@ -1,0 +1,58 @@
+[
+  {
+    "document_id": "doc:sha256:c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d",
+    "original": [
+      0,
+      6
+    ],
+    "grounded": [
+      0,
+      8
+    ],
+    "text": "Conclave",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d",
+    "original": [
+      104,
+      112
+    ],
+    "grounded": [
+      119,
+      124
+    ],
+    "text": "novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d",
+    "original": [
+      86,
+      104
+    ],
+    "grounded": [
+      101,
+      141
+    ],
+    "text": "based on the 2016 novel by Robert Harris",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d",
+    "original": [
+      86,
+      104
+    ],
+    "grounded": [
+      101,
+      141
+    ],
+    "text": "based on the 2016 novel by Robert Harris",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

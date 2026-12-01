@@ -1,0 +1,14 @@
+{
+  "status": "prepared_awaiting_model_configuration",
+  "prompt_version": "development-grounded-adaptations-1",
+  "requests": 30,
+  "input_documents": 96,
+  "development_films": 30,
+  "api_calls_performed": 0,
+  "model": null,
+  "provider": null,
+  "requests_sha256": "bfa5829ccae95c1b8b252955683822409ae830a3929c377d97fca774ea833ae9",
+  "new_evaluation_texts_accessed": false,
+  "input_policy": "No human decisions, accepted film/work answer pairs or review seed labels are included in requests.",
+  "output_policy": "Preserve complete raw responses and request/model/settings metadata; validate structural grounding separately from semantic correctness. No direct graph import."
+}

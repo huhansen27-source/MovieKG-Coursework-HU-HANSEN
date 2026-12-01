@@ -1,0 +1,124 @@
+{
+  "movie_id": "tt6571548",
+  "documents": [
+    {
+      "document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 34,
+          "end": 60,
+          "text": "Aravind Adiga's 2008 novel",
+          "canonical_title": null,
+          "author": "Aravind Adiga",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt6571548",
+          "work_title": "Aravind Adiga's 2008 novel",
+          "work_author": "Aravind Adiga",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 17,
+            "end": 60,
+            "text": "An adaptation of Aravind Adiga's 2008 novel"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+              "start": 17,
+              "end": 60,
+              "text": "An adaptation of Aravind Adiga's 2008 novel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:4f446095a1991ed6e9356a6e9a665d2e02e4be2ffe87ba0da7ebac7058d2ff4f",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 302,
+          "end": 328,
+          "text": "Aravind Adiga's 2008 novel",
+          "canonical_title": null,
+          "author": "Aravind Adiga",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt6571548",
+          "work_title": "Aravind Adiga's 2008 novel",
+          "work_author": "Aravind Adiga",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 285,
+            "end": 328,
+            "text": "An adaptation of Aravind Adiga's 2008 novel"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:4f446095a1991ed6e9356a6e9a665d2e02e4be2ffe87ba0da7ebac7058d2ff4f",
+              "start": 285,
+              "end": 328,
+              "text": "An adaptation of Aravind Adiga's 2008 novel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:50cb2dfd3a6e552054de3e24eda449b1d27bdaa134ae547bc68c7127015c4d2f",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:620373cae152c5664a5c7166eb06cc2f1494aacab05eef8891e815a1ba7b0ab5",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 98,
+          "end": 107,
+          "text": "the novel",
+          "canonical_title": null,
+          "author": null,
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "uncertain",
+          "subject_movie_id": "tt6571548",
+          "work_title": "the novel",
+          "work_author": null,
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 77,
+            "end": 124,
+            "text": "a film adaptation of the novel was in the works"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:620373cae152c5664a5c7166eb06cc2f1494aacab05eef8891e815a1ba7b0ab5",
+              "start": 77,
+              "end": 124,
+              "text": "a film adaptation of the novel was in the works"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

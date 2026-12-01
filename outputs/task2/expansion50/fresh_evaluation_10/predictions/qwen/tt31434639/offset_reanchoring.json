@@ -1,0 +1,16 @@
+[
+  {
+    "document_id": "doc:sha256:862c75b55d13350c4602306df82e51e3e1656438b14883d4387d62e7b2dd9024",
+    "original": [
+      78,
+      125
+    ],
+    "grounded": [
+      108,
+      178
+    ],
+    "text": "Based on Mendoza's experiences during the Iraq War as a U.S. Navy SEAL",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

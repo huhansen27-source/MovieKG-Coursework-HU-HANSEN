@@ -1,0 +1,9 @@
+{
+  "locked_at_utc": "2026-11-07T08:49:32.610711+00:00",
+  "freeze_sha256": "7cdc9303e1b8d1ced641598baff074fe2a887e9c57772247069429db23fb768a",
+  "documents_sha256": "14c9f07b648c4a7a98fe4ec9cde3e54315a2be6d5dc3a880ee984cc5be87c76b",
+  "annotation_packet_sha256": "f9093609037789ad778792a2a4435f1c250aa48c3e3b73a2a49435ef2c732f71",
+  "films": 10,
+  "documents": 30,
+  "disjoint_from_development_and_old_evaluation": true
+}

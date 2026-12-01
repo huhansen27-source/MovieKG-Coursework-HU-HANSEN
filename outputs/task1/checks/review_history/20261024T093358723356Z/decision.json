@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-10-24T09:33:58.723356+00:00",
+  "reviewer": "HANSEN HU",
+  "sample_ids": [
+    "S01",
+    "S02"
+  ],
+  "status": "APPROVED",
+  "user_confirmation": "Agrees; reviewer HANSEN HU.",
+  "review_mode": "chat comparison of source excerpt and saved graph audit",
+  "confirmation_language": "English translation of the original reviewer statement"
+}

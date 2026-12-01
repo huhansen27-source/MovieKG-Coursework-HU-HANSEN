@@ -1,0 +1,258 @@
+[
+  {
+    "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+    "movie_id": "tt10245072",
+    "movie_title": "Salem's Lot",
+    "movie_year": 2024,
+    "title": "'Salem's Lot (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/'Salem's_Lot_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=%27Salem%27s+Lot+%28film%29&oldid=1382308026",
+    "source_revision_id": "1382308026",
+    "retrieved_at_utc": "2026-11-07T08:49:06.097965+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "'Salem's Lot is a 2024 American supernatural horror film written and directed by Gary Dauberman, based on the 1975 novel by Stephen King. The film stars Lewis Pullman, Makenzie Leigh, Alfre Woodard, John Benjamin Hickey, Bill Camp, Jordan Preston Carter, Nicholas Crovetti, Spencer Treat Clark, William Sadler, and Pilou Asbæk. It is the first feature film adaptation of the book, preceded by television miniseries versions from 1979 and from 2004. The plot centers on a writer who returns to his hometown of Jerusalem's Lot in search of inspiration, only to discover the presence of a vampire.\n",
+    "text_sha256": "a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt10245072_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 594
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "supernatural horror film",
+        "target_url": "https://en.wikipedia.org/wiki/Supernatural_horror_film",
+        "observed_target_title": "Supernatural horror film"
+      },
+      {
+        "anchor_text": "Gary Dauberman",
+        "target_url": "https://en.wikipedia.org/wiki/Gary_Dauberman",
+        "observed_target_title": "Gary Dauberman"
+      },
+      {
+        "anchor_text": "the 1975 novel",
+        "target_url": "https://en.wikipedia.org/wiki/%27Salem%27s_Lot",
+        "observed_target_title": "'Salem's Lot"
+      },
+      {
+        "anchor_text": "Stephen King",
+        "target_url": "https://en.wikipedia.org/wiki/Stephen_King",
+        "observed_target_title": "Stephen King"
+      },
+      {
+        "anchor_text": "Lewis Pullman",
+        "target_url": "https://en.wikipedia.org/wiki/Lewis_Pullman",
+        "observed_target_title": "Lewis Pullman"
+      },
+      {
+        "anchor_text": "Makenzie Leigh",
+        "target_url": "https://en.wikipedia.org/wiki/Makenzie_Leigh",
+        "observed_target_title": "Makenzie Leigh"
+      },
+      {
+        "anchor_text": "Alfre Woodard",
+        "target_url": "https://en.wikipedia.org/wiki/Alfre_Woodard",
+        "observed_target_title": "Alfre Woodard"
+      },
+      {
+        "anchor_text": "John Benjamin Hickey",
+        "target_url": "https://en.wikipedia.org/wiki/John_Benjamin_Hickey",
+        "observed_target_title": "John Benjamin Hickey"
+      },
+      {
+        "anchor_text": "Bill Camp",
+        "target_url": "https://en.wikipedia.org/wiki/Bill_Camp",
+        "observed_target_title": "Bill Camp"
+      },
+      {
+        "anchor_text": "Jordan Preston Carter",
+        "target_url": "https://en.wikipedia.org/wiki/Jordan_Preston_Carter",
+        "observed_target_title": "Jordan Preston Carter"
+      },
+      {
+        "anchor_text": "Spencer Treat Clark",
+        "target_url": "https://en.wikipedia.org/wiki/Spencer_Treat_Clark",
+        "observed_target_title": "Spencer Treat Clark"
+      },
+      {
+        "anchor_text": "William Sadler",
+        "target_url": "https://en.wikipedia.org/wiki/William_Sadler_(actor)",
+        "observed_target_title": "William Sadler (actor)"
+      },
+      {
+        "anchor_text": "Pilou Asbæk",
+        "target_url": "https://en.wikipedia.org/wiki/Pilou_Asb%C3%A6k",
+        "observed_target_title": "Pilou Asbæk"
+      },
+      {
+        "anchor_text": "television miniseries versions from 1979",
+        "target_url": "https://en.wikipedia.org/wiki/Salem%27s_Lot_(1979_miniseries)",
+        "observed_target_title": "Salem's Lot (1979 miniseries)"
+      },
+      {
+        "anchor_text": "from 2004",
+        "target_url": "https://en.wikipedia.org/wiki/Salem%27s_Lot_(2004_miniseries)",
+        "observed_target_title": "Salem's Lot (2004 miniseries)"
+      },
+      {
+        "anchor_text": "Jerusalem's Lot",
+        "target_url": "https://en.wikipedia.org/wiki/Jerusalem%27s_Lot_(Stephen_King)",
+        "observed_target_title": "Jerusalem's Lot (Stephen King)"
+      },
+      {
+        "anchor_text": "vampire",
+        "target_url": "https://en.wikipedia.org/wiki/Vampire",
+        "observed_target_title": "Vampire"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt10245072"
+    ],
+    "source_api_response_sha256": "790b4505e8557f9cafee8c1728f8c80815f7381b3b7713287b368c103ddc9ac2",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:9b75931695d9fae9c967f5f1005a369da72c570402cb355bc2d7238e1908bc97",
+    "movie_id": "tt10245072",
+    "movie_title": "Salem's Lot",
+    "movie_year": 2024,
+    "title": "'Salem's Lot (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/'Salem's_Lot_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=%27Salem%27s+Lot+%28film%29&oldid=1382308026",
+    "source_revision_id": "1382308026",
+    "retrieved_at_utc": "2026-11-07T08:49:06.097965+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In 1975, author Ben Mears returns to his former hometown of Jerusalem's Lot looking for inspiration for a new book. He befriends and starts a romantic relationship with Susan Norton, a young woman who lives locally with her overbearing mother and who yearns to leave the small town. Meanwhile, 11-year-old Mark Petrie finds himself the target of a bully at his new school, and meets school teacher Matt Burke. A strange European man named Straker opens an antique store in town and moves into the long-abandoned Marsten House, which has a history of murders. Straker has a large crate (covertly containing a coffin and his vampire master, Kurt Barlow) shipped from overseas to Salem's Lot, where he has it placed in the basement of the house. Straker kidnaps one of Mark's school friends, Ralphie Glick, and offers him as a sacrifice to Barlow. An unseen creature attacks Ralphie's brother, Danny, who later dies, apparently from pernicious anemia. After his funeral, Danny emerges from his coffin, now a vampire, and bites gravedigger Mike.\n",
+    "text_sha256": "9b75931695d9fae9c967f5f1005a369da72c570402cb355bc2d7238e1908bc97",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt10245072_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 1041
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Straker",
+        "target_url": "https://en.wikipedia.org/wiki/Kurt_Barlow",
+        "observed_target_title": "Kurt Barlow"
+      },
+      {
+        "anchor_text": "Kurt Barlow",
+        "target_url": "https://en.wikipedia.org/wiki/Kurt_Barlow",
+        "observed_target_title": "Kurt Barlow"
+      },
+      {
+        "anchor_text": "pernicious anemia",
+        "target_url": "https://en.wikipedia.org/wiki/Pernicious_anemia",
+        "observed_target_title": "Pernicious anemia"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt10245072"
+    ],
+    "source_api_response_sha256": "790b4505e8557f9cafee8c1728f8c80815f7381b3b7713287b368c103ddc9ac2",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:2143abe8c695aaf8231bd3d71d247f5c0436ead67dcaa0f9c832a87e65fb8e42",
+    "movie_id": "tt10245072",
+    "movie_title": "Salem's Lot",
+    "movie_year": 2024,
+    "title": "'Salem's Lot (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/'Salem's_Lot_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=%27Salem%27s+Lot+%28film%29&oldid=1382308026",
+    "source_revision_id": "1382308026",
+    "retrieved_at_utc": "2026-11-07T08:49:06.097965+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "'Salem's Lot is an adaptation of the 1975 novel by Stephen King. The feature film from New Line Cinema was announced in April 2019 when The Hollywood Reporter revealed Gary Dauberman was set to write the screenplay and executive produce and James Wan was attached as a producer. In an interview, Dauberman was asked if he would apply the same writing approach he used for It (2017) and It Chapter Two (2019), adaptations of King's novel It, to which he replied \"I like to be as true to the story as I possibly can until it gets a little too unwieldy for a movie.\"\n",
+    "text_sha256": "2143abe8c695aaf8231bd3d71d247f5c0436ead67dcaa0f9c832a87e65fb8e42",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt10245072_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 5",
+        "local_start": 0,
+        "local_end": 563
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "1975 novel",
+        "target_url": "https://en.wikipedia.org/wiki/%27Salem%27s_Lot",
+        "observed_target_title": "'Salem's Lot"
+      },
+      {
+        "anchor_text": "Stephen King",
+        "target_url": "https://en.wikipedia.org/wiki/Stephen_King",
+        "observed_target_title": "Stephen King"
+      },
+      {
+        "anchor_text": "New Line Cinema",
+        "target_url": "https://en.wikipedia.org/wiki/New_Line_Cinema",
+        "observed_target_title": "New Line Cinema"
+      },
+      {
+        "anchor_text": "The Hollywood Reporter",
+        "target_url": "https://en.wikipedia.org/wiki/The_Hollywood_Reporter",
+        "observed_target_title": "The Hollywood Reporter"
+      },
+      {
+        "anchor_text": "Gary Dauberman",
+        "target_url": "https://en.wikipedia.org/wiki/Gary_Dauberman",
+        "observed_target_title": "Gary Dauberman"
+      },
+      {
+        "anchor_text": "James Wan",
+        "target_url": "https://en.wikipedia.org/wiki/James_Wan",
+        "observed_target_title": "James Wan"
+      },
+      {
+        "anchor_text": "It",
+        "target_url": "https://en.wikipedia.org/wiki/It_(2017_film)",
+        "observed_target_title": "It (2017 film)"
+      },
+      {
+        "anchor_text": "It Chapter Two",
+        "target_url": "https://en.wikipedia.org/wiki/It_Chapter_Two",
+        "observed_target_title": "It Chapter Two"
+      },
+      {
+        "anchor_text": "King's novel It",
+        "target_url": "https://en.wikipedia.org/wiki/It_(novel)",
+        "observed_target_title": "It (novel)"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt10245072"
+    ],
+    "source_api_response_sha256": "790b4505e8557f9cafee8c1728f8c80815f7381b3b7713287b368c103ddc9ac2",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+    "original": [
+      0,
+      27
+    ],
+    "grounded": [
+      0,
+      17
+    ],
+    "text": "The Pale Blue Eye",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+    "original": [
+      103,
+      124
+    ],
+    "grounded": [
+      89,
+      119
+    ],
+    "text": "the 2006 novel by Louis Bayard",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+    "original": [
+      79,
+      124
+    ],
+    "grounded": [
+      76,
+      120
+    ],
+    "text": "adapted from the 2006 novel by Louis Bayard.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+    "original": [
+      79,
+      124
+    ],
+    "grounded": [
+      76,
+      120
+    ],
+    "text": "adapted from the 2006 novel by Louis Bayard.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326",
+    "original": [
+      0,
+      27
+    ],
+    "grounded": [
+      0,
+      17
+    ],
+    "text": "The Pale Blue Eye",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326",
+    "original": [
+      103,
+      124
+    ],
+    "grounded": [
+      124,
+      154
+    ],
+    "text": "the 2006 novel by Louis Bayard",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326",
+    "original": [
+      79,
+      124
+    ],
+    "grounded": [
+      111,
+      155
+    ],
+    "text": "adapted from the 2006 novel by Louis Bayard.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326",
+    "original": [
+      79,
+      124
+    ],
+    "grounded": [
+      111,
+      155
+    ],
+    "text": "adapted from the 2006 novel by Louis Bayard.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:bfa2950a2485d385f2e372d3739ca27a042065b410998fe5385542249fa90d6b",
+    "original": [
+      62,
+      89
+    ],
+    "grounded": [
+      69,
+      106
+    ],
+    "text": "Louis Bayard's novel of the same name",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:bfa2950a2485d385f2e372d3739ca27a042065b410998fe5385542249fa90d6b",
+    "original": [
+      56,
+      89
+    ],
+    "grounded": [
+      55,
+      106
+    ],
+    "text": "adaptation of Louis Bayard's novel of the same name",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:bfa2950a2485d385f2e372d3739ca27a042065b410998fe5385542249fa90d6b",
+    "original": [
+      56,
+      89
+    ],
+    "grounded": [
+      55,
+      106
+    ],
+    "text": "adaptation of Louis Bayard's novel of the same name",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

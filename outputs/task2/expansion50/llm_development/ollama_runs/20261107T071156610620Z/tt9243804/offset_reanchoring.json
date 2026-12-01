@@ -1,0 +1,100 @@
+[
+  {
+    "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+    "original": [
+      0,
+      26
+    ],
+    "grounded": [
+      0,
+      16
+    ],
+    "text": "The Green Knight",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+    "original": [
+      103,
+      129
+    ],
+    "grounded": [
+      159,
+      190
+    ],
+    "text": "Sir Gawain and the Green Knight",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+    "original": [
+      76,
+      129
+    ],
+    "grounded": [
+      112,
+      190
+    ],
+    "text": "It is an adaptation from the 14th-century poem Sir Gawain and the Green Knight",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+    "original": [
+      76,
+      129
+    ],
+    "grounded": [
+      112,
+      190
+    ],
+    "text": "It is an adaptation from the 14th-century poem Sir Gawain and the Green Knight",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:4c2376971e5180d86053bf774c6117a4fa4ab2f9d8ced824708bd51a549aae4f",
+    "original": [
+      104,
+      130
+    ],
+    "grounded": [
+      119,
+      150
+    ],
+    "text": "Sir Gawain and the Green Knight",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:4c2376971e5180d86053bf774c6117a4fa4ab2f9d8ced824708bd51a549aae4f",
+    "original": [
+      92,
+      130
+    ],
+    "grounded": [
+      77,
+      150
+    ],
+    "text": "modern retelling of the 14th-century tale Sir Gawain and the Green Knight",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:4c2376971e5180d86053bf774c6117a4fa4ab2f9d8ced824708bd51a549aae4f",
+    "original": [
+      92,
+      130
+    ],
+    "grounded": [
+      77,
+      150
+    ],
+    "text": "modern retelling of the 14th-century tale Sir Gawain and the Green Knight",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

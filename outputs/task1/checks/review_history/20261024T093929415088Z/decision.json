@@ -1,0 +1,20 @@
+{
+  "recorded_at_utc": "2026-10-24T09:39:29.415088+00:00",
+  "reviewer": "HANSEN HU",
+  "sample_ids": [
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16"
+  ],
+  "status": "APPROVED",
+  "user_confirmation": "These ten items agree.",
+  "review_mode": "chat comparison of source values and saved graph audit",
+  "confirmation_language": "English translation of the original reviewer statement"
+}

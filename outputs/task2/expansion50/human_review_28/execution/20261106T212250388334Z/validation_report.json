@@ -1,0 +1,43 @@
+{
+  "status": "human_review_validated",
+  "prepared_at_utc": "2026-11-06T21:22:50.384667+00:00",
+  "source_library_file_id": "libfile_57964ef319248191bf0bd3560a17c938",
+  "source_file_name": "manual_unresolved_improved_28_reviewed.csv",
+  "source_archive_sha256": "1d3d423299014bd7b115694635474c55e90d4708bd9444dceb0662d0b861eada",
+  "normalized_csv_sha256": "12bb6863a745b9bfc330306e56d26b8f2a08ea33cb422665500f147722c1b87d",
+  "decisions": {
+    "Accept": 24,
+    "Reject": 1,
+    "Unresolved": 3
+  },
+  "accepted_evidence": 24,
+  "distinct_accepted_pairs": 17,
+  "unresolved_work_candidates_retained": true,
+  "quote_and_context_checks_passed": true,
+  "original_prediction_replay": {
+    "run_id": "20261106T210027Z_c2281c07_improved",
+    "variant": "improved",
+    "hashes_valid": true,
+    "exact_raw_replay": true,
+    "exact_evidence_replay": true,
+    "span_validation": true,
+    "decision_files_valid": true,
+    "decision_counts": {
+      "accepted": 18,
+      "rejected": 1,
+      "unresolved": 28
+    },
+    "candidates": 47,
+    "accepted": 18,
+    "graph_or_model_calls_during_replay": 0
+  },
+  "graph_import_performed": false,
+  "evidence_policy": "Human decisions are an overlay. Raw predictions and old held-out gold remain unchanged. Unresolved/Reject rows never create BASED_ON or new Work nodes.",
+  "alias_policy": "Only source-supported Frankenstein title and Paul Tremblay author variants were explicitly reconciled; The Tearsmith uses its existing alias.",
+  "hashes": {
+    "human_review_overlay.jsonl": "634c4c471e58f849de722ceccf1b93f90e5e7b188685cac66b4a53e363f56c60",
+    "accepted_evidence.jsonl": "b2b912acf12813075e91ade315a3d3de8f54f0175b231cbb97498c60bfb5b2ce",
+    "excluded_and_unresolved.jsonl": "3a02ee882f1f7ed2499a8c1dfc0d1b9074bf29acdf96c35f48e16ae317c7e71d",
+    "accepted_pairs.json": "cc1747627167472962b1465f39f4074c3b22e2a9f97ed36e95041dc6708efe4f"
+  }
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "document_id": "doc:sha256:3b9f7d71717bf43d8348824c66a9ed70c0d9bc0704e75ef1ab42f30beacb3a33",
+    "movie_id": "tt7737800",
+    "movie_title": "Woman of the Hour",
+    "movie_year": 2023,
+    "title": "Woman of the Hour",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Woman_of_the_Hour",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Woman+of+the+Hour&oldid=1375285056",
+    "source_revision_id": "1375285056",
+    "retrieved_at_utc": "2026-11-07T08:49:32.394293+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Woman of the Hour is a 2023 American crime thriller film directed by Anna Kendrick in her directorial debut and written by Ian McDonald. It is based on the true story of Rodney Alcala, a contestant on an episode of television show The Dating Game in 1978 who was later discovered to be a serial killer. The film stars Kendrick as Dating Game contestant Sheryl Bradshaw and Daniel Zovatto as Alcala, along with Nicolette Robinson and Tony Hale in supporting roles.\n",
+    "text_sha256": "3b9f7d71717bf43d8348824c66a9ed70c0d9bc0704e75ef1ab42f30beacb3a33",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt7737800_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 463
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "crime thriller film",
+        "target_url": "https://en.wikipedia.org/wiki/Crime_thriller_film",
+        "observed_target_title": "Crime thriller film"
+      },
+      {
+        "anchor_text": "Anna Kendrick",
+        "target_url": "https://en.wikipedia.org/wiki/Anna_Kendrick",
+        "observed_target_title": "Anna Kendrick"
+      },
+      {
+        "anchor_text": "directorial debut",
+        "target_url": "https://en.wikipedia.org/wiki/List_of_directorial_debuts",
+        "observed_target_title": "List of directorial debuts"
+      },
+      {
+        "anchor_text": "Rodney Alcala",
+        "target_url": "https://en.wikipedia.org/wiki/Rodney_Alcala",
+        "observed_target_title": "Rodney Alcala"
+      },
+      {
+        "anchor_text": "The Dating Game",
+        "target_url": "https://en.wikipedia.org/wiki/The_Dating_Game",
+        "observed_target_title": "The Dating Game"
+      },
+      {
+        "anchor_text": "serial killer",
+        "target_url": "https://en.wikipedia.org/wiki/Serial_killer",
+        "observed_target_title": "Serial killer"
+      },
+      {
+        "anchor_text": "Daniel Zovatto",
+        "target_url": "https://en.wikipedia.org/wiki/Daniel_Zovatto",
+        "observed_target_title": "Daniel Zovatto"
+      },
+      {
+        "anchor_text": "Nicolette Robinson",
+        "target_url": "https://en.wikipedia.org/wiki/Nicolette_Robinson",
+        "observed_target_title": "Nicolette Robinson"
+      },
+      {
+        "anchor_text": "Tony Hale",
+        "target_url": "https://en.wikipedia.org/wiki/Tony_Hale",
+        "observed_target_title": "Tony Hale"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt7737800"
+    ],
+    "source_api_response_sha256": "0e1de1a12b7f5e036b094ce011ddeba0e05da6390bde215889680fceb4163386",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:0dc4464af95fe437a2e1f138ee5652803ab848ce9c4f5ab963b64738e948448d",
+    "movie_id": "tt7737800",
+    "movie_title": "Woman of the Hour",
+    "movie_year": 2023,
+    "title": "Woman of the Hour",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Woman_of_the_Hour",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Woman+of+the+Hour&oldid=1375285056",
+    "source_revision_id": "1375285056",
+    "retrieved_at_utc": "2026-11-07T08:49:32.394293+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "The film's storylines alternate between Rodney Alcala's crimes in different locations from 1971 to 1979 and Sheryl Bradshaw's life in 1978 Los Angeles which leads to the two meeting on The Dating Game.\n",
+    "text_sha256": "0dc4464af95fe437a2e1f138ee5652803ab848ce9c4f5ab963b64738e948448d",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt7737800_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 201
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Rodney Alcala",
+        "target_url": "https://en.wikipedia.org/wiki/Rodney_Alcala",
+        "observed_target_title": "Rodney Alcala"
+      },
+      {
+        "anchor_text": "Los Angeles",
+        "target_url": "https://en.wikipedia.org/wiki/Los_Angeles",
+        "observed_target_title": "Los Angeles"
+      },
+      {
+        "anchor_text": "The Dating Game",
+        "target_url": "https://en.wikipedia.org/wiki/The_Dating_Game",
+        "observed_target_title": "The Dating Game"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt7737800"
+    ],
+    "source_api_response_sha256": "0e1de1a12b7f5e036b094ce011ddeba0e05da6390bde215889680fceb4163386",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:8592abe217aebebe2bf052e74086abb28401b2991e4587ed7d19c6249f07dd6b",
+    "movie_id": "tt7737800",
+    "movie_title": "Woman of the Hour",
+    "movie_year": 2023,
+    "title": "Woman of the Hour",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Woman_of_the_Hour",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Woman+of+the+Hour&oldid=1375285056",
+    "source_revision_id": "1375285056",
+    "retrieved_at_utc": "2026-11-07T08:49:32.394293+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In December 2017, Ian MacAllister McDonald's screenplay Rodney and Sheryl was featured on the Black List, an annual survey of the most popular scripts yet to be produced. In May 2021, Netflix announced it had bought a package around McDonald's script with Chloe Okuno on board as director and Anna Kendrick attached to star.\n",
+    "text_sha256": "8592abe217aebebe2bf052e74086abb28401b2991e4587ed7d19c6249f07dd6b",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt7737800_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 11",
+        "local_start": 0,
+        "local_end": 324
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "the Black List",
+        "target_url": "https://en.wikipedia.org/wiki/The_Black_List_(survey)",
+        "observed_target_title": "The Black List (survey)"
+      },
+      {
+        "anchor_text": "Netflix",
+        "target_url": "https://en.wikipedia.org/wiki/Netflix",
+        "observed_target_title": "Netflix"
+      },
+      {
+        "anchor_text": "Chloe Okuno",
+        "target_url": "https://en.wikipedia.org/wiki/Chloe_Okuno",
+        "observed_target_title": "Chloe Okuno"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt7737800"
+    ],
+    "source_api_response_sha256": "0e1de1a12b7f5e036b094ce011ddeba0e05da6390bde215889680fceb4163386",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 MovieKG — Automated Solver & Visual Verifier</title>
+    <script src="./echarts.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js';"></script>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #0b1922, #172e39, #234555);
+            color: #ecf0f1;
+            margin: 0;
+            padding: 20px 20px 50px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .brand h1 {
+            margin: 0 0 4px;
+            font-size: 25px;
+            font-weight: 800;
+            color: #ffffff;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.45);
+        }
+        .brand p {
+            margin: 0;
+            font-size: 13.5px;
+            color: rgba(236, 240, 241, 0.72);
+        }
+
+
+        .glass-card {
+            background: rgba(15, 32, 41, 0.7);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 16px 20px;
+            box-shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+        }
+
+
+        .search-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .search-box {
+            flex: 1;
+            min-width: 260px;
+            display: flex;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 36px;
+            border: 1px solid rgba(0, 210, 255, 0.28);
+            padding: 4px 4px 4px 18px;
+        }
+        .search-box input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 14px;
+            outline: none;
+        }
+        .search-box input::placeholder { color: rgba(255, 255, 255, 0.48); }
+        .btn-search {
+            padding: 10px 24px;
+            background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            font-size: 13.5px;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .quick-demos {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 7px;
+            margin-top: 10px;
+            font-size: 12.5px;
+            color: rgba(255, 255, 255, 0.65);
+        }
+        .chip {
+            padding: 4px 11px;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #d8ecf8;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .chip:hover {
+            border-color: #00d2ff;
+            color: #00d2ff;
+        }
+
+
+        .context-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 11px 15px;
+            border-radius: 12px;
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px solid rgba(0, 210, 255, 0.32);
+            margin-bottom: 13px;
+            font-size: 13px;
+        }
+        .context-bar.benchmark-mode {
+            background: rgba(46, 213, 115, 0.1);
+            border-color: rgba(46, 213, 115, 0.35);
+        }
+        .context-info {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+        .mode-tag {
+            padding: 3px 9px;
+            border-radius: 10px;
+            font-size: 11.5px;
+            font-weight: 800;
+            background: #00d2ff;
+            color: #061823;
+        }
+        .benchmark-mode .mode-tag {
+            background: #2ed573;
+            color: #062112;
+        }
+
+        .param-selectors {
+            display: none;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            margin-bottom: 12px;
+            padding: 9px 13px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            font-size: 12.5px;
+        }
+        .param-selectors label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: #b8d8e8;
+        }
+        .param-selectors select {
+            background: #102530;
+            color: #ecf0f1;
+            border: 1px solid rgba(0, 210, 255, 0.35);
+            border-radius: 8px;
+            padding: 4px 8px;
+            font-size: 12.5px;
+            outline: none;
+        }
+
+        .solver-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .solver-title {
+            font-size: 15.5px;
+            font-weight: 700;
+            color: #00d2ff;
+        }
+        .solver-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .btn-run-all {
+            padding: 8px 17px;
+            background: linear-gradient(90deg, #2ed573 0%, #1eae60 100%);
+            color: #062012;
+            font-weight: 700;
+            font-size: 13px;
+            border: none;
+            border-radius: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(46, 213, 115, 0.3);
+        }
+        .btn-run-all:disabled { opacity: 0.6; cursor: wait; }
+
+        .btn-secondary {
+            padding: 8px 14px;
+            background: rgba(255, 255, 255, 0.09);
+            color: #ecf0f1;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 24px;
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .btn-secondary:hover {
+            border-color: #00d2ff;
+            color: #00d2ff;
+        }
+
+        .question-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .q-pill {
+            padding: 8px 14px;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #ecf0f1;
+            border-radius: 24px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .q-pill:hover {
+            background: rgba(0, 210, 255, 0.18);
+            border-color: #00d2ff;
+        }
+        .q-pill.active {
+            background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+            border-color: transparent;
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(0, 210, 255, 0.35);
+        }
+
+        #exportBanner {
+            display: none;
+            margin-top: 12px;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: rgba(46, 213, 115, 0.14);
+            border: 1px solid rgba(46, 213, 115, 0.45);
+            color: #a8f5c6;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        #errorMsg {
+            display: none;
+            padding: 10px 16px;
+            border-radius: 10px;
+            background: rgba(231, 76, 60, 0.2);
+            border: 1px solid rgba(231, 76, 60, 0.5);
+            color: #ff8787;
+            font-size: 14px;
+        }
+
+        #suggestions { display: none; }
+        #suggestions h3 { margin: 0 0 11px; color: #00d2ff; font-size: 15px; }
+        .sug-buttons { display: flex; flex-wrap: wrap; gap: 9px; }
+        .btn-movie {
+            padding: 8px 15px;
+            background: rgba(255, 255, 255, 0.09);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 22px;
+            color: #fff;
+            font-size: 13px;
+            cursor: pointer;
+        }
+        .btn-movie:hover {
+            background: rgba(0, 210, 255, 0.22);
+            border-color: #00d2ff;
+        }
+
+        #answerPanel { display: none; }
+        .answer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 11px;
+        }
+        .answer-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+        .answer-meta h2 {
+            margin: 0;
+            font-size: 16.5px;
+            color: #ffffff;
+        }
+        .badge {
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 700;
+            background: rgba(0, 210, 255, 0.2);
+            border: 1px solid rgba(0, 210, 255, 0.45);
+            color: #7ee7ff;
+        }
+        .badge-file {
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: #d1d8e0;
+        }
+        .answer-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+        .btn-small {
+            padding: 6px 13px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.08);
+            color: #ecf0f1;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .btn-small:hover {
+            border-color: #00d2ff;
+            color: #00d2ff;
+        }
+
+        #cypherBox {
+            display: none;
+            margin: 0 0 12px;
+            padding: 12px 14px;
+            background: rgba(5, 13, 18, 0.84);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 10px;
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            font-size: 12.5px;
+            color: #9be7ff;
+            white-space: pre-wrap;
+            overflow-x: auto;
+        }
+
+        .empty-hint {
+            padding: 16px;
+            text-align: center;
+            color: rgba(236, 240, 241, 0.72);
+            font-size: 13.5px;
+        }
+
+        .table-wrap {
+            max-height: 290px;
+            overflow: auto;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+        th, td {
+            padding: 8px 12px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+            vertical-align: top;
+        }
+        th {
+            position: sticky;
+            top: 0;
+            background: #132833;
+            color: #00d2ff;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        tr:hover td { background: rgba(255, 255, 255, 0.04); }
+
+        #graphContainer {
+            width: 100%;
+            height: 620px;
+            display: none;
+            padding: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="top-bar">
+        <div class="brand">
+            <h1 id="uiBrandTitle"></h1>
+            <p id="uiBrandSub"></p>
+        </div>
+    </div>
+
+
+    <div class="glass-card">
+        <div class="search-row">
+            <div class="search-box">
+                <input type="text" id="movieInput" autocomplete="off" onkeypress="if(event.key==='Enter')searchMovies()">
+                <button id="btnSearch" class="btn-search" onclick="searchMovies()"></button>
+            </div>
+        </div>
+        <div class="quick-demos">
+            <span id="uiQuickTry"></span>
+            <button class="chip" onclick="quickSelectMovie('tt1160419')">Dune: Part One (2021)</button>
+            <button class="chip" onclick="quickSelectMovie('tt15239678')">Dune: Part Two (2024)</button>
+            <button class="chip" onclick="quickSelectMovie('tt20215234')">Conclave (2024)</button>
+            <button class="chip" onclick="quickSelectMovie('tt1488589')">Guillermo del Toro's Pinocchio (2022)</button>
+            <button class="chip" onclick="quickSelectMovie('tt9243804')">The Green Knight (2021)</button>
+            <button class="chip" onclick="quickSelectMovie('tt15398776')">Oppenheimer (2023)</button>
+        </div>
+    </div>
+
+    <div id="errorMsg"></div>
+
+    <div id="suggestions" class="glass-card">
+        <h3 id="uiSelectMatchTitle"></h3>
+        <div class="sug-buttons" id="sugButtonsContainer"></div>
+    </div>
+
+
+    <div class="glass-card">
+        <div id="contextBar" class="context-bar benchmark-mode">
+            <div class="context-info">
+                <span id="uiModeBadge" class="mode-tag"></span>
+                <span id="uiContextDesc"></span>
+            </div>
+            <div class="solver-btns">
+                <button id="btnViewFullMovie" class="btn-secondary" style="display:none;" onclick="viewFullTargetMovieGraph()"></button>
+                <button id="btnResetBenchmark" class="btn-secondary" style="display:none;" onclick="resetToBenchmark()"></button>
+                <button id="btnExportAll" class="btn-run-all" onclick="exportCurrentSuite()"></button>
+            </div>
+        </div>
+
+
+        <div id="paramSelectors" class="param-selectors">
+            <label>
+                <span id="uiLabelCompanion"></span>
+                <select id="selCompanion" onchange="onParamOverrideChange()"></select>
+            </label>
+            <label>
+                <span id="uiLabelActor"></span>
+                <select id="selActor" onchange="onParamOverrideChange()"></select>
+            </label>
+        </div>
+
+        <div class="solver-header">
+            <div id="uiSolverTitle" class="solver-title"></div>
+        </div>
+
+        <div id="questionPills" class="question-pills"></div>
+        <div id="exportBanner"></div>
+    </div>
+
+
+    <div id="answerPanel" class="glass-card">
+        <div class="answer-top">
+            <div class="answer-meta">
+                <h2 id="ansTitle"></h2>
+                <span id="ansCount" class="badge"></span>
+                <span id="ansFile" class="badge badge-file"></span>
+            </div>
+            <div class="answer-actions">
+                <button id="btnToggleCypher" class="btn-small" onclick="toggleCypher()"></button>
+                <button id="btnDownloadCsv" class="btn-small" onclick="downloadCurrentCsv()"></button>
+            </div>
+        </div>
+        <pre id="cypherBox"></pre>
+        <div id="emptyHint" class="empty-hint" style="display:none;"></div>
+        <div id="tableWrap" class="table-wrap">
+            <table id="ansTable">
+                <thead></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+
+    <div id="graphContainer" class="glass-card"></div>
+</div>
+
+<script>
+    // =========================================================================
+
+
+
+
+
+
+
+    // =========================================================================
+
+
+    const API_BASE = `${window.location.protocol}//${window.location.hostname || '127.0.0.1'}:8000`;
+
+
+    const LABELS = {
+
+            brandTitle: '🎬 MovieKG — Dynamic Automated Question Solver & Visual Verifier',
+            brandSub: 'Search any movie to dynamically parameterize & solve Q1–Q5 via Cypher with linked subgraph proof',
+            searchPlaceholder: 'Search any movie to dynamically solve Q1–Q5 (e.g., Conclave, Oppenheimer, Pinocchio, Rebecca, Mickey 17)...',
+            btnSearch: '🔍 Search & Auto-Solve Q1–Q5',
+            quickTry: '⚡ Quick-switch target movie for dynamic solving:',
+            selectMatchTitle: '🔍 Multiple movies matched — select one to dynamically solve Q1–Q5:',
+            modeBenchmark: 'Coursework Benchmark Mode',
+            modeDynamic: 'Dynamic Movie Solver Mode',
+            benchmarkDesc: 'Running fixed coursework queries/*.cypher (Dune / Bardem / Villeneuve + 50-Film Corpus)',
+            dynamicDescPrefix: 'Target Movie: ',
+            directorLabel: 'Director(s): ',
+            workLabel: 'Accepted Work(s): ',
+            noneWork: 'None in current graph',
+            btnViewFullMovie: '🕸 View Full Movie Subgraph',
+            btnResetBenchmark: '↩ Reset to Coursework Benchmark',
+            btnExportBenchmark: '⚡ Run All 7 Benchmark Queries & Export CSV/JSON',
+            btnExportDynamic: '⚡ Export Dynamic Q1–Q5 Bundle (CSV/JSON)',
+            exportingWait: '⏳ Executing & exporting...',
+            labelCompanion: 'Q2 Companion Movie:',
+            labelActor: 'Q3 Target Actor:',
+            solverTitle: '🤖 Automated Question Suite (Click any question to view answer table & visual proof)',
+            btnToggleCypher: '{ } View Executed Cypher',
+            btnDownloadCsv: '⬇ Download CSV',
+            emptyHint: '0 matching records in the current graph under these constraints (context seed nodes are shown below for verification).',
+            exportDoneTitle: '✅ Automated Execution & Export Complete',
+            exportPathPrefix: '📂 Saved CSVs & JSON to: ',
+            rowsUnit: 'rows',
+            recordsCount: '{n} items',
+            clickExpand: 'Click to expand neighbors',
+            clickCollapse: 'Click to collapse neighbors',
+            errNotFound: '⚠️ No movies found matching "{kw}" in the database.',
+            errServer: '⚠️ Request failed. Please ensure Neo4j and the backend on port 8000 are running.',
+            graphProofTitle: 'Visual Proof Subgraph',
+            movieSubgraphTitle: 'Full Movie Neighborhood Subgraph',
+            benchTitles: {
+                q1: 'Actors, directors and writers of Dune: Part One',
+                q2: 'Shared cast and crew of the two Dune films',
+                q3: 'Javier Bardem: directors and shared films (2020–2025)',
+                q4: 'Denis Villeneuve: literary adaptations',
+                q5: 'Films based on Dune and their principal credits',
+                q4_corpus: '50-film corpus: director, film and literary work',
+                q5_corpus: '50-film corpus: shared literary works and credits'
+            },
+            pillLabels: {
+                q1: 'Q1: Cast & Crew',
+                q2: 'Q2: Shared Staff',
+                q3: 'Q3: Actor×Directors',
+                q4: 'Q4: Director Adaptations',
+                q5: 'Q5: Shared Work Films',
+                q4_corpus: 'Corpus Q4 (50 Films)',
+                q5_corpus: 'Corpus Q5 (50 Films)'
+            }
+    };
+
+
+    let solverScope = 'benchmark';
+    let benchmarkQuestions = {};
+    let dynamicBundle = null;
+    let activeQid = 'q1';
+
+    let graphRenderMode = 'question';
+    let myChart = null;
+    let baseSeedGraph = null;
+    let fullMovieData = null;
+    let personCache = {};
+    let workCache = {};
+    let expandedPersons = new Set();
+    let expandedWorks = new Set();
+    let currentNodes = [];
+    let currentLinks = [];
+    let lastExportData = null;
+
+
+    function t(key) { return LABELS[key]; }
+
+
+
+    function refreshStaticTexts() {
+        document.getElementById('uiBrandTitle').innerText = t('brandTitle');
+        document.getElementById('uiBrandSub').innerText = t('brandSub');
+        document.getElementById('movieInput').placeholder = t('searchPlaceholder');
+        document.getElementById('btnSearch').innerText = t('btnSearch');
+        document.getElementById('uiQuickTry').innerText = t('quickTry');
+        document.getElementById('uiSelectMatchTitle').innerText = t('selectMatchTitle');
+        document.getElementById('uiLabelCompanion').innerText = t('labelCompanion');
+        document.getElementById('uiLabelActor').innerText = t('labelActor');
+        document.getElementById('uiSolverTitle').innerText = t('solverTitle');
+        document.getElementById('btnToggleCypher').innerText = t('btnToggleCypher');
+        document.getElementById('btnDownloadCsv').innerText = t('btnDownloadCsv');
+        document.getElementById('btnViewFullMovie').innerText = t('btnViewFullMovie');
+        document.getElementById('btnResetBenchmark').innerText = t('btnResetBenchmark');
+    }
+
+    function renderContextBar() {
+        const bar = document.getElementById('contextBar');
+        const badge = document.getElementById('uiModeBadge');
+        const desc = document.getElementById('uiContextDesc');
+        const btnExport = document.getElementById('btnExportAll');
+        const btnReset = document.getElementById('btnResetBenchmark');
+        const btnFull = document.getElementById('btnViewFullMovie');
+        const paramSel = document.getElementById('paramSelectors');
+
+        if (solverScope === 'benchmark' || !dynamicBundle) {
+            bar.classList.add('benchmark-mode');
+            badge.innerText = t('modeBenchmark');
+            desc.innerText = t('benchmarkDesc');
+            btnExport.innerText = t('btnExportBenchmark');
+            btnReset.style.display = 'none';
+            btnFull.style.display = 'none';
+            paramSel.style.display = 'none';
+        } else {
+            bar.classList.remove('benchmark-mode');
+            badge.innerText = t('modeDynamic');
+            const m = dynamicBundle.movie;
+            const dirs = (dynamicBundle.directors || []).map(d => d.name).join(', ') || 'N/A';
+            const wks = (dynamicBundle.works || []).map(w => `📖 ${w.title}`).join(', ') || t('noneWork');
+            desc.innerHTML = `${t('dynamicDescPrefix')}<strong>${m.title} (${m.year || '?'})</strong> <code>[${m.tconst}]</code> ｜ ${t('directorLabel')}${dirs} ｜ ${t('workLabel')}${wks}`;
+            btnExport.innerText = t('btnExportDynamic');
+            btnReset.style.display = 'inline-block';
+            btnFull.style.display = 'inline-block';
+            paramSel.style.display = 'flex';
+        }
+    }
+
+    function populateParamDropdowns() {
+        if (!dynamicBundle) return;
+        const selComp = document.getElementById('selCompanion');
+        const selActor = document.getElementById('selActor');
+        selComp.innerHTML = '';
+        selActor.innerHTML = '';
+
+        (dynamicBundle.companions || []).forEach(c => {
+            const opt = document.createElement('option');
+            opt.value = c.tconst;
+            const tag = c.shares_literary_work ? ' ★SharedWork' : '';
+            opt.textContent = `${c.title} (${c.year || '?'}) — ${c.shared_people} shared${tag}`;
+            if (dynamicBundle.selected_companion && dynamicBundle.selected_companion.tconst === c.tconst) {
+                opt.selected = true;
+            }
+            selComp.appendChild(opt);
+        });
+        if (!selComp.options.length) {
+            const opt = document.createElement('option');
+            opt.value = '';
+            opt.textContent = 'None';
+            selComp.appendChild(opt);
+        }
+
+        (dynamicBundle.actors || []).forEach(a => {
+            const opt = document.createElement('option');
+            opt.value = a.nconst;
+            opt.textContent = `${a.name} (${a.nconst})`;
+            if (dynamicBundle.selected_actor && dynamicBundle.selected_actor.nconst === a.nconst) {
+                opt.selected = true;
+            }
+            selActor.appendChild(opt);
+        });
+        if (!selActor.options.length) {
+            const opt = document.createElement('option');
+            opt.value = '';
+            opt.textContent = 'None';
+            selActor.appendChild(opt);
+        }
+    }
+
+    function renderPills() {
+        const container = document.getElementById('questionPills');
+        container.innerHTML = '';
+        const qids = solverScope === 'dynamic'
+            ? ['q1', 'q2', 'q3', 'q4', 'q5', 'q4_corpus', 'q5_corpus']
+            : ['q1', 'q2', 'q3', 'q4', 'q5', 'q4_corpus', 'q5_corpus'];
+
+        qids.forEach(qid => {
+            const btn = document.createElement('button');
+            btn.className = 'q-pill' + (graphRenderMode === 'question' && activeQid === qid ? ' active' : '');
+            const sourceMap = (solverScope === 'dynamic' && !qid.endsWith('_corpus') && dynamicBundle)
+                ? dynamicBundle.questions
+                : benchmarkQuestions;
+            const countSuffix = sourceMap[qid] !== undefined ? ` (${sourceMap[qid].row_count})` : '';
+            btn.innerText = `${LABELS.pillLabels[qid]}${countSuffix}`;
+            btn.onclick = () => selectQuestion(qid);
+            container.appendChild(btn);
+        });
+    }
+
+    function getActiveQuestionObject() {
+        if (solverScope === 'dynamic' && !activeQid.endsWith('_corpus') && dynamicBundle && dynamicBundle.questions[activeQid]) {
+            return dynamicBundle.questions[activeQid];
+        }
+        return benchmarkQuestions[activeQid] || null;
+    }
+
+
+
+    async function loadBenchmarkSuite(doExport = false) {
+        const res = await fetch(`${API_BASE}/api/questions?corpus=true&export=${doExport}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const { data } = await res.json();
+        benchmarkQuestions = data.questions;
+        return data;
+    }
+
+    async function selectQuestion(qid) {
+        activeQid = qid;
+        graphRenderMode = 'question';
+        document.getElementById('errorMsg').style.display = 'none';
+        document.getElementById('suggestions').style.display = 'none';
+
+        try {
+            if (solverScope === 'dynamic' && !qid.endsWith('_corpus') && dynamicBundle) {
+                renderPills();
+                renderQuestionView(dynamicBundle.questions[qid]);
+                return;
+            }
+            if (!benchmarkQuestions[qid]) {
+                await loadBenchmarkSuite(false);
+            }
+            renderPills();
+            renderQuestionView(benchmarkQuestions[qid]);
+        } catch (err) {
+            console.error(err);
+            showError(t('errServer'));
+        }
+    }
+
+
+    async function searchMovies() {
+        const kw = document.getElementById('movieInput').value.trim();
+        if (!kw) return;
+        document.getElementById('errorMsg').style.display = 'none';
+        document.getElementById('suggestions').style.display = 'none';
+
+        try {
+            const res = await fetch(`${API_BASE}/api/movie/${encodeURIComponent(kw)}`);
+            if (res.status === 404) {
+                showError(t('errNotFound').replace('{kw}', kw));
+                return;
+            }
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const { data: movies } = await res.json();
+            if (movies.length === 1) {
+                await solveForTargetMovie(movies[0].tconst);
+            } else {
+                const sugDiv = document.getElementById('suggestions');
+                const box = document.getElementById('sugButtonsContainer');
+                box.innerHTML = '';
+                movies.forEach(m => {
+                    const btn = document.createElement('button');
+                    btn.className = 'btn-movie';
+                    btn.innerText = `${m.title} (${m.year || 'Unknown'}) [${m.tconst}]`;
+                    btn.onclick = () => {
+                        sugDiv.style.display = 'none';
+                        solveForTargetMovie(m.tconst);
+                    };
+                    box.appendChild(btn);
+                });
+                sugDiv.style.display = 'block';
+            }
+        } catch (err) {
+            console.error(err);
+            showError(t('errServer'));
+        }
+    }
+
+    async function quickSelectMovie(tconst) {
+        document.getElementById('suggestions').style.display = 'none';
+        document.getElementById('errorMsg').style.display = 'none';
+        await solveForTargetMovie(tconst);
+    }
+
+    async function solveForTargetMovie(tconst, companionId = null, actorId = null, doExport = false) {
+        try {
+            const params = new URLSearchParams();
+            if (companionId) params.set('companion_id', companionId);
+            if (actorId) params.set('actor_id', actorId);
+            if (doExport) params.set('export', 'true');
+            const qs = params.toString() ? `?${params.toString()}` : '';
+
+            const res = await fetch(`${API_BASE}/api/solve/movie/${encodeURIComponent(tconst)}${qs}`);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const { data } = await res.json();
+
+            solverScope = 'dynamic';
+            dynamicBundle = data;
+            lastExportData = doExport ? data : null;
+            document.getElementById('exportBanner').style.display = doExport ? 'block' : 'none';
+            if (doExport) renderExportBanner(data);
+
+            populateParamDropdowns();
+            renderContextBar();
+
+            if (activeQid.endsWith('_corpus')) activeQid = 'q1';
+            graphRenderMode = 'question';
+            renderPills();
+            renderQuestionView(dynamicBundle.questions[activeQid]);
+        } catch (err) {
+            console.error(err);
+            showError(t('errServer'));
+        }
+    }
+
+    async function onParamOverrideChange() {
+        if (!dynamicBundle) return;
+        const cid = document.getElementById('selCompanion').value || null;
+        const aid = document.getElementById('selActor').value || null;
+        await solveForTargetMovie(dynamicBundle.movie.tconst, cid, aid, false);
+    }
+
+    async function resetToBenchmark() {
+        solverScope = 'benchmark';
+        lastExportData = null;
+        document.getElementById('exportBanner').style.display = 'none';
+        renderContextBar();
+        if (!Object.keys(benchmarkQuestions).length) {
+            await loadBenchmarkSuite(false);
+        }
+        graphRenderMode = 'question';
+        renderPills();
+        renderQuestionView(benchmarkQuestions[activeQid] || benchmarkQuestions['q1']);
+    }
+
+    async function exportCurrentSuite() {
+        const btn = document.getElementById('btnExportAll');
+        btn.disabled = true;
+        btn.innerText = t('exportingWait');
+        try {
+            if (solverScope === 'dynamic' && dynamicBundle) {
+                const cid = document.getElementById('selCompanion').value || null;
+                const aid = document.getElementById('selActor').value || null;
+                await solveForTargetMovie(dynamicBundle.movie.tconst, cid, aid, true);
+            } else {
+                const data = await loadBenchmarkSuite(true);
+                lastExportData = data;
+                renderExportBanner(data);
+                renderPills();
+                renderQuestionView(benchmarkQuestions[activeQid] || benchmarkQuestions['q1']);
+            }
+        } catch (err) {
+            console.error(err);
+            showError(t('errServer'));
+        } finally {
+            btn.disabled = false;
+            renderContextBar();
+        }
+    }
+
+    function renderExportBanner(data) {
+        const banner = document.getElementById('exportBanner');
+        const summary = Object.entries(data.questions)
+            .map(([k, v]) => `<strong>${k.toUpperCase()}</strong>: ${v.row_count} ${t('rowsUnit')}`)
+            .join(' ｜ ');
+        banner.innerHTML = `${t('exportDoneTitle')} (<code>${data.database}</code>) — ${summary}`
+            + (data.export_dir ? `<br/>${t('exportPathPrefix')}<code>${data.export_dir}</code>` : '');
+        banner.style.display = 'block';
+    }
+
+    async function viewFullTargetMovieGraph() {
+        if (!dynamicBundle) return;
+        try {
+            const res = await fetch(`${API_BASE}/api/movie/${encodeURIComponent(dynamicBundle.movie.title)}`);
+            if (!res.ok) return;
+            const { data: movies } = await res.json();
+            const exact = movies.find(m => m.tconst === dynamicBundle.movie.tconst) || movies[0];
+            if (!exact) return;
+            fullMovieData = exact;
+            graphRenderMode = 'movie';
+            renderPills();
+            document.getElementById('answerPanel').style.display = 'none';
+            expandedPersons.clear();
+            expandedWorks.clear();
+            ensureChart();
+            buildGraphData();
+            updateECharts(`${t('movieSubgraphTitle')} — ${exact.title} (${exact.year || '?'})`);
+        } catch (err) {
+            console.error(err);
+        }
+    }
+
+
+
+    function formatCell(val) {
+        if (val === null || val === undefined) return '';
+        if (Array.isArray(val)) {
+            if (val.length === 0) return '';
+            if (typeof val[0] === 'object' && val[0] !== null) {
+                const preview = val.map(p => `${p.name} (${p.role})`).join(', ');
+                return `[${t('recordsCount').replace('{n}', val.length)}] ${preview}`;
+            }
+            return val.join(', ');
+        }
+        if (typeof val === 'object') return JSON.stringify(val);
+        return String(val);
+    }
+
+    function getLocalizedQuestionTitle(q) {
+        if (solverScope === 'dynamic' && !q.question_id.endsWith('_corpus')) {
+            return q.title;
+        }
+        return LABELS.benchTitles[q.question_id] || q.title;
+    }
+
+    function renderQuestionView(q) {
+        const panel = document.getElementById('answerPanel');
+        const qTitle = getLocalizedQuestionTitle(q);
+        document.getElementById('ansTitle').innerText = `${q.question_id.toUpperCase()} — ${qTitle}`;
+        document.getElementById('ansCount').innerText = `${q.row_count} ${t('rowsUnit')}`;
+        document.getElementById('ansFile').innerText = q.query_file;
+        document.getElementById('cypherBox').innerText = q.cypher;
+
+        const emptyHint = document.getElementById('emptyHint');
+        const tableWrap = document.getElementById('tableWrap');
+        const thead = document.querySelector('#ansTable thead');
+        const tbody = document.querySelector('#ansTable tbody');
+        thead.innerHTML = '';
+        tbody.innerHTML = '';
+
+        if (q.rows.length === 0) {
+            emptyHint.innerText = t('emptyHint');
+            emptyHint.style.display = 'block';
+            tableWrap.style.display = 'none';
+        } else {
+            emptyHint.style.display = 'none';
+            tableWrap.style.display = 'block';
+            const hr = document.createElement('tr');
+            const thIdx = document.createElement('th');
+            thIdx.innerText = '#';
+            hr.appendChild(thIdx);
+            q.columns.forEach(col => {
+                const th = document.createElement('th');
+                th.innerText = col;
+                hr.appendChild(th);
+            });
+            thead.appendChild(hr);
+
+            q.rows.forEach((row, idx) => {
+                const tr = document.createElement('tr');
+                const tdIdx = document.createElement('td');
+                tdIdx.innerText = String(idx + 1);
+                tr.appendChild(tdIdx);
+                q.columns.forEach(col => {
+                    const td = document.createElement('td');
+                    td.innerText = formatCell(row[col]);
+                    tr.appendChild(td);
+                });
+                tbody.appendChild(tr);
+            });
+        }
+        panel.style.display = 'block';
+
+        baseSeedGraph = q.subgraph;
+        expandedPersons.clear();
+        expandedWorks.clear();
+        ensureChart();
+        buildGraphData();
+        updateECharts(`${t('graphProofTitle')} — ${q.question_id.toUpperCase()} (${q.row_count} ${t('rowsUnit')})`);
+    }
+
+    function toggleCypher() {
+        const box = document.getElementById('cypherBox');
+        box.style.display = box.style.display === 'block' ? 'none' : 'block';
+    }
+
+    function downloadCurrentCsv() {
+        const q = getActiveQuestionObject();
+        if (!q) return;
+        const cols = q.columns;
+        const escapeCsv = v => {
+            const raw = (v !== null && typeof v === 'object') ? JSON.stringify(v) : (v ?? '');
+            const str = String(raw).replace(/"/g, '""');
+            return /[",\r\n]/.test(str) ? `"${str}"` : str;
+        };
+        const lines = [cols.map(escapeCsv).join(',')];
+        q.rows.forEach(r => lines.push(cols.map(c => escapeCsv(r[c])).join(',')));
+        const prefix = (solverScope === 'dynamic' && dynamicBundle && !q.question_id.endsWith('_corpus'))
+            ? `${dynamicBundle.movie.tconst}_${q.question_id}`
+            : q.question_id;
+        const blob = new Blob(['\uFEFF' + lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `${prefix}_results.csv`;
+        a.click();
+        URL.revokeObjectURL(url);
+    }
+
+    function showError(msg) {
+        const el = document.getElementById('errorMsg');
+        el.innerText = msg;
+        el.style.display = 'block';
+    }
+
+
+
+    function ensureChart() {
+        const graphContainer = document.getElementById('graphContainer');
+        graphContainer.style.display = 'block';
+        if (!myChart) {
+            myChart = echarts.init(graphContainer, 'dark');
+            myChart.on('click', function (params) {
+                if (params.dataType !== 'node') return;
+                if (params.data.category === 1 && params.data.entityId) {
+                    togglePersonExpansion(params.data.entityId);
+                } else if (params.data.category === 2 && params.data.entityId) {
+                    toggleWorkExpansion(params.data.entityId);
+                }
+            });
+        } else {
+            myChart.resize();
+        }
+    }
+
+    function buildGraphData() {
+        currentNodes = [];
+        currentLinks = [];
+        const addedNodes = new Set();
+        const addedLinks = new Set();
+
+        function addNode(node) {
+            if (!addedNodes.has(node.id)) {
+                currentNodes.push(node);
+                addedNodes.add(node.id);
+            }
+        }
+        function addLink(link) {
+            const lid = `${link.source}->${link.target}:${link.relationKey || ''}`;
+            if (!addedLinks.has(lid)) {
+                currentLinks.push(link);
+                addedLinks.add(lid);
+            }
+        }
+
+        if (graphRenderMode === 'question' && baseSeedGraph) {
+            baseSeedGraph.nodes.forEach(n => {
+                const isWork = n.category === 2;
+                const isPerson = n.category === 1;
+                const isExpanded = isPerson ? expandedPersons.has(n.entityId) : (isWork ? expandedWorks.has(n.entityId) : false);
+                const hint = n.category > 0 ? `\n(${isExpanded ? t('clickCollapse') : t('clickExpand')})` : '';
+                addNode({
+                    id: n.id,
+                    entityId: n.entityId,
+                    name: n.name,
+                    value: n.value + hint,
+                    category: n.category,
+                    symbol: isWork ? 'diamond' : 'circle',
+                    symbolSize: n.symbolSize,
+                    itemStyle: {
+                        color: n.color,
+                        shadowBlur: 22,
+                        shadowColor: n.color,
+                        borderColor: n.category !== 1 ? '#fff' : 'transparent',
+                        borderWidth: n.category !== 1 ? 1.8 : 0
+                    }
+                });
+            });
+            baseSeedGraph.links.forEach(l => {
+                addLink({
+                    source: l.source,
+                    target: l.target,
+                    relationKey: l.label,
+                    label: {
+                        show: baseSeedGraph.nodes.length <= 45,
+                        formatter: l.label,
+                        fontSize: 10.5,
+                        color: l.isWorkEdge ? '#7bed9f' : 'rgba(255,255,255,0.65)'
+                    },
+                    lineStyle: {
+                        color: l.isWorkEdge ? '#2ed573' : 'rgba(255,255,255,0.26)',
+                        curveness: 0.16,
+                        width: l.isWorkEdge ? 2.4 : 1.5
+                    }
+                });
+            });
+        } else if (graphRenderMode === 'movie' && fullMovieData) {
+            const centerId = `movie:${fullMovieData.tconst}`;
+            addNode({
+                id: centerId,
+                entityId: fullMovieData.tconst,
+                name: `${fullMovieData.title} (${fullMovieData.year || '?'})`,
+                value: `IMDb: ${fullMovieData.tconst}\nYear: ${fullMovieData.year || 'Unknown'}\nGenres: ${fullMovieData.genres || 'Unknown'}`,
+                category: 0,
+                symbolSize: 80,
+                itemStyle: { color: '#ff4757', shadowBlur: 28, shadowColor: 'rgba(255,71,87,0.8)', borderColor: '#fff', borderWidth: 2 }
+            });
+
+            if (fullMovieData.cast_and_crew) {
+                const personMap = {};
+                fullMovieData.cast_and_crew.forEach(p => {
+                    if (!p.nconst) return;
+                    if (!personMap[p.nconst]) personMap[p.nconst] = { name: p.name || p.nconst, roles: [p.role] };
+                    else if (!personMap[p.nconst].roles.includes(p.role)) personMap[p.nconst].roles.push(p.role);
+                });
+                for (const [nconst, info] of Object.entries(personMap)) {
+                    const roles = info.roles.join(', ');
+                    const isExpanded = expandedPersons.has(nconst);
+                    addNode({
+                        id: `person:${nconst}`,
+                        entityId: nconst,
+                        name: info.name,
+                        value: `IMDb: ${nconst}\nRoles: ${roles}\n(${isExpanded ? t('clickCollapse') : t('clickExpand')})`,
+                        category: 1,
+                        symbolSize: 46,
+                        itemStyle: { color: isExpanded ? '#00d2ff' : '#1e90ff', shadowBlur: 20, shadowColor: 'rgba(30,144,255,0.6)' }
+                    });
+                    addLink({
+                        source: `person:${nconst}`,
+                        target: centerId,
+                        relationKey: roles,
+                        label: { show: true, formatter: roles, fontSize: 11, color: 'rgba(255,255,255,0.65)' },
+                        lineStyle: { color: 'rgba(255,255,255,0.22)', curveness: 0.18, width: 1.5 }
+                    });
+                }
+            }
+
+            if (fullMovieData.works) {
+                fullMovieData.works.forEach(w => {
+                    const isExpanded = expandedWorks.has(w.work_id);
+                    addNode({
+                        id: `work:${w.work_id}`,
+                        entityId: w.work_id,
+                        name: `📖 ${w.title}`,
+                        value: `Work ID: ${w.work_id}\nKind: ${w.kind}\nAuthor: ${w.author || 'Anonymous'}\n(${isExpanded ? t('clickCollapse') : t('clickExpand')})`,
+                        category: 2,
+                        symbol: 'diamond',
+                        symbolSize: 64,
+                        itemStyle: { color: '#2ed573', shadowBlur: 24, shadowColor: 'rgba(46,213,115,0.85)', borderColor: '#fff', borderWidth: 2 }
+                    });
+                    addLink({
+                        source: centerId,
+                        target: `work:${w.work_id}`,
+                        relationKey: `BASED_ON (${w.relation_type})`,
+                        label: { show: true, formatter: `BASED_ON (${w.relation_type})`, fontSize: 11, color: '#7bed9f' },
+                        lineStyle: { color: '#2ed573', curveness: 0.15, width: 2.5 }
+                    });
+                });
+            }
+        }
+
+        expandedPersons.forEach(nconst => {
+            (personCache[nconst] || []).forEach(movie => {
+                const mid = `movie:${movie.tconst}`;
+                const roleText = (movie.roles || [movie.role]).filter(Boolean).join(', ');
+                addNode({
+                    id: mid,
+                    entityId: movie.tconst,
+                    name: `${movie.title} (${movie.year || '?'})`,
+                    value: `IMDb: ${movie.tconst}\nYear: ${movie.year || 'Unknown'}\nGenres: ${movie.genres || 'Unknown'}`,
+                    category: 0,
+                    symbolSize: 56,
+                    itemStyle: { color: '#ffa502', shadowBlur: 18, shadowColor: 'rgba(255,165,2,0.6)', borderColor: '#fff', borderWidth: 1.5 }
+                });
+                addLink({
+                    source: `person:${nconst}`,
+                    target: mid,
+                    relationKey: roleText,
+                    label: { show: true, formatter: roleText, fontSize: 10.5, color: 'rgba(255,255,255,0.6)' },
+                    lineStyle: { color: 'rgba(255,165,2,0.45)', curveness: 0.2, width: 1.5, type: 'dashed' }
+                });
+            });
+        });
+
+        expandedWorks.forEach(workId => {
+            (workCache[workId] || []).forEach(movie => {
+                const mid = `movie:${movie.tconst}`;
+                addNode({
+                    id: mid,
+                    entityId: movie.tconst,
+                    name: `${movie.title} (${movie.year || '?'})`,
+                    value: `IMDb: ${movie.tconst}\nYear: ${movie.year || 'Unknown'}`,
+                    category: 0,
+                    symbolSize: 64,
+                    itemStyle: { color: '#ff6b81', shadowBlur: 20, shadowColor: 'rgba(255,107,129,0.7)', borderColor: '#fff', borderWidth: 1.5 }
+                });
+                addLink({
+                    source: mid,
+                    target: `work:${workId}`,
+                    relationKey: `BASED_ON (${movie.relation_type})`,
+                    label: { show: true, formatter: `BASED_ON (${movie.relation_type})`, fontSize: 11, color: '#7bed9f' },
+                    lineStyle: { color: '#2ed573', curveness: 0.2, width: 2, type: 'dashed' }
+                });
+            });
+        });
+    }
+
+    async function togglePersonExpansion(nconst) {
+        if (expandedPersons.has(nconst)) {
+            expandedPersons.delete(nconst);
+            buildGraphData();
+            updateECharts();
+            return;
+        }
+        myChart.showLoading({ color: '#00d2ff', maskColor: 'rgba(15, 32, 39, 0.8)' });
+        try {
+            if (!personCache[nconst]) {
+                const res = await fetch(`${API_BASE}/api/person/${encodeURIComponent(nconst)}`);
+                if (res.ok) personCache[nconst] = (await res.json()).data;
+            }
+            expandedPersons.add(nconst);
+            buildGraphData();
+            updateECharts();
+        } finally {
+            myChart.hideLoading();
+        }
+    }
+
+    async function toggleWorkExpansion(workId) {
+        if (expandedWorks.has(workId)) {
+            expandedWorks.delete(workId);
+            buildGraphData();
+            updateECharts();
+            return;
+        }
+        myChart.showLoading({ color: '#2ed573', maskColor: 'rgba(15, 32, 39, 0.8)' });
+        try {
+            if (!workCache[workId]) {
+                const res = await fetch(`${API_BASE}/api/work/${encodeURIComponent(workId)}`);
+                if (res.ok) workCache[workId] = (await res.json()).data;
+            }
+            expandedWorks.add(workId);
+            buildGraphData();
+            updateECharts();
+        } finally {
+            myChart.hideLoading();
+        }
+    }
+
+    let lastTitle = 'MovieKG';
+    function updateECharts(customTitle) {
+        if (customTitle) lastTitle = customTitle;
+        myChart.setOption({
+            backgroundColor: 'transparent',
+            title: {
+                text: lastTitle,
+                top: '2.5%',
+                left: 'center',
+                textStyle: { color: '#ffffff', fontSize: 15, fontWeight: 600, letterSpacing: 0.6 }
+            },
+            tooltip: {
+                trigger: 'item',
+                backgroundColor: 'rgba(12, 26, 34, 0.94)',
+                borderColor: 'rgba(0, 210, 255, 0.5)',
+                textStyle: { color: '#ecf0f1' },
+                formatter: params => params.dataType === 'node'
+                    ? `<strong style="color:#00d2ff">${params.data.name}</strong><br/>${params.data.value.replace(/\n/g, '<br/>')}`
+                    : `${params.data.relationKey || ''}`
+            },
+            legend: [{
+                data: ['Movie', 'Person', 'Work'],
+                bottom: '2%',
+                textStyle: { color: '#ffffff' }
+            }],
+            series: [{
+                type: 'graph',
+                layout: 'force',
+                nodes: currentNodes,
+                links: currentLinks,
+                categories: [{ name: 'Movie' }, { name: 'Person' }, { name: 'Work' }],
+                roam: true,
+                draggable: true,
+                label: {
+                    show: true,
+                    position: 'right',
+                    formatter: '{b}',
+                    color: '#ecf0f1',
+                    fontSize: 11.5
+                },
+                force: {
+                    repulsion: currentNodes.length > 40 ? 450 : 850,
+                    edgeLength: currentNodes.length > 40 ? [70, 140] : [110, 210],
+                    gravity: 0.12
+                },
+                animationDurationUpdate: 550
+            }]
+        }, true);
+        myChart.hideLoading();
+    }
+
+    window.addEventListener('resize', () => { if (myChart) myChart.resize(); });
+
+    window.addEventListener('DOMContentLoaded', async () => {
+        refreshStaticTexts();
+        renderContextBar();
+        renderPills();
+        await selectQuestion('q1');
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "document_id": "doc:sha256:3b9f7d71717bf43d8348824c66a9ed70c0d9bc0704e75ef1ab42f30beacb3a33",
+    "original": [
+      0,
+      24
+    ],
+    "grounded": [
+      0,
+      17
+    ],
+    "text": "Woman of the Hour",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:3b9f7d71717bf43d8348824c66a9ed70c0d9bc0704e75ef1ab42f30beacb3a33",
+    "original": [
+      124,
+      156
+    ],
+    "grounded": [
+      137,
+      183
+    ],
+    "text": "It is based on the true story of Rodney Alcala",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:8592abe217aebebe2bf052e74086abb28401b2991e4587ed7d19c6249f07dd6b",
+    "original": [
+      54,
+      86
+    ],
+    "grounded": [
+      56,
+      73
+    ],
+    "text": "Rodney and Sheryl",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

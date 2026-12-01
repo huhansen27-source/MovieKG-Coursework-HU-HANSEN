@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:3d01c444e3405e50bff1c4994d684e2970b1b1af8927f885748c46df29923928",
+    "original": [
+      0,
+      20
+    ],
+    "grounded": [
+      0,
+      13
+    ],
+    "text": "The Long Walk",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:3d01c444e3405e50bff1c4994d684e2970b1b1af8927f885748c46df29923928",
+    "original": [
+      76,
+      89
+    ],
+    "grounded": [
+      123,
+      133
+    ],
+    "text": "1979 novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:3d01c444e3405e50bff1c4994d684e2970b1b1af8927f885748c46df29923928",
+    "original": [
+      52,
+      76
+    ],
+    "grounded": [
+      104,
+      150
+    ],
+    "text": "It is based on the 1979 novel by Stephen King.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:3d01c444e3405e50bff1c4994d684e2970b1b1af8927f885748c46df29923928",
+    "original": [
+      52,
+      76
+    ],
+    "grounded": [
+      104,
+      150
+    ],
+    "text": "It is based on the 1979 novel by Stephen King.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:7fd55c5266c51ff48dd19092f29bce4473b5ce850545be9b0980808b178336c6",
+    "original": [
+      184,
+      197
+    ],
+    "grounded": [
+      328,
+      341
+    ],
+    "text": "The Long Walk",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

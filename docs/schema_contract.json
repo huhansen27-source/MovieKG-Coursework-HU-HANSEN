@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ingestion_executed_and_validated",
+  "task2_question_year_range": [
+    2020,
+    2025
+  ],
+  "nodes": {
+    "Movie": {
+      "state": "existing",
+      "key": "tconst",
+      "unique": true,
+      "properties": {
+        "tconst": "string",
+        "title": "string",
+        "year": "integer_or_null",
+        "genres": "string_or_null"
+      }
+    },
+    "Person": {
+      "state": "existing",
+      "key": "nconst",
+      "unique": true,
+      "properties": {
+        "nconst": "string",
+        "name": "string",
+        "birthYear": "integer_or_null"
+      }
+    },
+    "Work": {
+      "state": "existing_task2_extension",
+      "key": "work_id",
+      "unique": true,
+      "required": [
+        "work_id",
+        "title",
+        "kind",
+        "author"
+      ],
+      "properties": {
+        "work_id": "string",
+        "title": "string",
+        "kind": "string",
+        "author": "string",
+        "aliases": "array_of_strings_optional"
+      },
+      "allowed_kinds": [
+        "novel"
+      ],
+      "identity_level": "literary_work_not_edition",
+      "registry_path": "data/processed/work_registry.jsonl",
+      "example_local_id": "work:frank-herbert:dune",
+      "id_policy": "Assign once in a persisted registry; never infer identity or regenerate IDs from a title alone."
+    }
+  },
+  "relationships": {
+    "PARTICIPATED_IN": {
+      "state": "existing",
+      "from": "Person",
+      "to": "Movie",
+      "properties": {
+        "role": "string"
+      }
+    },
+    "BASED_ON": {
+      "state": "existing_task2_extension",
+      "from": "Movie",
+      "to": "Work",
+      "merge_key": [
+        "Movie.tconst",
+        "Work.work_id"
+      ],
+      "required": [
+        "assertion_id",
+        "status",
+        "evidence_id",
+        "evidence_ids",
+        "schema_version"
+      ],
+      "properties": {
+        "assertion_id": "string",
+        "status": "string",
+        "evidence_id": "string",
+        "evidence_ids": "nonempty_unique_array_of_strings",
+        "schema_version": "string"
+      },
+      "allowed_graph_status": [
+        "accepted"
+      ],
+      "assertion_id_algorithm": "assertion:sha256: + SHA256(compact UTF-8 JSON [movie_tconst, BASED_ON, work_id], ensure_ascii=False)",
+      "primary_evidence_policy": "First accepted evidence ID; retain while valid; must occur in evidence_ids",
+      "admission": "Source-supported literary adaptation with resolved identities and validated provenance."
+    }
+  },
+  "provenance": {
+    "storage": "versioned_local_files_not_additional_graph_nodes",
+    "SourceDocument": {
+      "path": "data/raw/documents.jsonl",
+      "required": [
+        "document_id",
+        "source_url",
+        "title",
+        "publisher",
+        "retrieved_at_utc",
+        "local_text_path",
+        "text_sha256",
+        "split",
+        "access_notes"
+      ],
+      "id_policy": "doc:sha256: + SHA256(exact saved UTF-8 text bytes)",
+      "allowed_splits": [
+        "development",
+        "evaluation"
+      ]
+    },
+    "ExtractionRun": {
+      "path": "outputs/task2/runs/<run_id>/run.json",
+      "required": [
+        "run_id",
+        "schema_version",
+        "started_at_utc",
+        "method",
+        "method_version",
+        "code_version",
+        "settings",
+        "prompt_or_rule_path",
+        "prompt_or_rule_sha256",
+        "input_document_ids",
+        "raw_output_path",
+        "raw_output_sha256",
+        "model_name",
+        "model_version"
+      ],
+      "allowed_methods": [
+        "rule",
+        "nlp",
+        "llm",
+        "hybrid"
+      ],
+      "nullable": [
+        "model_name",
+        "model_version"
+      ]
+    },
+    "EvidenceCandidate": {
+      "path": "outputs/task2/evidence.jsonl",
+      "required": [
+        "evidence_id",
+        "assertion_id",
+        "movie_id",
+        "work_id",
+        "relation_type",
+        "document_id",
+        "source_url",
+        "passage_start",
+        "passage_end",
+        "passage_text",
+        "movie_mention",
+        "work_mention",
+        "context_spans",
+        "matching_decision",
+        "run_id",
+        "method",
+        "status",
+        "decision_reason",
+        "review",
+        "candidate_index"
+      ],
+      "allowed_status": [
+        "accepted",
+        "rejected",
+        "unresolved"
+      ],
+      "allowed_relation_types": [
+        "BASED_ON"
+      ],
+      "nullable_when_unresolved": [
+        "assertion_id",
+        "movie_id",
+        "work_id"
+      ],
+      "offsets": "Python Unicode code points; start inclusive, end exclusive, over exact saved text",
+      "id_components": [
+        "run_id",
+        "document_id",
+        "passage_start",
+        "passage_end",
+        "relation_type",
+        "movie_id",
+        "work_id",
+        "movie_mention",
+        "work_mention",
+        "candidate_index"
+      ],
+      "id_policy": "evidence:sha256: + SHA256(compact UTF-8 JSON containing id_components with fixed key order)"
+    }
+  },
+  "excluded_relations": [
+    "SEQUEL_OF",
+    "REMAKE_OF",
+    "SAME_SERIES_AS",
+    "WROTE",
+    "SET_IN"
+  ],
+  "semantic_checks": [
+    "Resolve the Movie to an existing IMDb tconst.",
+    "Resolve the literary Work using title, author, type and context; retain uncertainty.",
+    "Verify exact evidence/context spans against saved versioned text.",
+    "Require explicit source support; co-occurrence, shared staff and name similarity are insufficient.",
+    "Require accepted evidence records for all evidence IDs on accepted graph edges.",
+    "Verify evidence assertion_id and resolved endpoints agree with the graph relationship.",
+    "Require primary evidence_id to occur in evidence_ids; union supports on repeated imports.",
+    "Retain rejected/unresolved candidates, raw outputs, execution settings and review history.",
+    "Do not use development examples as final held-out evaluation data."
+  ],
+  "implementation_boundary": "Extraction, matching, human-checked evaluation and evidence-backed graph enrichment are implemented and executed. Original neo4j graph now has 7 Work nodes and 8 BASED_ON edges from development evidence. All five questions were run before/after; full Task 1 content preservation and zero-growth reimport verified. Frozen evaluation predictions and actual metrics are unchanged. Teacher scope confirmation remains pending."
+}

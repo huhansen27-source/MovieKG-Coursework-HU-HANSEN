@@ -1,0 +1,109 @@
+{
+  "document_id": "doc:sha256:0ef852254ce33394da5b341ce6de19bfede1e4293fc99d033c69c085ecdab37c",
+  "movie_id": "tt3089630",
+  "movie_title": "Artemis Fowl",
+  "movie_year": 2020,
+  "title": "Artemis Fowl (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Artemis_Fowl_(film)",
+  "source_revision_id": "1379758493",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Artemis+Fowl+%28film%29&oldid=1379758493",
+  "retrieved_at_utc": "2026-10-23T21:48:38.066717+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "0ef852254ce33394da5b341ce6de19bfede1e4293fc99d033c69c085ecdab37c",
+  "text": "Miramax Films (owned by The Walt Disney Company at the time) purchased the film rights in conjunction with Tribeca Productions in 2000, before the novel was published. Plans for a film adaptation of the series were first announced in 2001, with Lawrence Guterman signed to direct, Jeff Stockwell to write, and Robert De Niro and Jane Rosenthal as producers. In 2003, series creator Eoin Colfer stated that a screenplay had been finalized and that casting was due to start the same year but expressed skepticism over whether or not this would come to pass. The film remained in development hell, in part because of disputes over the rights between The Walt Disney Company and Harvey and Bob Weinstein, who were leaving Miramax Films. During this time, Jim Sheridan, his daughter Naomi Sheridan, and Colfer co-wrote a non-commissioned screenplay, and it was reported in 2011 that Jim Sheridan was negotiating to direct and had met with Saoirse Ronan to possibly star in the film.\n",
+  "local_text_path": "data/raw/expanded/texts/tt3089630_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production / Development",
+      "source_locator": "eligible rendered body paragraph 11",
+      "local_start": 0,
+      "local_end": 977
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Miramax Films",
+      "target_url": "https://en.wikipedia.org/wiki/Miramax_Films",
+      "observed_target_title": "Miramax Films"
+    },
+    {
+      "anchor_text": "The Walt Disney Company",
+      "target_url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "observed_target_title": "The Walt Disney Company"
+    },
+    {
+      "anchor_text": "Tribeca Productions",
+      "target_url": "https://en.wikipedia.org/wiki/Tribeca_Productions",
+      "observed_target_title": "Tribeca Productions"
+    },
+    {
+      "anchor_text": "Lawrence Guterman",
+      "target_url": "https://en.wikipedia.org/wiki/Lawrence_Guterman",
+      "observed_target_title": "Lawrence Guterman"
+    },
+    {
+      "anchor_text": "Robert De Niro",
+      "target_url": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+      "observed_target_title": "Robert De Niro"
+    },
+    {
+      "anchor_text": "Jane Rosenthal",
+      "target_url": "https://en.wikipedia.org/wiki/Jane_Rosenthal",
+      "observed_target_title": "Jane Rosenthal"
+    },
+    {
+      "anchor_text": "Eoin Colfer",
+      "target_url": "https://en.wikipedia.org/wiki/Eoin_Colfer",
+      "observed_target_title": "Eoin Colfer"
+    },
+    {
+      "anchor_text": "development hell",
+      "target_url": "https://en.wikipedia.org/wiki/Development_hell",
+      "observed_target_title": "Development hell"
+    },
+    {
+      "anchor_text": "The Walt Disney Company",
+      "target_url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "observed_target_title": "The Walt Disney Company"
+    },
+    {
+      "anchor_text": "Harvey",
+      "target_url": "https://en.wikipedia.org/wiki/Harvey_Weinstein",
+      "observed_target_title": "Harvey Weinstein"
+    },
+    {
+      "anchor_text": "Bob Weinstein",
+      "target_url": "https://en.wikipedia.org/wiki/Bob_Weinstein",
+      "observed_target_title": "Bob Weinstein"
+    },
+    {
+      "anchor_text": "Jim Sheridan",
+      "target_url": "https://en.wikipedia.org/wiki/Jim_Sheridan",
+      "observed_target_title": "Jim Sheridan"
+    },
+    {
+      "anchor_text": "non-commissioned screenplay",
+      "target_url": "https://en.wikipedia.org/wiki/Spec_script",
+      "observed_target_title": "Spec script"
+    },
+    {
+      "anchor_text": "Saoirse Ronan",
+      "target_url": "https://en.wikipedia.org/wiki/Saoirse_Ronan",
+      "observed_target_title": "Saoirse Ronan"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "ba0a298642b8825396f8ec8c0730b607314d693cfd30743bc4f5e0077f6e2d17",
+  "observed_imdb_ids": [
+    "tt3089630"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

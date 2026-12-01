@@ -1,0 +1,95 @@
+{
+  "movie_id": "tt12810074",
+  "documents": [
+    {
+      "document_id": "doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 10,
+          "text": "Nightbitch",
+          "canonical_title": "Nightbitch",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 0,
+          "end": 10,
+          "text": "Nightbitch",
+          "canonical_title": "Nightbitch",
+          "author": "Rachel Yoder",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt12810074",
+          "work_title": "Nightbitch",
+          "work_author": "Rachel Yoder",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 0,
+            "end": 10,
+            "text": "Nightbitch"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946",
+              "start": 111,
+              "end": 166,
+              "text": "based on the 2021 novel by Rachel Yoder. The film stars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:7e8869865b073a60ba76e4fee5b6366c065a0c72f76aa5e4024cef883ef14faa",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:aac66b4697fdfb48f062867d4a1eb62d6d597dbda002742a0db723fb08c54165",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 82,
+          "end": 92,
+          "text": "Nightbitch",
+          "canonical_title": "Nightbitch",
+          "author": "Rachel Yoder",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt12810074",
+          "work_title": "Nightbitch",
+          "work_author": "Rachel Yoder",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 82,
+            "end": 92,
+            "text": "Nightbitch"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:aac66b4697fdfb48f062867d4a1eb62d6d597dbda002742a0db723fb08c54165",
+              "start": 14,
+              "end": 117,
+              "text": "Annapurna Pictures acquired the film rights to the then-unpublished Nightbitch, written by Rachel Yoder"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

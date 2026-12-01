@@ -1,0 +1,318 @@
+[
+  {
+    "document_id": "doc:sha256:862c75b55d13350c4602306df82e51e3e1656438b14883d4387d62e7b2dd9024",
+    "movie_id": "tt31434639",
+    "movie_title": "Warfare",
+    "movie_year": 2025,
+    "title": "Warfare (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Warfare_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Warfare+%28film%29&oldid=1381508284",
+    "source_revision_id": "1381508284",
+    "retrieved_at_utc": "2026-11-07T08:49:26.265868+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Warfare is a 2025 war film written and directed by Ray Mendoza (in his directorial debut) and Alex Garland. Based on Mendoza's experiences during the Iraq War as a U.S. Navy SEAL, the film depicts an encounter on 19 November 2006 after the Battle of Ramadi. The script is drawn from the testimonies of the platoon members and is presented in real time. It stars an ensemble cast including D'Pharaoh Woon-A-Tai as Mendoza, alongside Will Poulter, Cosmo Jarvis, Kit Connor, Finn Bennett, Joseph Quinn, and Charles Melton. The film is dedicated to platoon member Elliott Miller (portrayed by Jarvis in the film), who lost his leg and ability to speak in the incident.\n",
+    "text_sha256": "862c75b55d13350c4602306df82e51e3e1656438b14883d4387d62e7b2dd9024",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt31434639_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 664
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "war film",
+        "target_url": "https://en.wikipedia.org/wiki/War_film",
+        "observed_target_title": "War film"
+      },
+      {
+        "anchor_text": "Ray Mendoza",
+        "target_url": "https://en.wikipedia.org/wiki/Ray_Mendoza_(director)",
+        "observed_target_title": "Ray Mendoza (director)"
+      },
+      {
+        "anchor_text": "Alex Garland",
+        "target_url": "https://en.wikipedia.org/wiki/Alex_Garland",
+        "observed_target_title": "Alex Garland"
+      },
+      {
+        "anchor_text": "Iraq War",
+        "target_url": "https://en.wikipedia.org/wiki/Iraq_War",
+        "observed_target_title": "Iraq War"
+      },
+      {
+        "anchor_text": "U.S. Navy SEAL",
+        "target_url": "https://en.wikipedia.org/wiki/United_States_Navy_SEALs",
+        "observed_target_title": "United States Navy SEALs"
+      },
+      {
+        "anchor_text": "Battle of Ramadi",
+        "target_url": "https://en.wikipedia.org/wiki/Battle_of_Ramadi_(2006)",
+        "observed_target_title": "Battle of Ramadi (2006)"
+      },
+      {
+        "anchor_text": "real time",
+        "target_url": "https://en.wikipedia.org/wiki/Real_time_(media)",
+        "observed_target_title": "Real time (media)"
+      },
+      {
+        "anchor_text": "ensemble cast",
+        "target_url": "https://en.wikipedia.org/wiki/Ensemble_cast",
+        "observed_target_title": "Ensemble cast"
+      },
+      {
+        "anchor_text": "D'Pharaoh Woon-A-Tai",
+        "target_url": "https://en.wikipedia.org/wiki/D%27Pharaoh_Woon-A-Tai",
+        "observed_target_title": "D'Pharaoh Woon-A-Tai"
+      },
+      {
+        "anchor_text": "Will Poulter",
+        "target_url": "https://en.wikipedia.org/wiki/Will_Poulter",
+        "observed_target_title": "Will Poulter"
+      },
+      {
+        "anchor_text": "Cosmo Jarvis",
+        "target_url": "https://en.wikipedia.org/wiki/Cosmo_Jarvis",
+        "observed_target_title": "Cosmo Jarvis"
+      },
+      {
+        "anchor_text": "Kit Connor",
+        "target_url": "https://en.wikipedia.org/wiki/Kit_Connor",
+        "observed_target_title": "Kit Connor"
+      },
+      {
+        "anchor_text": "Finn Bennett",
+        "target_url": "https://en.wikipedia.org/wiki/Finn_Bennett",
+        "observed_target_title": "Finn Bennett"
+      },
+      {
+        "anchor_text": "Joseph Quinn",
+        "target_url": "https://en.wikipedia.org/wiki/Joseph_Quinn",
+        "observed_target_title": "Joseph Quinn"
+      },
+      {
+        "anchor_text": "Charles Melton",
+        "target_url": "https://en.wikipedia.org/wiki/Charles_Melton",
+        "observed_target_title": "Charles Melton"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt31434639"
+    ],
+    "source_api_response_sha256": "6605bd748f0f9249943da29b3bd8cca8171dd1c5609b343b91f5023c97aefb5f",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:c1a8cc34b20fb2c2f110b6bcaaf0b887483bf87dcfed1f2628c136619e512caf",
+    "movie_id": "tt31434639",
+    "movie_title": "Warfare",
+    "movie_year": 2025,
+    "title": "Warfare (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Warfare_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Warfare+%28film%29&oldid=1381508284",
+    "source_revision_id": "1381508284",
+    "retrieved_at_utc": "2026-11-07T08:49:26.265868+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In 2006, after the Battle of Ramadi, U.S. Navy SEAL platoon Alpha One takes control of a two-story house under the cover of darkness. JTAC communications officer Ray Mendoza coordinates air support to monitor their position, while sniper and corpsman Elliott Miller monitors a market down the street with fellow sniper Frank, providing overwatch in support of a joint operation with the Marines.\n",
+    "text_sha256": "c1a8cc34b20fb2c2f110b6bcaaf0b887483bf87dcfed1f2628c136619e512caf",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt31434639_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 395
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Battle of Ramadi",
+        "target_url": "https://en.wikipedia.org/wiki/Battle_of_Ramadi_(2006)",
+        "observed_target_title": "Battle of Ramadi (2006)"
+      },
+      {
+        "anchor_text": "U.S. Navy SEAL",
+        "target_url": "https://en.wikipedia.org/wiki/United_States_Navy_SEALs",
+        "observed_target_title": "United States Navy SEALs"
+      },
+      {
+        "anchor_text": "JTAC",
+        "target_url": "https://en.wikipedia.org/wiki/Joint_terminal_attack_controller",
+        "observed_target_title": "Joint terminal attack controller"
+      },
+      {
+        "anchor_text": "corpsman",
+        "target_url": "https://en.wikipedia.org/wiki/Hospital_corpsman",
+        "observed_target_title": "Hospital corpsman"
+      },
+      {
+        "anchor_text": "Marines",
+        "target_url": "https://en.wikipedia.org/wiki/United_States_Marine_Corps",
+        "observed_target_title": "United States Marine Corps"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt31434639"
+    ],
+    "source_api_response_sha256": "6605bd748f0f9249943da29b3bd8cca8171dd1c5609b343b91f5023c97aefb5f",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:2eb51a1cc81012032073bb10f139d63cc4bc5962909b1404b45aa8b44b3768d2",
+    "movie_id": "tt31434639",
+    "movie_title": "Warfare",
+    "movie_year": 2025,
+    "title": "Warfare (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Warfare_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Warfare+%28film%29&oldid=1381508284",
+    "source_revision_id": "1381508284",
+    "retrieved_at_utc": "2026-11-07T08:49:26.265868+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In February 2024, it was announced that A24 was developing a war film with Ray Mendoza and Alex Garland attached, which would follow Garland's film Civil War, for which Mendoza was military supervisor. The duo wrote the script and planned to direct the film together. At the time of the announcement, Charles Melton was in negotiations to star, and Joseph Quinn was being considered for the cast. D'Pharaoh Woon-A-Tai was cast to portray Mendoza himself in March 2024, when the title was confirmed to be Warfare, with Kit Connor, Cosmo Jarvis, Will Poulter, and Finn Bennett being added to the cast. That month, Garland announced he would step back from directing films and focus on writing, announcing that his directorial role in Warfare would be more of a supporting role to Mendoza's. In April 2024, Noah Centineo, Taylor John Smith, Adain Bradley, Michael Gandolfini, Henry Zaga, and Evan Holtzman joined the cast. Filming took place at Bovingdon Airfield Studios in the UK. Two songs are used in the film: Eric Prydz's \"Call on Me\" and Low's \"Dancing and Blood\".\n",
+    "text_sha256": "2eb51a1cc81012032073bb10f139d63cc4bc5962909b1404b45aa8b44b3768d2",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt31434639_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 7",
+        "local_start": 0,
+        "local_end": 1068
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "A24",
+        "target_url": "https://en.wikipedia.org/wiki/A24",
+        "observed_target_title": "A24"
+      },
+      {
+        "anchor_text": "Ray Mendoza",
+        "target_url": "https://en.wikipedia.org/wiki/Ray_Mendoza_(director)",
+        "observed_target_title": "Ray Mendoza (director)"
+      },
+      {
+        "anchor_text": "Alex Garland",
+        "target_url": "https://en.wikipedia.org/wiki/Alex_Garland",
+        "observed_target_title": "Alex Garland"
+      },
+      {
+        "anchor_text": "Civil War",
+        "target_url": "https://en.wikipedia.org/wiki/Civil_War_(film)",
+        "observed_target_title": "Civil War (film)"
+      },
+      {
+        "anchor_text": "Charles Melton",
+        "target_url": "https://en.wikipedia.org/wiki/Charles_Melton",
+        "observed_target_title": "Charles Melton"
+      },
+      {
+        "anchor_text": "Joseph Quinn",
+        "target_url": "https://en.wikipedia.org/wiki/Joseph_Quinn",
+        "observed_target_title": "Joseph Quinn"
+      },
+      {
+        "anchor_text": "D'Pharaoh Woon-A-Tai",
+        "target_url": "https://en.wikipedia.org/wiki/D%27Pharaoh_Woon-A-Tai",
+        "observed_target_title": "D'Pharaoh Woon-A-Tai"
+      },
+      {
+        "anchor_text": "Kit Connor",
+        "target_url": "https://en.wikipedia.org/wiki/Kit_Connor",
+        "observed_target_title": "Kit Connor"
+      },
+      {
+        "anchor_text": "Cosmo Jarvis",
+        "target_url": "https://en.wikipedia.org/wiki/Cosmo_Jarvis",
+        "observed_target_title": "Cosmo Jarvis"
+      },
+      {
+        "anchor_text": "Will Poulter",
+        "target_url": "https://en.wikipedia.org/wiki/Will_Poulter",
+        "observed_target_title": "Will Poulter"
+      },
+      {
+        "anchor_text": "Finn Bennett",
+        "target_url": "https://en.wikipedia.org/wiki/Finn_Bennett",
+        "observed_target_title": "Finn Bennett"
+      },
+      {
+        "anchor_text": "Noah Centineo",
+        "target_url": "https://en.wikipedia.org/wiki/Noah_Centineo",
+        "observed_target_title": "Noah Centineo"
+      },
+      {
+        "anchor_text": "Taylor John Smith",
+        "target_url": "https://en.wikipedia.org/wiki/Taylor_John_Smith",
+        "observed_target_title": "Taylor John Smith"
+      },
+      {
+        "anchor_text": "Michael Gandolfini",
+        "target_url": "https://en.wikipedia.org/wiki/Michael_Gandolfini",
+        "observed_target_title": "Michael Gandolfini"
+      },
+      {
+        "anchor_text": "Henry Zaga",
+        "target_url": "https://en.wikipedia.org/wiki/Henry_Zaga",
+        "observed_target_title": "Henry Zaga"
+      },
+      {
+        "anchor_text": "Bovingdon Airfield Studios",
+        "target_url": "https://en.wikipedia.org/wiki/RAF_Bovingdon",
+        "observed_target_title": "RAF Bovingdon"
+      },
+      {
+        "anchor_text": "UK",
+        "target_url": "https://en.wikipedia.org/wiki/UK",
+        "observed_target_title": "UK"
+      },
+      {
+        "anchor_text": "Eric Prydz",
+        "target_url": "https://en.wikipedia.org/wiki/Eric_Prydz",
+        "observed_target_title": "Eric Prydz"
+      },
+      {
+        "anchor_text": "Call on Me",
+        "target_url": "https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)",
+        "observed_target_title": "Call on Me (Eric Prydz song)"
+      },
+      {
+        "anchor_text": "Low",
+        "target_url": "https://en.wikipedia.org/wiki/Low_(band)",
+        "observed_target_title": "Low (band)"
+      },
+      {
+        "anchor_text": "Dancing and Blood",
+        "target_url": "https://en.wikipedia.org/wiki/Double_Negative_(album)",
+        "observed_target_title": "Double Negative (album)"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt31434639"
+    ],
+    "source_api_response_sha256": "6605bd748f0f9249943da29b3bd8cca8171dd1c5609b343b91f5023c97aefb5f",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

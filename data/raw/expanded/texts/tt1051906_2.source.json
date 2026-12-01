@@ -1,0 +1,54 @@
+{
+  "document_id": "doc:sha256:fa14afb2999d0c00597688c43283b61650eb3d2bccc02bd4c359af8411cf85b9",
+  "movie_id": "tt1051906",
+  "movie_title": "The Invisible Man",
+  "movie_year": 2020,
+  "title": "The Invisible Man (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Invisible_Man_(2020_film)",
+  "source_revision_id": "1381532687",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Invisible+Man+%282020+film%29&oldid=1381532687",
+  "retrieved_at_utc": "2026-10-23T21:48:17.491307+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "fa14afb2999d0c00597688c43283b61650eb3d2bccc02bd4c359af8411cf85b9",
+  "text": "Cecilia Kass is trapped in an abusive relationship with wealthy optics engineer and businessman Adrian Griffin, the founder and CEO of the human–computer augmentation company Cobalt. One night, she drugs Adrian with her diazepam and escapes his highly secured house; Adrian is awoken by a car alarm and nearly catches her, but she gets away with the help of her younger sister Emily.\n",
+  "local_text_path": "data/raw/expanded/texts/tt1051906_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 3",
+      "local_start": 0,
+      "local_end": 383
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "optics",
+      "target_url": "https://en.wikipedia.org/wiki/Optics",
+      "observed_target_title": "Optics"
+    },
+    {
+      "anchor_text": "Adrian Griffin",
+      "target_url": "https://en.wikipedia.org/wiki/Griffin_(The_Invisible_Man)",
+      "observed_target_title": "Griffin (The Invisible Man)"
+    },
+    {
+      "anchor_text": "diazepam",
+      "target_url": "https://en.wikipedia.org/wiki/Diazepam",
+      "observed_target_title": "Diazepam"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "43cf2b2223f8f4fe6464e76fdb0f4156cadcf767fe386dec1fe9e77e9c2e28de",
+  "observed_imdb_ids": [
+    "tt1051906"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

@@ -1,0 +1,68 @@
+{
+  "movie_id": "tt4593060",
+  "documents": [
+    {
+      "document_id": "doc:sha256:2decd324025367fc02b7dca48cd40efdc573723b553d7c4c5112c3912d8b4f51",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 155,
+          "end": 182,
+          "text": "The Adventures of Pinocchio",
+          "canonical_title": "The Adventures of Pinocchio",
+          "author": null,
+          "kind": "book"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt4593060",
+          "work_title": "The Adventures of Pinocchio",
+          "work_author": null,
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 155,
+            "end": 182,
+            "text": "The Adventures of Pinocchio"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:2decd324025367fc02b7dca48cd40efdc573723b553d7c4c5112c3912d8b4f51",
+              "start": 155,
+              "end": 182,
+              "text": "The Adventures of Pinocchio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:19b26387b8d89156ce164543d6046e9649cc3df7adcf38a31dc1ae0dc48d89ca",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:9ad5ee3508f2f993cc6d6447ab7ed981af146e7df03f84f20699b75480843e95",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:0b2633d0fc1cb6e7d768b9104a155d1d13a8e323c1a70a5557ca94639695c819",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 70,
+          "end": 97,
+          "text": "The Adventures of Pinocchio",
+          "canonical_title": "The Adventures of Pinocchio",
+          "author": "Carlo Collodi",
+          "kind": "novel"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

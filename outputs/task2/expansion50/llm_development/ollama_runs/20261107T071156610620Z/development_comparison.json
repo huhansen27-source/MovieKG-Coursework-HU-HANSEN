@@ -1,0 +1,40 @@
+{
+  "run_directory": "outputs/task2/expansion50/llm_development/ollama_runs/20261107T071156610620Z",
+  "model": "qwen3.5:9b",
+  "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "ollama_version": "0.40.15",
+  "films": 30,
+  "documents": 96,
+  "response_sources": {
+    "new_inference": 26,
+    "archived_raw": 4
+  },
+  "request_statuses": {
+    "screened": 20,
+    "screened_with_record_errors": 10
+  },
+  "model_record_counts": {
+    "raw_responses_retained": 30,
+    "invalid_entities": 14,
+    "invalid_relations": 5,
+    "raw_relations": 45,
+    "raw_supported_relations": 41
+  },
+  "screening_outcomes": {
+    "identity_needs_review": 12,
+    "invalid_record": 5,
+    "model_uncertain": 3,
+    "rule_aligned_candidate": 15,
+    "attribution_needs_review": 3,
+    "source_guarded": 7
+  },
+  "context_rule_counts": {
+    "candidates": 48,
+    "accepted": 33,
+    "rejected": 2,
+    "unresolved": 13
+  },
+  "old_frozen_artifacts_verified": true,
+  "independent_metrics": null,
+  "graph_writes": false
+}

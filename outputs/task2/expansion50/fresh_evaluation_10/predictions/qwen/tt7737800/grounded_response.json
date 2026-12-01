@@ -1,0 +1,56 @@
+{
+  "movie_id": "tt7737800",
+  "documents": [
+    {
+      "document_id": "doc:sha256:3b9f7d71717bf43d8348824c66a9ed70c0d9bc0704e75ef1ab42f30beacb3a33",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 17,
+          "text": "Woman of the Hour",
+          "canonical_title": "Woman of the Hour",
+          "author": null,
+          "kind": "film"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt7737800",
+          "work_title": null,
+          "work_author": null,
+          "work_kind": null,
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 137,
+            "end": 183,
+            "text": "It is based on the true story of Rodney Alcala"
+          },
+          "identity_context": []
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:0dc4464af95fe437a2e1f138ee5652803ab848ce9c4f5ab963b64738e948448d",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:8592abe217aebebe2bf052e74086abb28401b2991e4587ed7d19c6249f07dd6b",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 56,
+          "end": 73,
+          "text": "Rodney and Sheryl",
+          "canonical_title": "Rodney and Sheryl",
+          "author": "Ian MacAllister McDonald",
+          "kind": "screenplay"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+﻿document_id,label,start,end,mention,predicted_id,gold_id,result
+doc:sha256:6f9bc6d8f906c0564ce418fd5e7d3975ec20b5a9e60e66aa8b2c247826bf3b67,Movie,0,10,Persuasion,tt13456318,tt13456318,correct
+doc:sha256:6f9bc6d8f906c0564ce418fd5e7d3975ec20b5a9e60e66aa8b2c247826bf3b67,Work,63,104,Jane Austen's 1817 novel of the same name,,reference:work:jane-austen:persuasion,unresolved_checked
+doc:sha256:417ee453487f069d7ee9a33fc1d2bf0cfe5db6fbb8bc59a2293117b1e055bf42,Movie,15,17,it,,,unresolved_checked
+doc:sha256:417ee453487f069d7ee9a33fc1d2bf0cfe5db6fbb8bc59a2293117b1e055bf42,Work,179,252,"the novel of the same name by Jane Austen, with Netflix set to distribute",,,unresolved_checked
+doc:sha256:8eee959996526c030f34b8a730b6e3be18acbc2c39b1e1434a4602d5978d2b86,Movie,0,17,Death on the Nile,tt7657566,tt7657566,correct
+doc:sha256:8eee959996526c030f34b8a730b6e3be18acbc2c39b1e1434a4602d5978d2b86,Work,114,247,"the 1937 novel of the same name by Agatha Christie, and the second big screen adaptation of Christie's novel, following the 1978 film",,,unresolved_checked
+doc:sha256:8eee959996526c030f34b8a730b6e3be18acbc2c39b1e1434a4602d5978d2b86,Work,206,247,"Christie's novel, following the 1978 film",,,unresolved_checked
+doc:sha256:c6a86734a12103e8c221bd5bec419ea1dc618ee1aa7116a40833a07705ba3346,Movie,0,20,A Haunting in Venice,tt22687790,tt22687790,correct
+doc:sha256:c6a86734a12103e8c221bd5bec419ea1dc618ee1aa7116a40833a07705ba3346,Work,166,213,the 1969 Agatha Christie novel Hallowe'en Party,,reference:work:agatha-christie:halloween-party,unresolved_checked
+doc:sha256:15dd6a83782b9c736769b32e3359cc5be46ed8a782b962e11e928c35f56ced50,Movie,206,214,The film,,tt22687790,unresolved_checked
+doc:sha256:15dd6a83782b9c736769b32e3359cc5be46ed8a782b962e11e928c35f56ced50,Work,243,293,"Hallowe'en Party, a lesser-known late Poirot novel",,,unresolved_checked
+doc:sha256:39138a79167a45b5c3cc1bd9772c324c44d19b9008e196114ef5fc7143ee5217,Movie,0,50,The Hunger Games: The Ballad of Songbirds & Snakes,tt10545296,tt10545296,correct
+doc:sha256:39138a79167a45b5c3cc1bd9772c324c44d19b9008e196114ef5fc7143ee5217,Work,192,260,the 2020 novel The Ballad of Songbirds and Snakes by Suzanne Collins,,reference:work:suzanne-collins:the-ballad-of-songbirds-and-snakes,unresolved_checked
+doc:sha256:a2b72a5ee0ca679137f8386891f985be57e978aed4f2bdaa6d89f6bf7185fb9a,Movie,0,17,The Invisible Man,tt1051906,tt1051906,correct
+doc:sha256:39d2bc823eb735240797307081017719b97decc0240557782a0b817dab7b352f,Movie,117,119,It,tt7504726,tt7504726,correct
+doc:sha256:39d2bc823eb735240797307081017719b97decc0240557782a0b817dab7b352f,Work,132,178,the 1903 novel of the same name by Jack London,,reference:work:jack-london:the-call-of-the-wild,unresolved_checked
+doc:sha256:25aea5e5f9ef6e8ce43aa27ad2c9d06d1ac7d92aa0fbb44ba17c9c49b0820b45,Movie,17,19,it,,,unresolved_checked
+doc:sha256:25aea5e5f9ef6e8ce43aa27ad2c9d06d1ac7d92aa0fbb44ba17c9c49b0820b45,Work,96,195,"Jack London's 1903 novel The Call of the Wild, set in the Yukon during the 1890s Klondike Gold Rush",,,unresolved_checked
+doc:sha256:700af937aca386987df91a9bbaaefaccbba84d08c762294a12053e40be2b6065,Movie,0,17,The Secret Garden,tt2702920,tt2702920,correct
+doc:sha256:700af937aca386987df91a9bbaaefaccbba84d08c762294a12053e40be2b6065,Work,64,150,"the 1911 novel of the same name by Frances Hodgson Burnett, the fourth film adaptation",,,unresolved_checked
+doc:sha256:f8b728a513ca8459e9b9c97215aad541b700c681065e34165291aeef635dc2d5,Movie,0,11,The Witches,,tt0805647,unresolved_checked
+doc:sha256:f8b728a513ca8459e9b9c97215aad541b700c681065e34165291aeef635dc2d5,Work,213,250,Roald Dahl's novel The Witches (1983),,reference:work:roald-dahl:the-witches,unresolved_checked
+doc:sha256:f8b728a513ca8459e9b9c97215aad541b700c681065e34165291aeef635dc2d5,Movie,252,254,It,,tt0805647,unresolved_checked
+doc:sha256:f8b728a513ca8459e9b9c97215aad541b700c681065e34165291aeef635dc2d5,Work,288,327,"the novel, following The Witches (1990)",,,unresolved_checked
+doc:sha256:4e9b35385e591a8a0ca1bdd66955fde7ba290c1389aea479d04aa7bfbf288781,Work,29,137,"Dahl's novel began in December 2008, when Guillermo del Toro expressed interest in making a stop motion film",,,unresolved_checked
+doc:sha256:5e416978db2e8c0592c079113183d4271e1481c57463c049b100d0b18b77ddff,Movie,0,12,Artemis Fowl,tt3089630,tt3089630,correct
+doc:sha256:5e416978db2e8c0592c079113183d4271e1481c57463c049b100d0b18b77ddff,Work,62,104,the 2001 novel by Irish author Eoin Colfer,,reference:work:eoin-colfer:artemis-fowl,unresolved_checked

@@ -1,0 +1,99 @@
+{
+  "document_id": "doc:sha256:39d2bc823eb735240797307081017719b97decc0240557782a0b817dab7b352f",
+  "movie_id": "tt7504726",
+  "movie_title": "The Call of the Wild",
+  "movie_year": 2020,
+  "title": "The Call of the Wild (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild_(2020_film)",
+  "source_revision_id": "1378963061",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Call+of+the+Wild+%282020+film%29&oldid=1378963061",
+  "retrieved_at_utc": "2026-10-23T21:48:22.642453+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "39d2bc823eb735240797307081017719b97decc0240557782a0b817dab7b352f",
+  "text": "The Call of the Wild is a 2020 American adventure film directed by Chris Sanders from a screenplay by Michael Green. It is based on the 1903 novel of the same name by Jack London. The film stars Harrison Ford, Omar Sy, Dan Stevens, Karen Gillan, and Bradley Whitford. Set during the 1890s Klondike Gold Rush, the film follows a dog named Buck as he is stolen from his home in California and sent to the Yukon, where he befriends an old outdoorsman and begins a life-altering adventure.\n",
+  "local_text_path": "data/raw/expanded/texts/tt7504726_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 485
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "adventure film",
+      "target_url": "https://en.wikipedia.org/wiki/Adventure_film",
+      "observed_target_title": "Adventure film"
+    },
+    {
+      "anchor_text": "Chris Sanders",
+      "target_url": "https://en.wikipedia.org/wiki/Chris_Sanders",
+      "observed_target_title": "Chris Sanders"
+    },
+    {
+      "anchor_text": "Michael Green",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Green_(writer)",
+      "observed_target_title": "Michael Green (writer)"
+    },
+    {
+      "anchor_text": "of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild",
+      "observed_target_title": "The Call of the Wild"
+    },
+    {
+      "anchor_text": "Jack London",
+      "target_url": "https://en.wikipedia.org/wiki/Jack_London",
+      "observed_target_title": "Jack London"
+    },
+    {
+      "anchor_text": "Harrison Ford",
+      "target_url": "https://en.wikipedia.org/wiki/Harrison_Ford",
+      "observed_target_title": "Harrison Ford"
+    },
+    {
+      "anchor_text": "Omar Sy",
+      "target_url": "https://en.wikipedia.org/wiki/Omar_Sy",
+      "observed_target_title": "Omar Sy"
+    },
+    {
+      "anchor_text": "Dan Stevens",
+      "target_url": "https://en.wikipedia.org/wiki/Dan_Stevens",
+      "observed_target_title": "Dan Stevens"
+    },
+    {
+      "anchor_text": "Karen Gillan",
+      "target_url": "https://en.wikipedia.org/wiki/Karen_Gillan",
+      "observed_target_title": "Karen Gillan"
+    },
+    {
+      "anchor_text": "Bradley Whitford",
+      "target_url": "https://en.wikipedia.org/wiki/Bradley_Whitford",
+      "observed_target_title": "Bradley Whitford"
+    },
+    {
+      "anchor_text": "Klondike Gold Rush",
+      "target_url": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
+      "observed_target_title": "Klondike Gold Rush"
+    },
+    {
+      "anchor_text": "Yukon",
+      "target_url": "https://en.wikipedia.org/wiki/Yukon",
+      "observed_target_title": "Yukon"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "2491f69384d6914f53a384018be5942d56679b64ce4be29af2a6c371bd11f683",
+  "observed_imdb_ids": [
+    "tt7504726"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

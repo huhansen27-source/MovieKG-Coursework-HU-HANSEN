@@ -1,0 +1,104 @@
+{
+  "document_id": "doc:sha256:a2b72a5ee0ca679137f8386891f985be57e978aed4f2bdaa6d89f6bf7185fb9a",
+  "movie_id": "tt1051906",
+  "movie_title": "The Invisible Man",
+  "movie_year": 2020,
+  "title": "The Invisible Man (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Invisible_Man_(2020_film)",
+  "source_revision_id": "1381532687",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Invisible+Man+%282020+film%29&oldid=1381532687",
+  "retrieved_at_utc": "2026-10-23T21:48:17.490306+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "a2b72a5ee0ca679137f8386891f985be57e978aed4f2bdaa6d89f6bf7185fb9a",
+  "text": "The Invisible Man is a 2020 science fiction horror film written and directed by Leigh Whannell. Loosely based on H. G. Wells's 1897 novel, it stars Elisabeth Moss as a woman who believes she is being stalked and gaslit by her abusive ex-boyfriend (Oliver Jackson-Cohen) after he acquires the ability to become invisible. Aldis Hodge, Storm Reid, Harriet Dyer, and Michael Dorman appear in supporting roles.\n",
+  "local_text_path": "data/raw/expanded/texts/tt1051906_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 406
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "science fiction",
+      "target_url": "https://en.wikipedia.org/wiki/Science_fiction_film",
+      "observed_target_title": "Science fiction film"
+    },
+    {
+      "anchor_text": "horror film",
+      "target_url": "https://en.wikipedia.org/wiki/Horror_film",
+      "observed_target_title": "Horror film"
+    },
+    {
+      "anchor_text": "Leigh Whannell",
+      "target_url": "https://en.wikipedia.org/wiki/Leigh_Whannell",
+      "observed_target_title": "Leigh Whannell"
+    },
+    {
+      "anchor_text": "H. G. Wells",
+      "target_url": "https://en.wikipedia.org/wiki/H._G._Wells",
+      "observed_target_title": "H. G. Wells"
+    },
+    {
+      "anchor_text": "1897 novel",
+      "target_url": "https://en.wikipedia.org/wiki/The_Invisible_Man",
+      "observed_target_title": "The Invisible Man"
+    },
+    {
+      "anchor_text": "Elisabeth Moss",
+      "target_url": "https://en.wikipedia.org/wiki/Elisabeth_Moss",
+      "observed_target_title": "Elisabeth Moss"
+    },
+    {
+      "anchor_text": "gaslit",
+      "target_url": "https://en.wikipedia.org/wiki/Gaslighting",
+      "observed_target_title": "Gaslighting"
+    },
+    {
+      "anchor_text": "ex-boyfriend",
+      "target_url": "https://en.wikipedia.org/wiki/Griffin_(The_Invisible_Man)",
+      "observed_target_title": "Griffin (The Invisible Man)"
+    },
+    {
+      "anchor_text": "Oliver Jackson-Cohen",
+      "target_url": "https://en.wikipedia.org/wiki/Oliver_Jackson-Cohen",
+      "observed_target_title": "Oliver Jackson-Cohen"
+    },
+    {
+      "anchor_text": "Aldis Hodge",
+      "target_url": "https://en.wikipedia.org/wiki/Aldis_Hodge",
+      "observed_target_title": "Aldis Hodge"
+    },
+    {
+      "anchor_text": "Storm Reid",
+      "target_url": "https://en.wikipedia.org/wiki/Storm_Reid",
+      "observed_target_title": "Storm Reid"
+    },
+    {
+      "anchor_text": "Harriet Dyer",
+      "target_url": "https://en.wikipedia.org/wiki/Harriet_Dyer",
+      "observed_target_title": "Harriet Dyer"
+    },
+    {
+      "anchor_text": "Michael Dorman",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Dorman",
+      "observed_target_title": "Michael Dorman"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "43cf2b2223f8f4fe6464e76fdb0f4156cadcf767fe386dec1fe9e77e9c2e28de",
+  "observed_imdb_ids": [
+    "tt1051906"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

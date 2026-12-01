@@ -1,0 +1,46 @@
+{
+  "movie_id": "tt31434639",
+  "documents": [
+    {
+      "document_id": "doc:sha256:862c75b55d13350c4602306df82e51e3e1656438b14883d4387d62e7b2dd9024",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 7,
+          "text": "Warfare",
+          "canonical_title": "Warfare",
+          "author": null,
+          "kind": "film"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt31434639",
+          "work_title": null,
+          "work_author": null,
+          "work_kind": null,
+          "qualifier": null,
+          "evidence": {
+            "start": 108,
+            "end": 178,
+            "text": "Based on Mendoza's experiences during the Iraq War as a U.S. Navy SEAL"
+          },
+          "identity_context": []
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:c1a8cc34b20fb2c2f110b6bcaaf0b887483bf87dcfed1f2628c136619e512caf",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:2eb51a1cc81012032073bb10f139d63cc4bc5962909b1404b45aa8b44b3768d2",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

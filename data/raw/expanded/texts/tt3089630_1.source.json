@@ -1,0 +1,129 @@
+{
+  "document_id": "doc:sha256:5e416978db2e8c0592c079113183d4271e1481c57463c049b100d0b18b77ddff",
+  "movie_id": "tt3089630",
+  "movie_title": "Artemis Fowl",
+  "movie_year": 2020,
+  "title": "Artemis Fowl (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Artemis_Fowl_(film)",
+  "source_revision_id": "1379758493",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Artemis+Fowl+%28film%29&oldid=1379758493",
+  "retrieved_at_utc": "2026-10-23T21:48:38.063715+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "5e416978db2e8c0592c079113183d4271e1481c57463c049b100d0b18b77ddff",
+  "text": "Artemis Fowl is a 2020 American science fantasy film based on the 2001 novel by Irish author Eoin Colfer. Directed by Kenneth Branagh, from a screenplay co-written by Conor McPherson and Hamish McColl, the film stars Ferdia Shaw, Lara McDonnell, Josh Gad, Tamara Smart, Nonso Anozie, Colin Farrell, and Judi Dench. It details the adventures of Artemis Fowl II, a twelve-year-old Irish prodigy who teams up with his faithful servant, as well as a dwarf and a fairy, to rescue his father, Artemis Fowl I, who has been kidnapped by another fairy looking to reclaim an item the Fowl family has stolen.\n",
+  "local_text_path": "data/raw/expanded/texts/tt3089630_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 597
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "science fantasy",
+      "target_url": "https://en.wikipedia.org/wiki/Science_fantasy",
+      "observed_target_title": "Science fantasy"
+    },
+    {
+      "anchor_text": "2001 novel",
+      "target_url": "https://en.wikipedia.org/wiki/Artemis_Fowl_(novel)",
+      "observed_target_title": "Artemis Fowl (novel)"
+    },
+    {
+      "anchor_text": "Eoin Colfer",
+      "target_url": "https://en.wikipedia.org/wiki/Eoin_Colfer",
+      "observed_target_title": "Eoin Colfer"
+    },
+    {
+      "anchor_text": "Kenneth Branagh",
+      "target_url": "https://en.wikipedia.org/wiki/Kenneth_Branagh",
+      "observed_target_title": "Kenneth Branagh"
+    },
+    {
+      "anchor_text": "Conor McPherson",
+      "target_url": "https://en.wikipedia.org/wiki/Conor_McPherson",
+      "observed_target_title": "Conor McPherson"
+    },
+    {
+      "anchor_text": "Hamish McColl",
+      "target_url": "https://en.wikipedia.org/wiki/Hamish_McColl",
+      "observed_target_title": "Hamish McColl"
+    },
+    {
+      "anchor_text": "Lara McDonnell",
+      "target_url": "https://en.wikipedia.org/wiki/Lara_McDonnell",
+      "observed_target_title": "Lara McDonnell"
+    },
+    {
+      "anchor_text": "Josh Gad",
+      "target_url": "https://en.wikipedia.org/wiki/Josh_Gad",
+      "observed_target_title": "Josh Gad"
+    },
+    {
+      "anchor_text": "Tamara Smart",
+      "target_url": "https://en.wikipedia.org/wiki/Tamara_Smart",
+      "observed_target_title": "Tamara Smart"
+    },
+    {
+      "anchor_text": "Nonso Anozie",
+      "target_url": "https://en.wikipedia.org/wiki/Nonso_Anozie",
+      "observed_target_title": "Nonso Anozie"
+    },
+    {
+      "anchor_text": "Colin Farrell",
+      "target_url": "https://en.wikipedia.org/wiki/Colin_Farrell",
+      "observed_target_title": "Colin Farrell"
+    },
+    {
+      "anchor_text": "Judi Dench",
+      "target_url": "https://en.wikipedia.org/wiki/Judi_Dench",
+      "observed_target_title": "Judi Dench"
+    },
+    {
+      "anchor_text": "Artemis Fowl II",
+      "target_url": "https://en.wikipedia.org/wiki/Artemis_Fowl_II",
+      "observed_target_title": "Artemis Fowl II"
+    },
+    {
+      "anchor_text": "his faithful servant",
+      "target_url": "https://en.wikipedia.org/wiki/Butler_family_(Artemis_Fowl)",
+      "observed_target_title": "Butler family (Artemis Fowl)"
+    },
+    {
+      "anchor_text": "a dwarf",
+      "target_url": "https://en.wikipedia.org/wiki/Mulch_Diggums",
+      "observed_target_title": "Mulch Diggums"
+    },
+    {
+      "anchor_text": "a fairy",
+      "target_url": "https://en.wikipedia.org/wiki/Holly_Short",
+      "observed_target_title": "Holly Short"
+    },
+    {
+      "anchor_text": "another fairy",
+      "target_url": "https://en.wikipedia.org/wiki/Opal_Koboi",
+      "observed_target_title": "Opal Koboi"
+    },
+    {
+      "anchor_text": "Fowl family",
+      "target_url": "https://en.wikipedia.org/wiki/Fowl_family",
+      "observed_target_title": "Fowl family"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "ba0a298642b8825396f8ec8c0730b607314d693cfd30743bc4f5e0077f6e2d17",
+  "observed_imdb_ids": [
+    "tt3089630"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

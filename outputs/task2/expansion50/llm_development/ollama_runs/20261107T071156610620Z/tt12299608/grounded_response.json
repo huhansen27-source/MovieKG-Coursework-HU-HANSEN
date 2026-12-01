@@ -1,0 +1,72 @@
+{
+  "movie_id": "tt12299608",
+  "documents": [
+    {
+      "document_id": "doc:sha256:7db129c4694579dd7aa37b987658ad042cde36238eb578ea27b723d1b7e98b2c",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 9,
+          "text": "Mickey 17",
+          "canonical_title": "Mickey 17",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 127,
+          "end": 134,
+          "text": "Mickey7",
+          "canonical_title": "Mickey7",
+          "author": "Edward Ashton",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt12299608",
+          "work_title": "Mickey7",
+          "work_author": "Edward Ashton",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 127,
+            "end": 134,
+            "text": "Mickey7"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:7db129c4694579dd7aa37b987658ad042cde36238eb578ea27b723d1b7e98b2c",
+              "start": 103,
+              "end": 152,
+              "text": "based on the 2022 novel Mickey7 by Edward Ashton."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:358d0f44202aa43cf53f06925ee2933620452bca382fde2f5310ccef612b10c8",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 199,
+          "end": 208,
+          "text": "Mickey 18",
+          "canonical_title": null,
+          "author": null,
+          "kind": "character"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:4c3b33ca0d9c72bdf9fae45c2b9a9beb7902494e1d7c242fdce7cce3c8cdb687",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

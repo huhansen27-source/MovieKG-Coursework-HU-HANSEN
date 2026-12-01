@@ -1,0 +1,349 @@
+{
+  "Q4_all_corpus_directors": [
+    {
+      "director_id": "nm0102873",
+      "director_name": "Harry Bradbeer",
+      "movie_id": "tt7846844",
+      "movie_title": "Enola Holmes",
+      "year": 2020,
+      "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+      "work_title": "The Case of the Missing Marquess",
+      "author": "Nancy Springer",
+      "evidence_id": "evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391"
+    },
+    {
+      "director_id": "nm0178376",
+      "director_name": "Scott Cooper",
+      "movie_id": "tt14138650",
+      "movie_title": "The Pale Blue Eye",
+      "year": 2022,
+      "work_id": "work:louis-bayard:the-pale-blue-eye",
+      "work_title": "The Pale Blue Eye",
+      "author": "Louis Bayard",
+      "evidence_id": "evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d"
+    },
+    {
+      "director_id": "nm0339030",
+      "director_name": "Paul Greengrass",
+      "movie_id": "tt6878306",
+      "movie_title": "News of the World",
+      "year": 2020,
+      "work_id": "work:paulette-jiles:news-of-the-world",
+      "work_title": "News of the World",
+      "author": "Paulette Jiles",
+      "evidence_id": "evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19"
+    },
+    {
+      "director_id": "nm0898288",
+      "director_name": "Denis Villeneuve",
+      "movie_id": "tt1160419",
+      "movie_title": "Dune: Part One",
+      "year": 2021,
+      "work_id": "work:frank-herbert:dune",
+      "work_title": "Dune",
+      "author": "Frank Herbert",
+      "evidence_id": "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb"
+    },
+    {
+      "director_id": "nm0898288",
+      "director_name": "Denis Villeneuve",
+      "movie_id": "tt15239678",
+      "movie_title": "Dune: Part Two",
+      "year": 2024,
+      "work_id": "work:frank-herbert:dune",
+      "work_title": "Dune",
+      "author": "Frank Herbert",
+      "evidence_id": "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec"
+    },
+    {
+      "director_id": "nm1023919",
+      "director_name": "Ramin Bahrani",
+      "movie_id": "tt6571548",
+      "movie_title": "The White Tiger",
+      "year": 2021,
+      "work_id": "work:aravind-adiga:the-white-tiger",
+      "work_title": "The White Tiger",
+      "author": "Aravind Adiga",
+      "evidence_id": "evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f"
+    },
+    {
+      "director_id": "nm1296554",
+      "director_name": "Ben Wheatley",
+      "movie_id": "tt2235695",
+      "movie_title": "Rebecca",
+      "year": 2020,
+      "work_id": "work:daphne-du-maurier:rebecca",
+      "work_title": "Rebecca",
+      "author": "Daphne du Maurier",
+      "evidence_id": "evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1"
+    },
+    {
+      "director_id": "nm3229507",
+      "director_name": "Olivia Newman",
+      "movie_id": "tt9411972",
+      "movie_title": "Where the Crawdads Sing",
+      "year": 2022,
+      "work_id": "work:delia-owens:where-the-crawdads-sing",
+      "work_title": "Where the Crawdads Sing",
+      "author": "Delia Owens",
+      "evidence_id": "evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589"
+    }
+  ],
+  "Q5_all_corpus_shared_works": [
+    {
+      "work_id": "work:frank-herbert:dune",
+      "work_title": "Dune",
+      "author": "Frank Herbert",
+      "first_movie_id": "tt1160419",
+      "first_movie": "Dune: Part One",
+      "second_movie_id": "tt15239678",
+      "second_movie": "Dune: Part Two",
+      "first_movie_staff": [
+        {
+          "role": "actor",
+          "name": "Javier Bardem",
+          "person_id": "nm0000849"
+        },
+        {
+          "role": "actor",
+          "name": "Josh Brolin",
+          "person_id": "nm0000982"
+        },
+        {
+          "role": "actor",
+          "name": "Stellan Skarsgård",
+          "person_id": "nm0001745"
+        },
+        {
+          "role": "composer",
+          "name": "Hans Zimmer",
+          "person_id": "nm0001877"
+        },
+        {
+          "role": "producer",
+          "name": "Joseph M. Caracciolo Jr.",
+          "person_id": "nm0135847"
+        },
+        {
+          "role": "actress",
+          "name": "Rebecca Ferguson",
+          "person_id": "nm0272581"
+        },
+        {
+          "role": "cinematographer",
+          "name": "Greig Fraser",
+          "person_id": "nm0292132"
+        },
+        {
+          "role": "actor",
+          "name": "Stephen McKinley Henderson",
+          "person_id": "nm0376610"
+        },
+        {
+          "role": "writer",
+          "name": "Frank Herbert",
+          "person_id": "nm0378541"
+        },
+        {
+          "role": "casting_director",
+          "name": "Jina Jay",
+          "person_id": "nm0419605"
+        },
+        {
+          "role": "casting_director",
+          "name": "Francine Maisler",
+          "person_id": "nm0537892"
+        },
+        {
+          "role": "actor",
+          "name": "Jason Momoa",
+          "person_id": "nm0597388"
+        },
+        {
+          "role": "producer",
+          "name": "Mary Parent",
+          "person_id": "nm0661289"
+        },
+        {
+          "role": "writer",
+          "name": "Eric Roth",
+          "person_id": "nm0744839"
+        },
+        {
+          "role": "production_designer",
+          "name": "Patrice Vermette",
+          "person_id": "nm0894411"
+        },
+        {
+          "role": "director",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "producer",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "writer",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "editor",
+          "name": "Joe Walker",
+          "person_id": "nm0907863"
+        },
+        {
+          "role": "actress",
+          "name": "Sharon Duncan-Brewster",
+          "person_id": "nm1004267"
+        },
+        {
+          "role": "actor",
+          "name": "Oscar Isaac",
+          "person_id": "nm1209966"
+        },
+        {
+          "role": "producer",
+          "name": "Cale Boyter",
+          "person_id": "nm1212547"
+        },
+        {
+          "role": "writer",
+          "name": "Jon Spaihts",
+          "person_id": "nm3123612"
+        },
+        {
+          "role": "actor",
+          "name": "Timothée Chalamet",
+          "person_id": "nm3154303"
+        },
+        {
+          "role": "actress",
+          "name": "Zendaya",
+          "person_id": "nm3918035"
+        }
+      ],
+      "second_movie_staff": [
+        {
+          "role": "actor",
+          "name": "Christopher Walken",
+          "person_id": "nm0000686"
+        },
+        {
+          "role": "actor",
+          "name": "Javier Bardem",
+          "person_id": "nm0000849"
+        },
+        {
+          "role": "actor",
+          "name": "Josh Brolin",
+          "person_id": "nm0000982"
+        },
+        {
+          "role": "composer",
+          "name": "Hans Zimmer",
+          "person_id": "nm0001877"
+        },
+        {
+          "role": "actress",
+          "name": "Rebecca Ferguson",
+          "person_id": "nm0272581"
+        },
+        {
+          "role": "cinematographer",
+          "name": "Greig Fraser",
+          "person_id": "nm0292132"
+        },
+        {
+          "role": "writer",
+          "name": "Frank Herbert",
+          "person_id": "nm0378541"
+        },
+        {
+          "role": "casting_director",
+          "name": "Francine Maisler",
+          "person_id": "nm0537892"
+        },
+        {
+          "role": "producer",
+          "name": "Patrick McCormick",
+          "person_id": "nm0566590"
+        },
+        {
+          "role": "producer",
+          "name": "Mary Parent",
+          "person_id": "nm0661289"
+        },
+        {
+          "role": "production_designer",
+          "name": "Patrice Vermette",
+          "person_id": "nm0894411"
+        },
+        {
+          "role": "director",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "writer",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "editor",
+          "name": "Joe Walker",
+          "person_id": "nm0907863"
+        },
+        {
+          "role": "actor",
+          "name": "Dave Bautista",
+          "person_id": "nm1176985"
+        },
+        {
+          "role": "producer",
+          "name": "Cale Boyter",
+          "person_id": "nm1212547"
+        },
+        {
+          "role": "actress",
+          "name": "Léa Seydoux",
+          "person_id": "nm2244205"
+        },
+        {
+          "role": "actor",
+          "name": "Austin Butler",
+          "person_id": "nm2581521"
+        },
+        {
+          "role": "writer",
+          "name": "Jon Spaihts",
+          "person_id": "nm3123612"
+        },
+        {
+          "role": "actor",
+          "name": "Timothée Chalamet",
+          "person_id": "nm3154303"
+        },
+        {
+          "role": "actress",
+          "name": "Zendaya",
+          "person_id": "nm3918035"
+        },
+        {
+          "role": "actress",
+          "name": "Florence Pugh",
+          "person_id": "nm6073955"
+        },
+        {
+          "role": "producer",
+          "name": "Tanya Lapointe",
+          "person_id": "nm7069070"
+        }
+      ],
+      "first_evidence_id": "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb",
+      "second_evidence_id": "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec"
+    }
+  ]
+}

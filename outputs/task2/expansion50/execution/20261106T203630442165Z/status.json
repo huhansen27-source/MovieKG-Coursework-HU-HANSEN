@@ -1,0 +1,10 @@
+{
+  "status": "blocked_by_automatic_approval_review",
+  "database": "neo4j",
+  "run_id": "20261106T203630442165Z",
+  "preflight_passed": true,
+  "completed_import_receipt_present": false,
+  "completed_query_comparison_present": false,
+  "reason": "Automatic approval review rejected unexpected execution-environment HTTPS to an untrusted Visual Studio telemetry host with an unverified payload. No indirect retry attempted.",
+  "next_step": "Resolve the rejection and recheck live graph state before authorized continuation. No successful import is claimed."
+}

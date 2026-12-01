@@ -1,0 +1,104 @@
+{
+  "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+  "movie_id": "tt9243804",
+  "movie_title": "The Green Knight",
+  "movie_year": 2021,
+  "title": "The Green Knight (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Green_Knight_(film)",
+  "source_revision_id": "1380909321",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Green+Knight+%28film%29&oldid=1380909321",
+  "retrieved_at_utc": "2026-10-23T21:32:49.028653+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+  "text": "The Green Knight is a 2021 dark fantasy adventure film directed, written, produced, and edited by David Lowery. It is an adaptation from the 14th-century poem Sir Gawain and the Green Knight and stars Dev Patel as Gawain, who sets out on a journey to test his courage and face the Green Knight. It also stars Alicia Vikander (in a dual role), Joel Edgerton, Sarita Choudhury, Sean Harris, and Ralph Ineson as the titular character.\n",
+  "local_text_path": "data/raw/expanded/texts/tt9243804_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 431
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "dark fantasy",
+      "target_url": "https://en.wikipedia.org/wiki/Dark_fantasy",
+      "observed_target_title": "Dark fantasy"
+    },
+    {
+      "anchor_text": "[5]",
+      "target_url": "https://en.wikipedia.org/wiki/The_Green_Knight_(film)",
+      "observed_target_title": "[5]"
+    },
+    {
+      "anchor_text": "adventure film",
+      "target_url": "https://en.wikipedia.org/wiki/Adventure_film",
+      "observed_target_title": "Adventure film"
+    },
+    {
+      "anchor_text": "David Lowery",
+      "target_url": "https://en.wikipedia.org/wiki/David_Lowery_(director)",
+      "observed_target_title": "David Lowery (director)"
+    },
+    {
+      "anchor_text": "Sir Gawain and the Green Knight",
+      "target_url": "https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight",
+      "observed_target_title": "Sir Gawain and the Green Knight"
+    },
+    {
+      "anchor_text": "Dev Patel",
+      "target_url": "https://en.wikipedia.org/wiki/Dev_Patel",
+      "observed_target_title": "Dev Patel"
+    },
+    {
+      "anchor_text": "Gawain",
+      "target_url": "https://en.wikipedia.org/wiki/Gawain",
+      "observed_target_title": "Gawain"
+    },
+    {
+      "anchor_text": "Green Knight",
+      "target_url": "https://en.wikipedia.org/wiki/Green_Knight",
+      "observed_target_title": "Green Knight"
+    },
+    {
+      "anchor_text": "Alicia Vikander",
+      "target_url": "https://en.wikipedia.org/wiki/Alicia_Vikander",
+      "observed_target_title": "Alicia Vikander"
+    },
+    {
+      "anchor_text": "Joel Edgerton",
+      "target_url": "https://en.wikipedia.org/wiki/Joel_Edgerton",
+      "observed_target_title": "Joel Edgerton"
+    },
+    {
+      "anchor_text": "Sarita Choudhury",
+      "target_url": "https://en.wikipedia.org/wiki/Sarita_Choudhury",
+      "observed_target_title": "Sarita Choudhury"
+    },
+    {
+      "anchor_text": "Sean Harris",
+      "target_url": "https://en.wikipedia.org/wiki/Sean_Harris",
+      "observed_target_title": "Sean Harris"
+    },
+    {
+      "anchor_text": "Ralph Ineson",
+      "target_url": "https://en.wikipedia.org/wiki/Ralph_Ineson",
+      "observed_target_title": "Ralph Ineson"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "d06929d826341fc6d4fdd1e43f98ecf3369c3437affdcd310493b099acdec2cc",
+  "observed_imdb_ids": [
+    "tt9243804"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

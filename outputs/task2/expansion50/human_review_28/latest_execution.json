@@ -1,0 +1,81 @@
+{
+  "status": "complete",
+  "run_id": "20261106T212250388334Z",
+  "run_directory": "outputs/task2/expansion50/human_review_28/execution/20261106T212250388334Z",
+  "database": "neo4j",
+  "human_decisions": {
+    "Accept": 24,
+    "Reject": 1,
+    "Unresolved": 3
+  },
+  "accepted_evidence": 24,
+  "accepted_pairs": 17,
+  "before_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 19,
+    "BASED_ON": 21
+  },
+  "after_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 23,
+    "BASED_ON": 25
+  },
+  "created": {
+    "nodes_created": 4,
+    "relationships_created": 4,
+    "human_evidence_added": 24
+  },
+  "repeated": {
+    "nodes_created": 0,
+    "relationships_created": 0,
+    "human_evidence_added": 0
+  },
+  "original_structured_content_preserved": true,
+  "previous_nodes_and_evidence_preserved": true,
+  "excluded_review_ids_not_in_graph": true,
+  "unresolved_entities_retained_in_audit": true,
+  "fixed_questions": [
+    {
+      "question": "Q1",
+      "before_rows": 15,
+      "after_rows": 15
+    },
+    {
+      "question": "Q2",
+      "before_rows": 15,
+      "after_rows": 15
+    },
+    {
+      "question": "Q3",
+      "before_rows": 9,
+      "after_rows": 9
+    },
+    {
+      "question": "Q4",
+      "before_rows": 2,
+      "after_rows": 2
+    },
+    {
+      "question": "Q5",
+      "before_rows": 1,
+      "after_rows": 1
+    }
+  ],
+  "expanded_questions": [
+    {
+      "question": "Q4_all_corpus_directors",
+      "before_rows": 23,
+      "after_rows": 27
+    },
+    {
+      "question": "Q5_all_corpus_shared_works",
+      "before_rows": 2,
+      "after_rows": 2
+    }
+  ],
+  "method": "Human-reviewed development curation. Automatic predictions remain unchanged; this is not held-out evaluation."
+}

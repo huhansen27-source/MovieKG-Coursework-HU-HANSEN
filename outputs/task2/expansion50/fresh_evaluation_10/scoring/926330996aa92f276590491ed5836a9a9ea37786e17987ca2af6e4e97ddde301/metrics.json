@@ -1,0 +1,292 @@
+{
+  "scored_at_utc": "2026-11-09T20:43:01.245866+00:00",
+  "prediction_lock_sha256": "2733d3f955f0184c3ef03c486bb1bcb68571ac50a707a82f252329422c2de3a4",
+  "human_reference_sha256": "926330996aa92f276590491ed5836a9a9ea37786e17987ca2af6e4e97ddde301",
+  "results": {
+    "baseline": {
+      "metrics": {
+        "entities": {
+          "tp": 10,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.625,
+          "recall": 0.45454545454545453,
+          "f1": 0.5263157894736842
+        },
+        "relations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "text_relations": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 9,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "f1": 0.25
+        },
+        "Movie": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 6,
+          "precision": 0.5555555555555556,
+          "recall": 0.45454545454545453,
+          "f1": 0.5
+        },
+        "Work": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 6,
+          "precision": 0.7142857142857143,
+          "recall": 0.45454545454545453,
+          "f1": 0.5555555555555556
+        }
+      },
+      "matching": {
+        "predicted_mentions": 16,
+        "checked_mentions": 16,
+        "correct": 4,
+        "incorrect_resolved": 3,
+        "unresolved_checked": 9,
+        "unresolved_total": 9,
+        "excluded_reference_identity_uncertain": 0,
+        "accuracy_all_checked": 0.25,
+        "accuracy_resolved_only": 0.5714285714285714
+      },
+      "reference_relations_without_resolved_ids": 0,
+      "metric_scope": "entities: exact typed mentions; relations: exact typed endpoints plus resolved canonical IDs; text_relations: unlinked endpoint-span diagnostic"
+    },
+    "improved": {
+      "metrics": {
+        "entities": {
+          "tp": 11,
+          "fp": 11,
+          "fn": 11,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "text_relations": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 9,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "f1": 0.25
+        },
+        "Movie": {
+          "tp": 5,
+          "fp": 7,
+          "fn": 6,
+          "precision": 0.4166666666666667,
+          "recall": 0.45454545454545453,
+          "f1": 0.43478260869565216
+        },
+        "Work": {
+          "tp": 6,
+          "fp": 4,
+          "fn": 5,
+          "precision": 0.6,
+          "recall": 0.5454545454545454,
+          "f1": 0.5714285714285714
+        }
+      },
+      "matching": {
+        "predicted_mentions": 22,
+        "checked_mentions": 22,
+        "correct": 4,
+        "incorrect_resolved": 4,
+        "unresolved_checked": 14,
+        "unresolved_total": 14,
+        "excluded_reference_identity_uncertain": 0,
+        "accuracy_all_checked": 0.18181818181818182,
+        "accuracy_resolved_only": 0.5
+      },
+      "reference_relations_without_resolved_ids": 0,
+      "metric_scope": "entities: exact typed mentions; relations: exact typed endpoints plus resolved canonical IDs; text_relations: unlinked endpoint-span diagnostic"
+    },
+    "context": {
+      "metrics": {
+        "entities": {
+          "tp": 12,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.631578947368421,
+          "recall": 0.5454545454545454,
+          "f1": 0.5853658536585366
+        },
+        "relations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "text_relations": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "f1": 0.625
+        },
+        "Movie": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 6,
+          "precision": 0.5555555555555556,
+          "recall": 0.45454545454545453,
+          "f1": 0.5
+        },
+        "Work": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 4,
+          "precision": 0.7,
+          "recall": 0.6363636363636364,
+          "f1": 0.6666666666666666
+        }
+      },
+      "matching": {
+        "predicted_mentions": 19,
+        "checked_mentions": 19,
+        "correct": 5,
+        "incorrect_resolved": 4,
+        "unresolved_checked": 10,
+        "unresolved_total": 10,
+        "excluded_reference_identity_uncertain": 0,
+        "accuracy_all_checked": 0.2631578947368421,
+        "accuracy_resolved_only": 0.5555555555555556
+      },
+      "reference_relations_without_resolved_ids": 0,
+      "metric_scope": "entities: exact typed mentions; relations: exact typed endpoints plus resolved canonical IDs; text_relations: unlinked endpoint-span diagnostic"
+    },
+    "qwen": {
+      "metrics": {
+        "entities": {
+          "tp": 8,
+          "fp": 14,
+          "fn": 14,
+          "precision": 0.36363636363636365,
+          "recall": 0.36363636363636365,
+          "f1": 0.36363636363636365
+        },
+        "relations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "text_relations": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Movie": {
+          "tp": 7,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.5833333333333334,
+          "recall": 0.6363636363636364,
+          "f1": 0.6086956521739131
+        },
+        "Work": {
+          "tp": 1,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.1,
+          "recall": 0.09090909090909091,
+          "f1": 0.09523809523809523
+        }
+      },
+      "matching": {
+        "predicted_mentions": 22,
+        "checked_mentions": 22,
+        "correct": 5,
+        "incorrect_resolved": 4,
+        "unresolved_checked": 13,
+        "unresolved_total": 13,
+        "excluded_reference_identity_uncertain": 0,
+        "accuracy_all_checked": 0.22727272727272727,
+        "accuracy_resolved_only": 0.5555555555555556
+      },
+      "reference_relations_without_resolved_ids": 0,
+      "metric_scope": "entities: exact typed mentions; relations: exact typed endpoints plus resolved canonical IDs; text_relations: unlinked endpoint-span diagnostic"
+    },
+    "qwen_rule_screened": {
+      "metrics": {
+        "entities": {
+          "tp": 8,
+          "fp": 14,
+          "fn": 14,
+          "precision": 0.36363636363636365,
+          "recall": 0.36363636363636365,
+          "f1": 0.36363636363636365
+        },
+        "relations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "text_relations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Movie": {
+          "tp": 7,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.5833333333333334,
+          "recall": 0.6363636363636364,
+          "f1": 0.6086956521739131
+        },
+        "Work": {
+          "tp": 1,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.1,
+          "recall": 0.09090909090909091,
+          "f1": 0.09523809523809523
+        }
+      },
+      "matching": {
+        "predicted_mentions": 22,
+        "checked_mentions": 22,
+        "correct": 5,
+        "incorrect_resolved": 4,
+        "unresolved_checked": 13,
+        "unresolved_total": 13,
+        "excluded_reference_identity_uncertain": 0,
+        "accuracy_all_checked": 0.22727272727272727,
+        "accuracy_resolved_only": 0.5555555555555556
+      },
+      "reference_relations_without_resolved_ids": 0,
+      "metric_scope": "entities: exact typed mentions; relations: exact typed endpoints plus resolved canonical IDs; text_relations: unlinked endpoint-span diagnostic"
+    }
+  }
+}

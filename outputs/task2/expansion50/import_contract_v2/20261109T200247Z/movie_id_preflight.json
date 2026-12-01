@@ -1,0 +1,227 @@
+[
+  {
+    "relation_id": "rel_001",
+    "movie_id": "tt1160419",
+    "work_id": "work:frank-herbert:dune",
+    "graph_movie_title": "Dune: Part One",
+    "graph_movie_year": 2021,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_003",
+    "movie_id": "tt15239678",
+    "work_id": "work:frank-herbert:dune",
+    "graph_movie_title": "Dune: Part Two",
+    "graph_movie_year": 2024,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_006",
+    "movie_id": "tt6571548",
+    "work_id": "work:aravind-adiga:the-white-tiger",
+    "graph_movie_title": "The White Tiger",
+    "graph_movie_year": 2021,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_009",
+    "movie_id": "tt7846844",
+    "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+    "graph_movie_title": "Enola Holmes",
+    "graph_movie_year": 2020,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_012",
+    "movie_id": "tt14138650",
+    "work_id": "work:louis-bayard:the-pale-blue-eye",
+    "graph_movie_title": "The Pale Blue Eye",
+    "graph_movie_year": 2022,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_015",
+    "movie_id": "tt9214832",
+    "work_id": "work:jane-austen:emma",
+    "graph_movie_title": "Emma.",
+    "graph_movie_year": 2020,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_016",
+    "movie_id": "tt2235695",
+    "work_id": "work:daphne-du-maurier:rebecca",
+    "graph_movie_title": "Rebecca",
+    "graph_movie_year": 2020,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_017",
+    "movie_id": "tt6878306",
+    "work_id": "work:paulette-jiles:news-of-the-world",
+    "graph_movie_title": "News of the World",
+    "graph_movie_year": 2020,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_020",
+    "movie_id": "tt9243804",
+    "work_id": "work:anonymous:sir-gawain-and-the-green-knight",
+    "graph_movie_title": "The Green Knight",
+    "graph_movie_year": 2021,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": false
+  },
+  {
+    "relation_id": "rel_022",
+    "movie_id": "tt9288822",
+    "work_id": "work:emma-donoghue:the-wonder",
+    "graph_movie_title": "The Wonder",
+    "graph_movie_year": 2022,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_024",
+    "movie_id": "tt9411972",
+    "work_id": "work:delia-owens:where-the-crawdads-sing",
+    "graph_movie_title": "Where the Crawdads Sing",
+    "graph_movie_year": 2022,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_027",
+    "movie_id": "tt1016150",
+    "work_id": "work:erich-maria-remarque:all-quiet-on-the-western-front",
+    "graph_movie_title": "All Quiet on the Western Front",
+    "graph_movie_year": 2022,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_028",
+    "movie_id": "tt15679400",
+    "work_id": "work:paul-g-tremblay:the-cabin-at-the-end-of-the-world",
+    "graph_movie_title": "Knock at the Cabin",
+    "graph_movie_year": 2023,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_032",
+    "movie_id": "tt1488589",
+    "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+    "graph_movie_title": "Guillermo del Toro's Pinocchio",
+    "graph_movie_year": 2022,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_033",
+    "movie_id": "tt20215234",
+    "work_id": "work:reviewed:sha256:9824a8e79fa77c7cc95c8e2a",
+    "graph_movie_title": "Conclave",
+    "graph_movie_year": 2024,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_034",
+    "movie_id": "tt23055660",
+    "work_id": "work:reviewed:sha256:31f10f00a1180da96db8eedc",
+    "graph_movie_title": "Nickel Boys",
+    "graph_movie_year": 2024,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_035",
+    "movie_id": "tt11097384",
+    "work_id": "work:reviewed:sha256:72b71105b91e3408454213e7",
+    "graph_movie_title": "Spaceman",
+    "graph_movie_year": 2024,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_036",
+    "movie_id": "tt29623480",
+    "work_id": "work:reviewed:sha256:debbbbbecacfa8d826e07298",
+    "graph_movie_title": "The Wild Robot",
+    "graph_movie_year": 2024,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_037",
+    "movie_id": "tt12299608",
+    "work_id": "work:reviewed:sha256:88b84eef914f8b60e75982fa",
+    "graph_movie_title": "Mickey 17",
+    "graph_movie_year": 2025,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_038",
+    "movie_id": "tt0899043",
+    "work_id": "work:reviewed:sha256:61a712e39ea0e9564b037163",
+    "graph_movie_title": "The Amateur",
+    "graph_movie_year": 2025,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_040",
+    "movie_id": "tt18108824",
+    "work_id": "work:reviewed:sha256:906ff21f81614f8468195836",
+    "graph_movie_title": "The Friend",
+    "graph_movie_year": 2024,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_042",
+    "movie_id": "tt29114029",
+    "work_id": "work:reviewed:sha256:d3422723bdfa41b6e3f06009",
+    "graph_movie_title": "The Tearsmith",
+    "graph_movie_year": 2024,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_043",
+    "movie_id": "tt1312221",
+    "work_id": "work:reviewed:sha256:e72a73095b87ac80e40dd657",
+    "graph_movie_title": "Frankenstein",
+    "graph_movie_year": 2025,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_044",
+    "movie_id": "tt10374610",
+    "work_id": "work:reviewed:sha256:84f9a9c51126fed0548792ca",
+    "graph_movie_title": "The Long Walk",
+    "graph_movie_year": 2025,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  },
+  {
+    "relation_id": "rel_045",
+    "movie_id": "tt12001534",
+    "work_id": "work:reviewed:sha256:a8cc36609678fa74106afb4b",
+    "graph_movie_title": "The Thursday Murder Club",
+    "graph_movie_year": 2025,
+    "movie_nodes_matched": 1,
+    "relation_already_exists": true
+  }
+]

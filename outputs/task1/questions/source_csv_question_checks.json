@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-10-23T21:05:15.125609+00:00",
+  "method": "Independent set joins over original project CSVs, not Cypher execution. Automated consistency checks, not human reference annotations.",
+  "checks": {
+    "q1_role_records_match_source": true,
+    "q2_people_match_source": true,
+    "q2_both_role_lists_match_source": true,
+    "q3_director_movie_pairs_match_source": true,
+    "all_movie_metadata_match_source": true,
+    "q2_anchor_movies_correct": true,
+    "person_names_match_source": true
+  },
+  "counts": {
+    "q1_rows": 15,
+    "q1_people": 14,
+    "q2_shared_people": 15,
+    "q3_rows": 9,
+    "q3_films": 8,
+    "q3_directors": 8
+  },
+  "passed": true
+}

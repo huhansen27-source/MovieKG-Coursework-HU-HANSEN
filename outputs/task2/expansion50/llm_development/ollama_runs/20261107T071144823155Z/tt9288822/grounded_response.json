@@ -1,0 +1,95 @@
+{
+  "movie_id": "tt9288822",
+  "documents": [
+    {
+      "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 10,
+          "text": "The Wonder",
+          "canonical_title": "The Wonder",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 0,
+          "end": 10,
+          "text": "The Wonder",
+          "canonical_title": "The Wonder",
+          "author": "Donoghue",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt9288822",
+          "work_title": "The Wonder",
+          "work_author": "Donoghue",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 141,
+            "end": 193,
+            "text": "based on the 2016 novel of the same name by Donoghue"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+              "start": 0,
+              "end": 10,
+              "text": "The Wonder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:e1d4fb37878cd0c72019816638a656498ca5d350ebb2b5ef39d4030d9d9d8433",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 105,
+          "end": 115,
+          "text": "The Wonder",
+          "canonical_title": "The Wonder",
+          "author": null,
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt9288822",
+          "work_title": "The Wonder",
+          "work_author": null,
+          "work_kind": "novel",
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 73,
+            "end": 115,
+            "text": "Sebastián Lelio's adaptation of The Wonder"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f",
+              "start": 105,
+              "end": 115,
+              "text": "The Wonder"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

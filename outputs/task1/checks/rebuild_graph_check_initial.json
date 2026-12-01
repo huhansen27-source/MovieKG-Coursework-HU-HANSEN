@@ -1,0 +1,188 @@
+{
+  "checked_at_utc": "2026-10-23T21:00:29.510611+00:00",
+  "database": "task1-rebuild-check",
+  "read_only": true,
+  "source_files": {
+    "Movie": {
+      "file": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\MovieKG-Coursework\\movies_nodes.csv",
+      "sha256": "3176c73fc07c8be760994181b6dfef7bcd2867efab90e8aea7d27893d1cd5665",
+      "rows": 123293,
+      "distinct_records": 123293,
+      "distinct_import_keys": 123293,
+      "rows_with_missing_required_fields": 1
+    },
+    "Person": {
+      "file": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\MovieKG-Coursework\\persons_nodes.csv",
+      "sha256": "77d679c0c1aea7949e367a7803bb17d30e8dce9fb0638de65997d5b1baca4584",
+      "rows": 745175,
+      "distinct_records": 745175,
+      "distinct_import_keys": 745175,
+      "rows_with_missing_required_fields": 1
+    },
+    "PARTICIPATED_IN": {
+      "file": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\MovieKG-Coursework\\movie_person_edges.csv",
+      "sha256": "395efd39bd92aa1eee7f7a4f8fafeee84d99a867fb4821cc145f8c43fa2b3751",
+      "rows": 1554278,
+      "distinct_records": 1538835,
+      "distinct_import_keys": 1538835,
+      "rows_with_missing_required_fields": 0
+    }
+  },
+  "checks": {
+    "Movie_source_reconciliation": false,
+    "Person_source_reconciliation": false,
+    "PARTICIPATED_IN_source_reconciliation": false,
+    "duplicate_movie_id_groups": true,
+    "duplicate_person_id_groups": true,
+    "movies_missing_id_or_title": false,
+    "persons_missing_id_or_name": false,
+    "invalid_participation_endpoints": true,
+    "duplicate_participation_groups": true,
+    "participation_missing_role": true,
+    "stable_counts": true
+  },
+  "reconciliation": {
+    "Movie": {
+      "source_rows": 123293,
+      "expected_merge_count": 123293,
+      "actual_graph_rows": 123293,
+      "graph_minus_expected": 0,
+      "source_rows_beyond_distinct_keys": 0,
+      "source_only_count": 0,
+      "source_only_sample": [],
+      "graph_only_count": 0,
+      "graph_only_sample": [],
+      "explanation": "Inspect repeated keys, missing fields and mismatch samples. MERGE collapses repeated keys; absent endpoints prevent edge import; changed properties also cause record differences."
+    },
+    "Person": {
+      "source_rows": 745175,
+      "expected_merge_count": 745175,
+      "actual_graph_rows": 745175,
+      "graph_minus_expected": 0,
+      "source_rows_beyond_distinct_keys": 0,
+      "source_only_count": 0,
+      "source_only_sample": [],
+      "graph_only_count": 0,
+      "graph_only_sample": [],
+      "explanation": "Inspect repeated keys, missing fields and mismatch samples. MERGE collapses repeated keys; absent endpoints prevent edge import; changed properties also cause record differences."
+    },
+    "PARTICIPATED_IN": {
+      "source_rows": 1554278,
+      "expected_merge_count": 1538835,
+      "actual_graph_rows": 1538570,
+      "graph_minus_expected": -265,
+      "source_rows_beyond_distinct_keys": 15443,
+      "source_only_count": 265,
+      "source_only_sample": [
+        [
+          "nm10453552",
+          "tt29060705",
+          "production_designer"
+        ],
+        [
+          "nm10453552",
+          "tt8336322",
+          "production_designer"
+        ],
+        [
+          "nm14020154",
+          "tt15744108",
+          "actor"
+        ],
+        [
+          "nm14020154",
+          "tt21998524",
+          "actor"
+        ],
+        [
+          "nm14179115",
+          "tt23036660",
+          "producer"
+        ],
+        [
+          "nm14179115",
+          "tt37542203",
+          "producer"
+        ],
+        [
+          "nm14179115",
+          "tt39602585",
+          "producer"
+        ],
+        [
+          "nm14179115",
+          "tt39602585",
+          "writer"
+        ],
+        [
+          "nm17752439",
+          "tt38607883",
+          "actor"
+        ],
+        [
+          "nm17752458",
+          "tt38607897",
+          "actor"
+        ]
+      ],
+      "graph_only_count": 0,
+      "graph_only_sample": [],
+      "explanation": "Inspect repeated keys, missing fields and mismatch samples. MERGE collapses repeated keys; absent endpoints prevent edge import; changed properties also cause record differences."
+    }
+  },
+  "counts_before": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570
+  },
+  "violations": {
+    "duplicate_movie_id_groups": 0,
+    "duplicate_person_id_groups": 0,
+    "movies_missing_id_or_title": 1,
+    "persons_missing_id_or_name": 1,
+    "invalid_participation_endpoints": 0,
+    "duplicate_participation_groups": 0,
+    "participation_missing_role": 0
+  },
+  "relationship_inventory": [
+    {
+      "type": "PARTICIPATED_IN",
+      "source_labels": [
+        "Person"
+      ],
+      "target_labels": [
+        "Movie"
+      ],
+      "count": 1538570
+    }
+  ],
+  "constraints": [
+    {
+      "name": "movie_tconst",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Movie"
+      ],
+      "properties": [
+        "tconst"
+      ]
+    },
+    {
+      "name": "person_nconst",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Person"
+      ],
+      "properties": [
+        "nconst"
+      ]
+    }
+  ],
+  "counts_after": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570
+  },
+  "limitation": "Run with graph writers stopped. Stable counts cannot rule out concurrent property edits. Sources are filtered project CSVs, not the unavailable full IMDb TSV snapshot.",
+  "passed": false
+}

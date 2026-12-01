@@ -1,0 +1,59 @@
+{
+  "document_id": "doc:sha256:be332bda015077f17a4d39d7e28efc6e804241c5bc4bb7fb3496a2e7e5bd6ea3",
+  "movie_id": "tt0805647",
+  "movie_title": "The Witches",
+  "movie_year": 2020,
+  "title": "The Witches (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Witches_(2020_film)",
+  "source_revision_id": "1381377041",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Witches+%282020+film%29&oldid=1381377041",
+  "retrieved_at_utc": "2026-10-23T21:48:33.165166+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "be332bda015077f17a4d39d7e28efc6e804241c5bc4bb7fb3496a2e7e5bd6ea3",
+  "text": "Young Charlie Hansen lives with his grandmother Agatha in Demopolis, Alabama, after a car accident killed his parents in Chicago. Gradually, she cheers him up by buying him a pet mouse, whom he names Daisy.\n",
+  "local_text_path": "data/raw/expanded/texts/tt0805647_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 2",
+      "local_start": 0,
+      "local_end": 206
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Demopolis, Alabama",
+      "target_url": "https://en.wikipedia.org/wiki/Demopolis,_Alabama",
+      "observed_target_title": "Demopolis, Alabama"
+    },
+    {
+      "anchor_text": "car accident",
+      "target_url": "https://en.wikipedia.org/wiki/Traffic_collision",
+      "observed_target_title": "Traffic collision"
+    },
+    {
+      "anchor_text": "Chicago",
+      "target_url": "https://en.wikipedia.org/wiki/Chicago",
+      "observed_target_title": "Chicago"
+    },
+    {
+      "anchor_text": "pet mouse",
+      "target_url": "https://en.wikipedia.org/wiki/Fancy_mouse",
+      "observed_target_title": "Fancy mouse"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "7f974ec9a4d84de72e32ead6d97b9d86dac53c8bfa4b43e295d385b01c4ce38f",
+  "observed_imdb_ids": [
+    "tt0805647"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

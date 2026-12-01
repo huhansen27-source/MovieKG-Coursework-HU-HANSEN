@@ -1,0 +1,114 @@
+[
+  {
+    "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+    "original": [
+      0,
+      13
+    ],
+    "grounded": [
+      0,
+      10
+    ],
+    "text": "The Friend",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+    "original": [
+      76,
+      85
+    ],
+    "grounded": [
+      110,
+      120
+    ],
+    "text": "2018 novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+    "original": [
+      53,
+      76
+    ],
+    "grounded": [
+      97,
+      136
+    ],
+    "text": "Based on the 2018 novel by Sigrid Nunez",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+    "original": [
+      76,
+      85
+    ],
+    "grounded": [
+      110,
+      120
+    ],
+    "text": "2018 novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+    "original": [
+      64,
+      77
+    ],
+    "grounded": [
+      74,
+      78
+    ],
+    "text": "film",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+    "original": [
+      136,
+      145
+    ],
+    "grounded": [
+      180,
+      185
+    ],
+    "text": "novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+    "original": [
+      123,
+      145
+    ],
+    "grounded": [
+      160,
+      218
+    ],
+    "text": "based upon the 2018 novel of the same name by Sigrid Nunez",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+    "original": [
+      136,
+      145
+    ],
+    "grounded": [
+      180,
+      185
+    ],
+    "text": "novel",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

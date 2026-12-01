@@ -1,0 +1,11 @@
+{
+  "recorded_at_utc": "2026-10-24T11:27:03.201640+00:00",
+  "initial_auto_review_rejection": "Unexpected external telemetry connection was rejected as unauthorized metadata transmission risk. The first run did not reach a saved before-state or import.",
+  "safer_execution": "Client telemetry disabled using installed neo4j driver telemetry_disabled=True; Python audit hook rejects external DNS and socket connections, allowing only loopback port 7687. No external connection is approved or rerouted.",
+  "scope": "Network restrictions apply to this Python task; independently running Desktop/server processes are not controlled by the task.",
+  "source_hashes": {
+    "local_graph_network.py": "c2f290b1a7ac1c939a335b1ab85c2b965d258eca7632fcb970a2f96d27c55aad",
+    "import_text_facts.py": "7b919f1c515e2b4dfd23d34a259be32a7ab6ea17780fb52d2729d9c1c618b8d8",
+    "run_graph_comparison.py": "369bba3ff9300c24cb4f9a350b079923d37eedb9741cf5dccbe78fd99ab26440"
+  }
+}

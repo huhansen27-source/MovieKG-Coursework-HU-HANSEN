@@ -1,0 +1,95 @@
+{
+  "movie_id": "tt9243804",
+  "documents": [
+    {
+      "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 16,
+          "text": "The Green Knight",
+          "canonical_title": "The Green Knight",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 159,
+          "end": 190,
+          "text": "Sir Gawain and the Green Knight",
+          "canonical_title": "Sir Gawain and the Green Knight",
+          "author": null,
+          "kind": "poem"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt9243804",
+          "work_title": "Sir Gawain and the Green Knight",
+          "work_author": null,
+          "work_kind": "poem",
+          "qualifier": "loosely_based_on",
+          "evidence": {
+            "start": 112,
+            "end": 190,
+            "text": "It is an adaptation from the 14th-century poem Sir Gawain and the Green Knight"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+              "start": 112,
+              "end": 190,
+              "text": "It is an adaptation from the 14th-century poem Sir Gawain and the Green Knight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:52e7ec3fb512f374f18bd9ae817e97516debf9e996ed449ed5677308754d49a5",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:4c2376971e5180d86053bf774c6117a4fa4ab2f9d8ced824708bd51a549aae4f",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 119,
+          "end": 150,
+          "text": "Sir Gawain and the Green Knight",
+          "canonical_title": "Sir Gawain and the Green Knight",
+          "author": null,
+          "kind": "tale"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt9243804",
+          "work_title": "Sir Gawain and the Green Knight",
+          "work_author": null,
+          "work_kind": "poem",
+          "qualifier": "loosely_based_on",
+          "evidence": {
+            "start": 77,
+            "end": 150,
+            "text": "modern retelling of the 14th-century tale Sir Gawain and the Green Knight"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:4c2376971e5180d86053bf774c6117a4fa4ab2f9d8ced824708bd51a549aae4f",
+              "start": 77,
+              "end": 150,
+              "text": "modern retelling of the 14th-century tale Sir Gawain and the Green Knight"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

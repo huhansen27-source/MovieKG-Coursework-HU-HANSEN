@@ -1,0 +1,128 @@
+[
+  {
+    "document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+    "original": [
+      32,
+      49
+    ],
+    "grounded": [
+      34,
+      60
+    ],
+    "text": "Aravind Adiga's 2008 novel",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+    "original": [
+      16,
+      49
+    ],
+    "grounded": [
+      17,
+      60
+    ],
+    "text": "An adaptation of Aravind Adiga's 2008 novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+    "original": [
+      16,
+      49
+    ],
+    "grounded": [
+      17,
+      60
+    ],
+    "text": "An adaptation of Aravind Adiga's 2008 novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:4f446095a1991ed6e9356a6e9a665d2e02e4be2ffe87ba0da7ebac7058d2ff4f",
+    "original": [
+      134,
+      151
+    ],
+    "grounded": [
+      302,
+      328
+    ],
+    "text": "Aravind Adiga's 2008 novel",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:4f446095a1991ed6e9356a6e9a665d2e02e4be2ffe87ba0da7ebac7058d2ff4f",
+    "original": [
+      124,
+      157
+    ],
+    "grounded": [
+      285,
+      328
+    ],
+    "text": "An adaptation of Aravind Adiga's 2008 novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:4f446095a1991ed6e9356a6e9a665d2e02e4be2ffe87ba0da7ebac7058d2ff4f",
+    "original": [
+      124,
+      157
+    ],
+    "grounded": [
+      285,
+      328
+    ],
+    "text": "An adaptation of Aravind Adiga's 2008 novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:620373cae152c5664a5c7166eb06cc2f1494aacab05eef8891e815a1ba7b0ab5",
+    "original": [
+      106,
+      123
+    ],
+    "grounded": [
+      98,
+      107
+    ],
+    "text": "the novel",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:620373cae152c5664a5c7166eb06cc2f1494aacab05eef8891e815a1ba7b0ab5",
+    "original": [
+      93,
+      126
+    ],
+    "grounded": [
+      77,
+      124
+    ],
+    "text": "a film adaptation of the novel was in the works",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:620373cae152c5664a5c7166eb06cc2f1494aacab05eef8891e815a1ba7b0ab5",
+    "original": [
+      93,
+      126
+    ],
+    "grounded": [
+      77,
+      124
+    ],
+    "text": "a film adaptation of the novel was in the works",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

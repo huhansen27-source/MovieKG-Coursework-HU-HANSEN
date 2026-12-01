@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "run_directory": "outputs/task2/expansion50/human_signoff_45/execution/20261107T084101210180Z",
+  "before_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 23,
+    "BASED_ON": 25
+  },
+  "after_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 23,
+    "BASED_ON": 25
+  },
+  "imported": {
+    "nodes_created": 0,
+    "relationships_created": 0,
+    "human_evidence_added": 24
+  },
+  "repeat_import": {
+    "nodes_created": 0,
+    "relationships_created": 0,
+    "human_evidence_added": 0
+  },
+  "eligible_signed_pairs": 24,
+  "scope_excluded": 1,
+  "reanchored_same_revision": 5,
+  "prior_graph_content_preserved": true,
+  "original_upload_unchanged": true
+}

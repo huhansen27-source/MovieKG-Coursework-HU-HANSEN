@@ -1,0 +1,178 @@
+[
+  {
+    "document_id": "doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde",
+    "movie_id": "tt9466114",
+    "movie_title": "The Idea of You",
+    "movie_year": 2024,
+    "title": "The Idea of You",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Idea_of_You",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Idea+of+You&oldid=1382865135",
+    "source_revision_id": "1382865135",
+    "retrieved_at_utc": "2026-11-07T08:47:34.907247+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "The Idea of You is a 2024 American romantic comedy drama film directed by Michael Showalter from a screenplay he co-wrote with Jennifer Westfeldt, based on the novel of the same name by Robinne Lee. Starring Anne Hathaway and Nicholas Galitzine, it chronicles the romantic relationship between a single mother and the lead singer of a popular boy band.\n",
+    "text_sha256": "f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt9466114_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 352
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "romantic",
+        "target_url": "https://en.wikipedia.org/wiki/Romance_film",
+        "observed_target_title": "Romance film"
+      },
+      {
+        "anchor_text": "comedy drama",
+        "target_url": "https://en.wikipedia.org/wiki/Comedy_drama",
+        "observed_target_title": "Comedy drama"
+      },
+      {
+        "anchor_text": "Michael Showalter",
+        "target_url": "https://en.wikipedia.org/wiki/Michael_Showalter",
+        "observed_target_title": "Michael Showalter"
+      },
+      {
+        "anchor_text": "Jennifer Westfeldt",
+        "target_url": "https://en.wikipedia.org/wiki/Jennifer_Westfeldt",
+        "observed_target_title": "Jennifer Westfeldt"
+      },
+      {
+        "anchor_text": "Robinne Lee",
+        "target_url": "https://en.wikipedia.org/wiki/Robinne_Lee",
+        "observed_target_title": "Robinne Lee"
+      },
+      {
+        "anchor_text": "Anne Hathaway",
+        "target_url": "https://en.wikipedia.org/wiki/Anne_Hathaway",
+        "observed_target_title": "Anne Hathaway"
+      },
+      {
+        "anchor_text": "Nicholas Galitzine",
+        "target_url": "https://en.wikipedia.org/wiki/Nicholas_Galitzine",
+        "observed_target_title": "Nicholas Galitzine"
+      },
+      {
+        "anchor_text": "boy band",
+        "target_url": "https://en.wikipedia.org/wiki/Boy_band",
+        "observed_target_title": "Boy band"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt9466114"
+    ],
+    "source_api_response_sha256": "acd2ee5c50f335ed3a91258ea26da9dd36d5717766a27d7d74024d21db8ac413",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:160d09a8a03af106b0c4d569fd929c074204f49802b96f05a87f45d0169060c7",
+    "movie_id": "tt9466114",
+    "movie_title": "The Idea of You",
+    "movie_year": 2024,
+    "title": "The Idea of You",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Idea_of_You",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Idea+of+You&oldid=1382865135",
+    "source_revision_id": "1382865135",
+    "retrieved_at_utc": "2026-11-07T08:47:34.907247+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Solène Marchand is a divorced art gallery owner living in Los Angeles. As her 40th birthday nears, she plans a solo camping trip while her ex-husband Daniel takes their teen daughter Izzy and her friends to Coachella. When Daniel is called away by work at the last minute, Solène reluctantly agrees to forgo camping and accompany the teens to the festival.\n",
+    "text_sha256": "160d09a8a03af106b0c4d569fd929c074204f49802b96f05a87f45d0169060c7",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt9466114_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 3",
+        "local_start": 0,
+        "local_end": 356
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Coachella",
+        "target_url": "https://en.wikipedia.org/wiki/Coachella",
+        "observed_target_title": "Coachella"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt9466114"
+    ],
+    "source_api_response_sha256": "acd2ee5c50f335ed3a91258ea26da9dd36d5717766a27d7d74024d21db8ac413",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:97da3db3aa80c831f7aee32625d7f428515b21ea537eb62b2eb7f6d2fe267fa8",
+    "movie_id": "tt9466114",
+    "movie_title": "The Idea of You",
+    "movie_year": 2024,
+    "title": "The Idea of You",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Idea_of_You",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Idea+of+You&oldid=1382865135",
+    "source_revision_id": "1382865135",
+    "retrieved_at_utc": "2026-11-07T08:47:34.907247+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In December 2018, it was announced that an adaptation of the Robinne Lee novel The Idea of You had been opted by Welle Entertainment with Cathy Schulman and Gabrielle Union producing. Union, who had been friends with Lee since the early 2000s, named the book amongst her ten favorites of all time in 2018. In June 2021, it was revealed that Jennifer Westfeldt had adapted the novel and Anne Hathaway was cast in the starring role while also serving as one of the producers.\n",
+    "text_sha256": "97da3db3aa80c831f7aee32625d7f428515b21ea537eb62b2eb7f6d2fe267fa8",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt9466114_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production / Development",
+        "source_locator": "eligible rendered paragraph 11",
+        "local_start": 0,
+        "local_end": 473
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Robinne Lee",
+        "target_url": "https://en.wikipedia.org/wiki/Robinne_Lee",
+        "observed_target_title": "Robinne Lee"
+      },
+      {
+        "anchor_text": "Cathy Schulman",
+        "target_url": "https://en.wikipedia.org/wiki/Cathy_Schulman",
+        "observed_target_title": "Cathy Schulman"
+      },
+      {
+        "anchor_text": "Gabrielle Union",
+        "target_url": "https://en.wikipedia.org/wiki/Gabrielle_Union",
+        "observed_target_title": "Gabrielle Union"
+      },
+      {
+        "anchor_text": "Anne Hathaway",
+        "target_url": "https://en.wikipedia.org/wiki/Anne_Hathaway",
+        "observed_target_title": "Anne Hathaway"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt9466114"
+    ],
+    "source_api_response_sha256": "acd2ee5c50f335ed3a91258ea26da9dd36d5717766a27d7d74024d21db8ac413",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

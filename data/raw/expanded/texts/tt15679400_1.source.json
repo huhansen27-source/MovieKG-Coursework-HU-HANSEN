@@ -1,0 +1,94 @@
+{
+  "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+  "movie_id": "tt15679400",
+  "movie_title": "Knock at the Cabin",
+  "movie_year": 2023,
+  "title": "Knock at the Cabin",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Knock_at_the_Cabin",
+  "source_revision_id": "1381286225",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Knock+at+the+Cabin&oldid=1381286225",
+  "retrieved_at_utc": "2026-10-23T21:33:16.442346+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+  "text": "Knock at the Cabin is a 2023 American apocalyptic psychological horror film co-written, directed and produced by M. Night Shyamalan, who wrote the screenplay from an initial draft by Steve Desmond and Michael Sherman. It is based on the 2018 novel The Cabin at the End of the World by Paul G. Tremblay, the first adaptation of one of his works. The film stars Dave Bautista, Jonathan Groff, Ben Aldridge, Nikki Amuka-Bird, Kristen Cui, Abby Quinn, and Rupert Grint. In the film, a family is vacationing at a remote cabin when they are suddenly held hostage by four strangers who ask them to do something unimaginable.\n",
+  "local_text_path": "data/raw/expanded/texts/tt15679400_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 617
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "apocalyptic",
+      "target_url": "https://en.wikipedia.org/wiki/Apocalyptic_and_post-apocalyptic_fiction",
+      "observed_target_title": "Apocalyptic and post-apocalyptic fiction"
+    },
+    {
+      "anchor_text": "psychological horror",
+      "target_url": "https://en.wikipedia.org/wiki/Psychological_horror",
+      "observed_target_title": "Psychological horror"
+    },
+    {
+      "anchor_text": "M. Night Shyamalan",
+      "target_url": "https://en.wikipedia.org/wiki/M._Night_Shyamalan",
+      "observed_target_title": "M. Night Shyamalan"
+    },
+    {
+      "anchor_text": "The Cabin at the End of the World",
+      "target_url": "https://en.wikipedia.org/wiki/The_Cabin_at_the_End_of_the_World",
+      "observed_target_title": "The Cabin at the End of the World"
+    },
+    {
+      "anchor_text": "Paul G. Tremblay",
+      "target_url": "https://en.wikipedia.org/wiki/Paul_G._Tremblay",
+      "observed_target_title": "Paul G. Tremblay"
+    },
+    {
+      "anchor_text": "Dave Bautista",
+      "target_url": "https://en.wikipedia.org/wiki/Dave_Bautista",
+      "observed_target_title": "Dave Bautista"
+    },
+    {
+      "anchor_text": "Jonathan Groff",
+      "target_url": "https://en.wikipedia.org/wiki/Jonathan_Groff",
+      "observed_target_title": "Jonathan Groff"
+    },
+    {
+      "anchor_text": "Ben Aldridge",
+      "target_url": "https://en.wikipedia.org/wiki/Ben_Aldridge",
+      "observed_target_title": "Ben Aldridge"
+    },
+    {
+      "anchor_text": "Nikki Amuka-Bird",
+      "target_url": "https://en.wikipedia.org/wiki/Nikki_Amuka-Bird",
+      "observed_target_title": "Nikki Amuka-Bird"
+    },
+    {
+      "anchor_text": "Abby Quinn",
+      "target_url": "https://en.wikipedia.org/wiki/Abby_Quinn",
+      "observed_target_title": "Abby Quinn"
+    },
+    {
+      "anchor_text": "Rupert Grint",
+      "target_url": "https://en.wikipedia.org/wiki/Rupert_Grint",
+      "observed_target_title": "Rupert Grint"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "68266cd4a6bff2e9c4ba67ab345ba9a3fa4bbfddf7c55e6f96d8dc35ae283cef",
+  "observed_imdb_ids": [
+    "tt15679400"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

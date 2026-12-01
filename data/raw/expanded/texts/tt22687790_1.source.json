@@ -1,0 +1,139 @@
+{
+  "document_id": "doc:sha256:c6a86734a12103e8c221bd5bec419ea1dc618ee1aa7116a40833a07705ba3346",
+  "movie_id": "tt22687790",
+  "movie_title": "A Haunting in Venice",
+  "movie_year": 2023,
+  "title": "A Haunting in Venice",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/A_Haunting_in_Venice",
+  "source_revision_id": "1381195893",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=A+Haunting+in+Venice&oldid=1381195893",
+  "retrieved_at_utc": "2026-10-23T21:48:01.803503+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "c6a86734a12103e8c221bd5bec419ea1dc618ee1aa7116a40833a07705ba3346",
+  "text": "A Haunting in Venice is a 2023 British mystery supernatural horror film produced and directed by Kenneth Branagh from a screenplay by Michael Green, loosely based on the 1969 Agatha Christie novel Hallowe'en Party. The third installment of the Hercule Poirot film series, it is a sequel to the 2017 film Murder on the Orient Express and the 2022 film Death on the Nile. The ensemble cast includes Branagh reprising his role as Hercule Poirot, alongside Kyle Allen, Camille Cottin, Jamie Dornan, Tina Fey, Jude Hill, Ali Khan, Emma Laird, Kelly Reilly, Riccardo Scamarcio, and Michelle Yeoh.\n",
+  "local_text_path": "data/raw/expanded/texts/tt22687790_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 590
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "mystery",
+      "target_url": "https://en.wikipedia.org/wiki/Mystery_film",
+      "observed_target_title": "Mystery film"
+    },
+    {
+      "anchor_text": "supernatural horror film",
+      "target_url": "https://en.wikipedia.org/wiki/Supernatural_horror_film",
+      "observed_target_title": "Supernatural horror film"
+    },
+    {
+      "anchor_text": "Kenneth Branagh",
+      "target_url": "https://en.wikipedia.org/wiki/Kenneth_Branagh",
+      "observed_target_title": "Kenneth Branagh"
+    },
+    {
+      "anchor_text": "Michael Green",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Green_(writer)",
+      "observed_target_title": "Michael Green (writer)"
+    },
+    {
+      "anchor_text": "Agatha Christie",
+      "target_url": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "observed_target_title": "Agatha Christie"
+    },
+    {
+      "anchor_text": "Hallowe'en Party",
+      "target_url": "https://en.wikipedia.org/wiki/Hallowe%27en_Party",
+      "observed_target_title": "Hallowe'en Party"
+    },
+    {
+      "anchor_text": "Hercule Poirot film series",
+      "target_url": "https://en.wikipedia.org/wiki/Hercule_Poirot_(film_series)",
+      "observed_target_title": "Hercule Poirot (film series)"
+    },
+    {
+      "anchor_text": "Murder on the Orient Express",
+      "target_url": "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express_(2017_film)",
+      "observed_target_title": "Murder on the Orient Express (2017 film)"
+    },
+    {
+      "anchor_text": "Death on the Nile",
+      "target_url": "https://en.wikipedia.org/wiki/Death_on_the_Nile_(2022_film)",
+      "observed_target_title": "Death on the Nile (2022 film)"
+    },
+    {
+      "anchor_text": "Hercule Poirot",
+      "target_url": "https://en.wikipedia.org/wiki/Hercule_Poirot",
+      "observed_target_title": "Hercule Poirot"
+    },
+    {
+      "anchor_text": "Kyle Allen",
+      "target_url": "https://en.wikipedia.org/wiki/Kyle_Allen_(actor)",
+      "observed_target_title": "Kyle Allen (actor)"
+    },
+    {
+      "anchor_text": "Camille Cottin",
+      "target_url": "https://en.wikipedia.org/wiki/Camille_Cottin",
+      "observed_target_title": "Camille Cottin"
+    },
+    {
+      "anchor_text": "Jamie Dornan",
+      "target_url": "https://en.wikipedia.org/wiki/Jamie_Dornan",
+      "observed_target_title": "Jamie Dornan"
+    },
+    {
+      "anchor_text": "Tina Fey",
+      "target_url": "https://en.wikipedia.org/wiki/Tina_Fey",
+      "observed_target_title": "Tina Fey"
+    },
+    {
+      "anchor_text": "Jude Hill",
+      "target_url": "https://en.wikipedia.org/wiki/Jude_Hill",
+      "observed_target_title": "Jude Hill"
+    },
+    {
+      "anchor_text": "Ali Khan",
+      "target_url": "https://en.wikipedia.org/wiki/Ali_Khan_(British_actor)",
+      "observed_target_title": "Ali Khan (British actor)"
+    },
+    {
+      "anchor_text": "Emma Laird",
+      "target_url": "https://en.wikipedia.org/wiki/Emma_Laird",
+      "observed_target_title": "Emma Laird"
+    },
+    {
+      "anchor_text": "Kelly Reilly",
+      "target_url": "https://en.wikipedia.org/wiki/Kelly_Reilly",
+      "observed_target_title": "Kelly Reilly"
+    },
+    {
+      "anchor_text": "Riccardo Scamarcio",
+      "target_url": "https://en.wikipedia.org/wiki/Riccardo_Scamarcio",
+      "observed_target_title": "Riccardo Scamarcio"
+    },
+    {
+      "anchor_text": "Michelle Yeoh",
+      "target_url": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+      "observed_target_title": "Michelle Yeoh"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "c26dba4a25ed2ebaa9e2eb672ae0ade725d341f9227c0656f68595268c7539a6",
+  "observed_imdb_ids": [
+    "tt22687790"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

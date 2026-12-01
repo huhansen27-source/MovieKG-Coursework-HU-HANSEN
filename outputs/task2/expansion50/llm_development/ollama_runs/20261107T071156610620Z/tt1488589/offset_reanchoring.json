@@ -1,0 +1,58 @@
+[
+  {
+    "document_id": "doc:sha256:10e09550bd466c239eda2b0e816865d86521533815735c5ad45fc95a72b12ca8",
+    "original": [
+      0,
+      36
+    ],
+    "grounded": [
+      0,
+      30
+    ],
+    "text": "Guillermo del Toro's Pinocchio",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:10e09550bd466c239eda2b0e816865d86521533815735c5ad45fc95a72b12ca8",
+    "original": [
+      145,
+      183
+    ],
+    "grounded": [
+      302,
+      329
+    ],
+    "text": "The Adventures of Pinocchio",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:10e09550bd466c239eda2b0e816865d86521533815735c5ad45fc95a72b12ca8",
+    "original": [
+      145,
+      236
+    ],
+    "grounded": [
+      244,
+      329
+    ],
+    "text": "It is loosely based on Carlo Collodi's 1883 Italian novel The Adventures of Pinocchio",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:10e09550bd466c239eda2b0e816865d86521533815735c5ad45fc95a72b12ca8",
+    "original": [
+      145,
+      236
+    ],
+    "grounded": [
+      244,
+      329
+    ],
+    "text": "It is loosely based on Carlo Collodi's 1883 Italian novel The Adventures of Pinocchio",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

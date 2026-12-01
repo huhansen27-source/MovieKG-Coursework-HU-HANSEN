@@ -1,0 +1,45 @@
+{
+  "backup": {
+    "bytes": 42875311,
+    "inspection": "|                                                                                                                                             FILE | DATABASE |                          DATABASE ID |          TIME (UTC) | FULL | COMPRESSED | LOWEST TX | HIGHEST TX | STORE ID HASH | RECOVERED |\n| file:///D:/gpt/2026-10-23/https-github-com-huhansen27-source-movie/neo4j-backup-reconciliation-20261109T202559Z/neo4j-2026-11-09T20-26-07.backup |    neo4j | 733e4dd6-0526-4e86-9555-205fef8c261e | 2026-11-09T20:26:07 | true |       true |         1 |        719 |     622076457 |      true |",
+    "database": "neo4j",
+    "artifact": "neo4j-2026-11-09T20-26-07.backup",
+    "sha256": "4c388738730a1cf6498b15c150abb888927f9a3a8038bc7801ab4e6f864684ec"
+  },
+  "before_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24,
+    "BASED_ON": 26
+  },
+  "after_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24,
+    "BASED_ON": 26
+  },
+  "based_on_by_status": {
+    "accepted": 25,
+    "withdrawn": 1
+  },
+  "withdrawn": {
+    "movie_id": "tt4593060",
+    "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+    "evidence_id": "dev50_c001_lithub_e01",
+    "reason": "rel_031: the saved quotation could not be located in the cited source during evidence review."
+  },
+  "work_author_statuses_filled": 23,
+  "q4_rows": 27,
+  "q5_rows": 1,
+  "all_export_rows_match_reviewed_csvs": true,
+  "run_directory": "outputs/task2/expansion50/import_contract_v2/reconciliation/20261109T202715Z",
+  "backup_path": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\neo4j-backup-reconciliation-20261109T202559Z\\neo4j-2026-11-09T20-26-07.backup",
+  "reviewed_input_sha256": {
+    "corpus_change_log.csv": "a4a4ead38ee77260569d6ecea784551d40893afb6920b18b47d7dbeb1cbeb2bc",
+    "corpus_change_log.md": "a1d5a11ec3a09a30e099947c5338542bd0aa47d549eccbe791f2bea60efd9ca6",
+    "corpus_q4_fixed.csv": "6f6029c6510444a94a5c01120c898c07e63da4e77cdebc6d69d38c257102a6ec",
+    "corpus_q5_fixed.csv": "08a6de5e708dc419cca0c711377211b18eec94d5bbf455bdff30e6ad32debe79"
+  }
+}

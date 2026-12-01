@@ -1,0 +1,62 @@
+{
+  "movie_id": "tt1488589",
+  "documents": [
+    {
+      "document_id": "doc:sha256:10e09550bd466c239eda2b0e816865d86521533815735c5ad45fc95a72b12ca8",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 30,
+          "text": "Guillermo del Toro's Pinocchio",
+          "canonical_title": null,
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 302,
+          "end": 329,
+          "text": "The Adventures of Pinocchio",
+          "canonical_title": null,
+          "author": "Carlo Collodi",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "uncertain",
+          "subject_movie_id": "tt1488589",
+          "work_title": "The Adventures of Pinocchio",
+          "work_author": "Carlo Collodi",
+          "work_kind": "novel",
+          "qualifier": "loosely_based_on",
+          "evidence": {
+            "start": 244,
+            "end": 329,
+            "text": "It is loosely based on Carlo Collodi's 1883 Italian novel The Adventures of Pinocchio"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:10e09550bd466c239eda2b0e816865d86521533815735c5ad45fc95a72b12ca8",
+              "start": 244,
+              "end": 329,
+              "text": "It is loosely based on Carlo Collodi's 1883 Italian novel The Adventures of Pinocchio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:10f3a4027da0a4b8dd028eeac1b85b08e0236989a651a530796380fd816c193c",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:5614bbe3aa715f6492665fb1227529257dca540b5857820389dd89c66d2d240a",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

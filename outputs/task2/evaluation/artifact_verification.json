@@ -1,0 +1,65 @@
+{
+  "verified_at_utc": "2026-10-24T11:46:44.374296+00:00",
+  "passed": true,
+  "corpus": {
+    "total_films": 25,
+    "development_films": 15,
+    "development_documents": 15,
+    "evaluation_films": 10,
+    "evaluation_documents": 30,
+    "disjoint_by_film_article_and_text": true,
+    "evaluation_complete_paragraphs": true
+  },
+  "methods_frozen_before_evaluation_collection": true,
+  "methods": [
+    {
+      "variant": "baseline",
+      "raw_candidates": 11,
+      "decision_counts": {
+        "accepted": 0,
+        "rejected": 0,
+        "unresolved": 11
+      },
+      "all_locked_artifact_hashes_valid": true
+    },
+    {
+      "variant": "improved",
+      "raw_candidates": 16,
+      "decision_counts": {
+        "accepted": 0,
+        "rejected": 1,
+        "unresolved": 15
+      },
+      "all_locked_artifact_hashes_valid": true
+    }
+  ],
+  "no_final_metrics_without_human_gold": true,
+  "human_approved_documents": 30,
+  "human_annotation_complete": true,
+  "instructor_scope_confirmed": false,
+  "observed_software_tests": {
+    "test_text_extraction.py": {
+      "test_cases": 31,
+      "sha256": "10fe9138ff37897582f4b0c5f45e41bbee0e4b1189a624eedc29e34523c22032",
+      "observed_result": "passed; see software_test_execution_record.json. Synthetic checks, not human reference evaluation."
+    },
+    "test_evaluation_metrics.py": {
+      "test_cases": 15,
+      "sha256": "0fce634f2748b6a935b371af3b086c4911354431db1aa346da2d3e91a17385eb",
+      "observed_result": "passed; see software_test_execution_record.json. Synthetic checks, not human reference evaluation."
+    },
+    "test_evaluation_pipeline.py": {
+      "test_cases": 1,
+      "sha256": "1792ebc10a92c6f83ecd126f5ce3f39fa72f5c5412f9607505bf48fefede5c8e",
+      "observed_result": "passed; see software_test_execution_record.json. Synthetic checks, not human reference evaluation."
+    }
+  },
+  "total_observed_passed_test_cases": 47,
+  "ui_checks": {
+    "page_loaded": true,
+    "pagination_checked": true,
+    "approval_without_reviewer_blocked": true,
+    "text_drag_check": "not executed: browser automatic approval review reported usage limit; no bypass attempted"
+  },
+  "note": "Artifact verification PASS does not mean human annotation or final independent evaluation is complete."
+}

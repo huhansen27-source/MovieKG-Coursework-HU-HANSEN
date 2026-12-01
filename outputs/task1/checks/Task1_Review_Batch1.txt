@@ -1,0 +1,36 @@
+Task 1 Human Review - Batch 1
+Status: PENDING actual human review
+Source: original project-root movies_nodes.csv
+Graph values: saved read-only graph audit; not a new live database query
+CSV record numbers count the header as record 1.
+Year conversion from e.g. 2021.0 to 2021 is intentional.
+
+SOURCE RECORD 5486
+{"tconst": "tt1160419", "primaryTitle": "Dune: Part One", "startYear": "2021.0", "genres": "Action,Adventure,Drama"}
+S01 | title | source="Dune: Part One" | saved graph="Dune: Part One" | human status=PENDING
+S02 | year | source=2021 | saved graph=2021 | human status=PENDING
+
+SOURCE RECORD 20472
+{"tconst": "tt14138650", "primaryTitle": "The Pale Blue Eye", "startYear": "2022.0", "genres": "Crime,Horror,Mystery"}
+S09 | title | source="The Pale Blue Eye" | saved graph="The Pale Blue Eye" | human status=PENDING
+S10 | year | source=2022 | saved graph=2022 | human status=PENDING
+
+SOURCE RECORD 27969
+{"tconst": "tt15239678", "primaryTitle": "Dune: Part Two", "startYear": "2024.0", "genres": "Action,Adventure,Drama"}
+S03 | title | source="Dune: Part Two" | saved graph="Dune: Part Two" | human status=PENDING
+S04 | year | source=2024 | saved graph=2024 | human status=PENDING
+
+SOURCE RECORD 118465
+{"tconst": "tt6571548", "primaryTitle": "The White Tiger", "startYear": "2021.0", "genres": "Crime,Drama"}
+S05 | title | source="The White Tiger" | saved graph="The White Tiger" | human status=PENDING
+S06 | year | source=2021 | saved graph=2021 | human status=PENDING
+
+SOURCE RECORD 119849
+{"tconst": "tt7846844", "primaryTitle": "Enola Holmes", "startYear": "2020.0", "genres": "Adventure,Crime,Drama"}
+S07 | title | source="Enola Holmes" | saved graph="Enola Holmes" | human status=PENDING
+S08 | year | source=2020 | saved graph=2020 | human status=PENDING
+
+Human decision: ____________________
+Actual reviewer name: ____________________
+Review date: ____________________
+Notes: ____________________

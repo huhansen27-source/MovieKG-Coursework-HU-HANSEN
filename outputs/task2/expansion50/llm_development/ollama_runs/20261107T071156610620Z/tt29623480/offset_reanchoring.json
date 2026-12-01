@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:dc8836db4c1e20147caf5aa232c08bcf1f4b13c017f9006ea164be102cb8b0e3",
+    "original": [
+      0,
+      17
+    ],
+    "grounded": [
+      0,
+      14
+    ],
+    "text": "The Wild Robot",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:dc8836db4c1e20147caf5aa232c08bcf1f4b13c017f9006ea164be102cb8b0e3",
+    "original": [
+      96,
+      103
+    ],
+    "grounded": [
+      121,
+      126
+    ],
+    "text": "novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:dc8836db4c1e20147caf5aa232c08bcf1f4b13c017f9006ea164be102cb8b0e3",
+    "original": [
+      75,
+      103
+    ],
+    "grounded": [
+      103,
+      141
+    ],
+    "text": "based on the 2016 novel by Peter Brown",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:dc8836db4c1e20147caf5aa232c08bcf1f4b13c017f9006ea164be102cb8b0e3",
+    "original": [
+      96,
+      103
+    ],
+    "grounded": [
+      121,
+      126
+    ],
+    "text": "novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:36949188e5b3ec83bd085edd82df068297cd0dda8a5e16d1e83d0f6d21c43d5d",
+    "original": [
+      0,
+      17
+    ],
+    "grounded": [
+      0,
+      14
+    ],
+    "text": "The Wild Robot",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

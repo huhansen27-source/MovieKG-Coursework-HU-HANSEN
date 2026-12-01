@@ -1,0 +1,654 @@
+{
+  "counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 19,
+    "BASED_ON": 21
+  },
+  "works": [
+    {
+      "properties": {
+        "work_id": "work:aravind-adiga:the-white-tiger",
+        "aliases": [],
+        "author": "Aravind Adiga",
+        "kind": "novel",
+        "title": "The White Tiger"
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:daphne-du-maurier:rebecca",
+        "aliases": [],
+        "author": "Daphne du Maurier",
+        "kind": "novel",
+        "title": "Rebecca"
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:delia-owens:where-the-crawdads-sing",
+        "aliases": [],
+        "author": "Delia Owens",
+        "kind": "novel",
+        "title": "Where the Crawdads Sing"
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:frank-herbert:dune",
+        "aliases": [],
+        "author": "Frank Herbert",
+        "kind": "novel",
+        "title": "Dune"
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:louis-bayard:the-pale-blue-eye",
+        "aliases": [],
+        "author": "Louis Bayard",
+        "kind": "novel",
+        "title": "The Pale Blue Eye"
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+        "aliases": [],
+        "author": "Nancy Springer",
+        "kind": "novel",
+        "title": "The Case of the Missing Marquess"
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:paulette-jiles:news-of-the-world",
+        "aliases": [],
+        "author": "Paulette Jiles",
+        "kind": "novel",
+        "title": "News of the World"
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+        "publication_year": 1883,
+        "aliases": [],
+        "author": "Carlo Collodi",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c001_lithub_e01",
+          "dev50_c002_p01"
+        ],
+        "title": "The Adventures of Pinocchio",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:31f10f00a1180da96db8eedc",
+        "publication_year": 2019,
+        "aliases": [],
+        "author": "Colson Whitehead",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c004_p01"
+        ],
+        "title": "The Nickel Boys",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:61a712e39ea0e9564b037163",
+        "publication_year": 1981,
+        "aliases": [],
+        "author": "Robert Littell",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c008_p01"
+        ],
+        "title": "The Amateur",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:72b71105b91e3408454213e7",
+        "publication_year": 2017,
+        "aliases": [],
+        "author": "Jaroslav Kalfař",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c005_p01"
+        ],
+        "title": "Spaceman of Bohemia",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:84f9a9c51126fed0548792ca",
+        "publication_year": 1979,
+        "aliases": [],
+        "author": "Stephen King",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c012_p01"
+        ],
+        "title": "The Long Walk",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:88b84eef914f8b60e75982fa",
+        "publication_year": 2022,
+        "aliases": [],
+        "author": "Edward Ashton",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c007_p01"
+        ],
+        "title": "Mickey7",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:906ff21f81614f8468195836",
+        "publication_year": 2018,
+        "aliases": [],
+        "author": "Sigrid Nunez",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c009_p01",
+          "dev50_c009_p02"
+        ],
+        "title": "The Friend",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:9824a8e79fa77c7cc95c8e2a",
+        "publication_year": 2016,
+        "aliases": [],
+        "author": "Robert Harris",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c003_p01"
+        ],
+        "title": "Conclave",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:a8cc36609678fa74106afb4b",
+        "publication_year": 2020,
+        "aliases": [],
+        "author": "Richard Osman",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c013_p01"
+        ],
+        "title": "The Thursday Murder Club",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:d3422723bdfa41b6e3f06009",
+        "publication_year": 2021,
+        "aliases": [
+          "The Tearsmith"
+        ],
+        "author": "Erin Doom",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c010_p01",
+          "dev50_c010_p02"
+        ],
+        "title": "Fabbricante di lacrime",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:debbbbbecacfa8d826e07298",
+        "publication_year": 2016,
+        "aliases": [],
+        "author": "Peter Brown",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c006_p01"
+        ],
+        "title": "The Wild Robot",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    },
+    {
+      "properties": {
+        "work_id": "work:reviewed:sha256:e72a73095b87ac80e40dd657",
+        "publication_year": 1818,
+        "aliases": [],
+        "author": "Mary Shelley",
+        "kind": "novel",
+        "source_passage_ids": [
+          "dev50_c011_p01"
+        ],
+        "title": "Frankenstein",
+        "identity_basis": "Human-confirmed literary identity and exact saved source passages; title alone is not a merge rule."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "movie_id": "tt0899043",
+      "work_id": "work:reviewed:sha256:61a712e39ea0e9564b037163",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:9c536c3126571f2480d8237061c9545969e95f49f441340ac5f5b64db1c2d29e",
+        "evidence_id": "dev50_c008_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c008_p01\", \"text\": \"The Amateur is a 2025 American spy action thriller film directed by James Hawes and written by Ken Nolan and Gary Spinelli. It is based on the 1981 novel by Robert Littell, which was previously adapted into a 1981 Canadian film. It stars Rami Malek (who also produced), Rachel Brosnahan, Caitríona Balfe, Michael Stuhlbarg, Holt McCallany, Julianne Nicholson, and Laurence Fishburne. In the film, when a CIA cryptographer's wife is killed in a terrorist attack, he blackmails the agency into training him so he can personally seek revenge.\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Amateur_(2025_film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1380876262\", \"passage_sha256\": \"12c4a40625115826382530252ad43de0f0ae645ad70670ff5a5f9760c3fa354d\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c008_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt10374610",
+      "work_id": "work:reviewed:sha256:84f9a9c51126fed0548792ca",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:2e713938dd414a6d17fa202b1932842005913e301f1a281f81f5700276138079",
+        "evidence_id": "dev50_c012_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c012_p01\", \"text\": \"The Long Walk is a 2025 American dystopian film directed by Francis Lawrence and written by JT Mollner. It is based on the 1979 novel by Stephen King. The film stars Cooper Hoffman, David Jonsson, Garrett Wareing, Tut Nyuot, Joshua Odjick, Charlie Plummer, Ben Wang, Roman Griffin Davis, Josh Hamilton, Judy Greer, and Mark Hamill.\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Long_Walk_(2025_film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1383210841\", \"passage_sha256\": \"3d01c444e3405e50bff1c4994d684e2970b1b1af8927f885748c46df29923928\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c012_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt11097384",
+      "work_id": "work:reviewed:sha256:72b71105b91e3408454213e7",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:d53788299fe48c66a04a512e4448d0747ad71105873aa1e0773751d45e81f805",
+        "evidence_id": "dev50_c005_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c005_p01\", \"text\": \"Spaceman is a 2024 American science fiction drama film directed by Johan Renck and written by Colby Day. It is based on the 2017 novel Spaceman of Bohemia by Jaroslav Kalfař. Starring Adam Sandler, Carey Mulligan, Kunal Nayyar, Lena Olin, Isabella Rossellini, and Paul Dano, it follows an astronaut sent on a mission to the edge of the Solar System who encounters a creature that helps him resolve his earthly problems.\", \"source_url\": \"https://en.wikipedia.org/wiki/Spaceman_(2024_film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1376509924\", \"passage_sha256\": \"b5862669ab1990a8f4056958d259dffea2b3ec8259b214f59f82215b350ed4cd\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c005_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt1160419",
+      "work_id": "work:frank-herbert:dune",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:1315fef154b1f7d942eb3d882175b66410e63525580f94271a6d2b4fbc0bea30",
+        "evidence_id": "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb",
+        "evidence_ids": [
+          "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb"
+        ],
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt12001534",
+      "work_id": "work:reviewed:sha256:a8cc36609678fa74106afb4b",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:ce58b103b059baa12fb6c0586ce2fd8bfaa63284dce10778cc36c72ff86127d7",
+        "evidence_id": "dev50_c013_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c013_p01\", \"text\": \"The Thursday Murder Club is a 2025 American crime comedy film directed by Chris Columbus from a screenplay by Katy Brand and Suzanne Heathcote, based on the 2020 novel by Richard Osman. The film stars Helen Mirren, Pierce Brosnan, Ben Kingsley, and Celia Imrie with David Tennant, Jonathan Pryce, Naomi Ackie, Daniel Mays, Henry Lloyd-Hughes, Richard E. Grant, Tom Ellis, Geoff Bell, Paul Freeman, and Ingrid Oliver in supporting roles. Its plot follows a group of elderly amateur sleuths who attempt to solve a murder.\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Thursday_Murder_Club_(film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1379742241\", \"passage_sha256\": \"7d3bf09c0f2d212f53d7dbdd413530a8eccf5145c43d103599a054f9b210e0a0\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c013_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt12299608",
+      "work_id": "work:reviewed:sha256:88b84eef914f8b60e75982fa",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:86df7d011f47feed752cbde29e3a53a142251f5a9e763d2810a3b7eef5512326",
+        "evidence_id": "dev50_c007_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c007_p01\", \"text\": \"Mickey 17 is a 2025 science fiction black comedy film written, produced, and directed by Bong Joon Ho, based on the 2022 novel Mickey7 by Edward Ashton. The film stars Robert Pattinson in the title role, alongside Naomi Ackie, Steven Yeun, Patsy Ferran, Cameron Britton, Daniel Henshall, Stephen Park, Anamaria Vartolomei, Toni Collette, and Mark Ruffalo. Set in the year 2054, the plot follows a man who joins a space colony voyage as an \\\"Expendable\\\", a disposable worker who is cloned every time he dies.\", \"source_url\": \"https://en.wikipedia.org/wiki/Mickey_17\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1380972788\", \"passage_sha256\": \"7db129c4694579dd7aa37b987658ad042cde36238eb578ea27b723d1b7e98b2c\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c007_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt1312221",
+      "work_id": "work:reviewed:sha256:e72a73095b87ac80e40dd657",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:71c21008eda36cd1a2cfc67b70c4181b666efca555c0537bbbd0eee57e75f998",
+        "evidence_id": "dev50_c011_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c011_p01\", \"text\": \"Frankenstein is a 2025 American science fiction horror film produced, written, and directed by Guillermo del Toro, based on the 1818 novel by Mary Shelley. The Gothic film stars Oscar Isaac as Victor Frankenstein and Jacob Elordi as the Creature, with Mia Goth and Christoph Waltz in supporting roles. The story follows the life of Frankenstein, an egotistical scientist whose experiment in creating new life results in dangerous consequences.\", \"source_url\": \"https://en.wikipedia.org/wiki/Frankenstein_(2025_film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1383485045\", \"passage_sha256\": \"3b39f08e3d6327fb8635ced68cc8faa6aec31edd4b0602b6849ebcae07a456f4\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c011_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt14138650",
+      "work_id": "work:louis-bayard:the-pale-blue-eye",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:68ffb614e02f693e12a361ddee424003ea8539253c681ed5698d2e8fb29d5a01",
+        "evidence_id": "evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d",
+        "evidence_ids": [
+          "evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d"
+        ],
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt1488589",
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:a5308bd4492e37a0a26eb4cb61e125fd618c5a5dbf2dcd9046fb2c5291116118",
+        "evidence_id": "dev50_c002_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c002_p01\", \"text\": \"Guillermo del Toro's Pinocchio (or simply Pinocchio) is a 2022 animated musical dark fantasy film directed by Guillermo del Toro and Mark Gustafson, from a screenplay by del Toro and Patrick McHale, and a story by del Toro and Matthew Robbins. It is loosely based on Carlo Collodi's 1883 Italian novel The Adventures of Pinocchio, with the title character's design strongly influenced by illustrator Gris Grimly's work. Set in Fascist Italy during the interwar period, the story follows Pinocchio, a wooden puppet who comes to life as the son of his carver, Geppetto. The film stars the voice of Gregory Mann as Pinocchio and David Bradley as Geppetto, alongside Ewan McGregor, Burn Gorman, Ron Perlman, John Turturro, Finn Wolfhard, Cate Blanchett, Tim Blake Nelson, Christoph Waltz, and Tilda Swinton. Pinocchio was the final film credited to Gustafson before his death in 2024.\", \"source_url\": \"https://en.wikipedia.org/wiki/Guillermo_del_Toro%27s_Pinocchio\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1381649108\", \"passage_sha256\": \"10e09550bd466c239eda2b0e816865d86521533815735c5ad45fc95a72b12ca8\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "loosely_based_on",
+        "evidence_ids": [
+          "dev50_c002_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt15239678",
+      "work_id": "work:frank-herbert:dune",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:61820d7c6f771561f1e2b38774bf05479f72d083e8163e8ea7ce14a3761eee68",
+        "evidence_id": "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec",
+        "evidence_ids": [
+          "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec"
+        ],
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt18108824",
+      "work_id": "work:reviewed:sha256:906ff21f81614f8468195836",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:b58de7b2ad5ea5e9ab1ffbb7d6174eaaae2b8bd341a194e228990f3b09d66f97",
+        "evidence_id": "dev50_c009_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c009_p01\", \"text\": \"The Friend is a 2024 American drama film written and directed by Scott McGehee and David Siegel. Based on the 2018 novel by Sigrid Nunez, it stars Naomi Watts, Bill Murray, Sarah Pidgeon, Carla Gugino, Constance Wu, and Ann Dowd.\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Friend_(2024_film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1382083728\", \"passage_sha256\": \"71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}, {\"passage_id\": \"dev50_c009_p02\", \"text\": \"In February 2022, it was announced Naomi Watts had joined the cast of the film, with Scott McGehee and David Siegel set to direct from a screenplay they wrote, based upon the 2018 novel of the same name by Sigrid Nunez. In February 2024, Bill Murray, Sarah Pidgeon, Constance Wu, Ann Dowd, Noma Dumezweni, Felix Solis, and Owen Teague joined the cast. In March 2024, Carla Gugino joined the cast. Principal photography began by February 2024, in New York City.\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Friend_(2024_film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1382083728\", \"passage_sha256\": \"5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c009_p01",
+          "dev50_c009_p02"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt20215234",
+      "work_id": "work:reviewed:sha256:9824a8e79fa77c7cc95c8e2a",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:59e8761602e3b08192058fd1705100630fab685af7deb44817983e2c6f0ad0c0",
+        "evidence_id": "dev50_c003_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c003_p01\", \"text\": \"Conclave is a 2024 political thriller film directed by Edward Berger and written by Peter Straughan, based on the 2016 novel by Robert Harris. The film stars Ralph Fiennes, Stanley Tucci, John Lithgow, Sergio Castellitto, and Isabella Rossellini. In the film, Cardinal Thomas Lawrence (Fiennes) organizes a conclave to elect the next pope and finds himself investigating secrets and scandals about the major candidates.\", \"source_url\": \"https://en.wikipedia.org/wiki/Conclave_(film)\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1383185473\", \"passage_sha256\": \"c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c003_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt2235695",
+      "work_id": "work:daphne-du-maurier:rebecca",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:f5a837279da7fe8b11ef1833aae2eed23fee416a30d0071ac4af3c7b11be75bc",
+        "evidence_id": "evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1",
+        "evidence_ids": [
+          "evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1"
+        ],
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt23055660",
+      "work_id": "work:reviewed:sha256:31f10f00a1180da96db8eedc",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:af9fb22f76c67dd7978b6afecaac09627b89a5a9290aa76c2573e19c0d3f9434",
+        "evidence_id": "dev50_c004_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c004_p01\", \"text\": \"Nickel Boys is a 2024 American historical drama film based on the 2019 novel The Nickel Boys by Colson Whitehead. It was directed by RaMell Ross, who wrote the screenplay with Joslyn Barnes. Starring Ethan Herisse, Brandon Wilson, Hamish Linklater, Fred Hechinger, Daveed Diggs, Jimmie Fails, and Aunjanue Ellis-Taylor, the story follows two African-American boys, Elwood (Herisse) and Turner (Wilson), who are sent to an abusive reform school in 1960s Florida. The film is inspired by the Dozier School for Boys, a now-closed Florida reform school notorious for its abusive treatment of students.\", \"source_url\": \"https://en.wikipedia.org/wiki/Nickel_Boys\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1382128224\", \"passage_sha256\": \"08473f99778809591e20aa6b4356fc41a23379dcba5c01c51184ce7b40dcdf8f\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c004_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt29114029",
+      "work_id": "work:reviewed:sha256:d3422723bdfa41b6e3f06009",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:805fa6d4834d83c094f9bb50ac9332315ed35efd229808b252eba62bce5f68e3",
+        "evidence_id": "dev50_c010_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c010_p01\", \"text\": \"The Tearsmith (Italian: Fabbricante di lacrime) is a 2024 Italian teen romance film directed by Alessandro Genovesi, based on the novel of the same name by Erin Doom. It was released on Netflix on 4 April 2024.\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Tearsmith\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1359267473\", \"passage_sha256\": \"85180f7e3b078154d07fdef08626a306903d88dee4ddc309a9a3e1821b530a18\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}, {\"passage_id\": \"dev50_c010_p02\", \"text\": \"The Tearsmith was published by Magazzini Salani in 2021 and became the best-selling novel of 2022 in Italy. Following its success, Colorado Film acquired the rights to a film adaptation in mid-2022. Filming took place in Rome, Pescara, and Ravenna from February to June 2023.\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Tearsmith\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1359267473\", \"passage_sha256\": \"47a660d97b14c1cab0ba36b2a962284ff1ffe2db03f16e7db76b775c331936bd\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c010_p01",
+          "dev50_c010_p02"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt29623480",
+      "work_id": "work:reviewed:sha256:debbbbbecacfa8d826e07298",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:1748ceb9554d023929e8ce541c0f0ff2bda356c7455cd508ec7d3a0eb2e49914",
+        "evidence_id": "dev50_c006_p01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c006_p01\", \"text\": \"The Wild Robot is a 2024 American animated science fiction film written and directed by Chris Sanders, based on the 2016 novel by Peter Brown. It was produced by DreamWorks Animation, and features the voices of Lupita Nyong'o, Pedro Pascal, Kit Connor, Bill Nighy, Stephanie Hsu, Matt Berry, Ving Rhames, Mark Hamill, and Catherine O'Hara. The film follows a service robot (Nyong'o) shipwrecked on an island who must adapt to her surroundings, build relationships with the local wildlife and become the adoptive mother of an orphaned goose (Connor).\", \"source_url\": \"https://en.wikipedia.org/wiki/The_Wild_Robot\", \"source_revision_url\": \"https://en.wikipedia.org/w/index.php?oldid=1383479198\", \"passage_sha256\": \"dc8836db4c1e20147caf5aa232c08bcf1f4b13c017f9006ea164be102cb8b0e3\", \"attribution\": \"Wikipedia contributors; article title and revision/source URL above https://creativecommons.org/licenses/by-sa/4.0/\"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c006_p01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt4593060",
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "properties": {
+        "frozen_extractor_rerun": false,
+        "method": "ai_assisted_draft_then_human_confirmed_development_curation",
+        "assertion_id": "assertion:sha256:7fbeef2916a390f3d4367c2ab00f4318ee0ee4b5a070904949c4a463f04cdde1",
+        "evidence_id": "dev50_c001_lithub_e01",
+        "reviewer": "HU HANSEN",
+        "import_run_id": "20261106T204851388309Z",
+        "schema_version": "1.0.0",
+        "source_library_file_id": "libfile_c3e6d204bf3481918e4cc9f233625958",
+        "evidence_json": "[{\"passage_id\": \"dev50_c001_lithub_e01\", \"text\": \"Disney’s new live-action film, Pinocchio, based on of Carlo Collodi’s The Adventures of Pinocchio.\", \"source_url\": \"https://lithub.com/tom-hanks-is-the-perfect-geppetto-for-disneys-new-pinocchio-adaptation/\", \"source_revision_url\": \"\", \"passage_sha256\": \"0b2633d0fc1cb6e7d768b9104a155d1d13a8e323c1a70a5557ca94639695c819\", \"attribution\": \"Katie Yee, Literary Hub, 31 May 2022; brief attributed excerpt only. Copyright retained by the publisher. \"}]",
+        "review_date": "2026-11-03",
+        "split": "development",
+        "qualifier": "based_on",
+        "evidence_ids": [
+          "dev50_c001_lithub_e01"
+        ],
+        "review_status": "Approved",
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt6571548",
+      "work_id": "work:aravind-adiga:the-white-tiger",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:b8852d26be5512ef813b4167d18327e01d214502ba79a5d7c1308b6aa181bea6",
+        "evidence_id": "evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f",
+        "evidence_ids": [
+          "evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f"
+        ],
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt6878306",
+      "work_id": "work:paulette-jiles:news-of-the-world",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:b7d62b9012f1cd9a7693a0b17b75583a7bceb0750f510011179b8e9f75f1b6cc",
+        "evidence_id": "evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19",
+        "evidence_ids": [
+          "evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19"
+        ],
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt7846844",
+      "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:9393cc8df351f379c3e424021720421d1eab6831eb15cbd0609ee5998a2b67c5",
+        "evidence_id": "evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391",
+        "evidence_ids": [
+          "evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391"
+        ],
+        "status": "accepted"
+      }
+    },
+    {
+      "movie_id": "tt9411972",
+      "work_id": "work:delia-owens:where-the-crawdads-sing",
+      "properties": {
+        "schema_version": "1.0.0",
+        "assertion_id": "assertion:sha256:9872667faefbfcb6fbc1bab0bf74ba0aa0d498b7a80679e70beaef47c033fc9f",
+        "evidence_id": "evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589",
+        "evidence_ids": [
+          "evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589"
+        ],
+        "status": "accepted"
+      }
+    }
+  ]
+}

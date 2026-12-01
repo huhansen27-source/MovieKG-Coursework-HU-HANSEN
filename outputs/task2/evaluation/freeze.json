@@ -1,0 +1,23 @@
+{
+  "frozen_at_utc": "2026-10-23T21:47:45.023538+00:00",
+  "status": "frozen_before_heldout_collection",
+  "code_hashes": {
+    "text_extraction.py": "38ce3117a3d946e63a4aee1db4191c9d03ff83b3d3298639823e0f849a9572d4",
+    "run_text_extraction.py": "6b13b9fab834cfc96593a101ee4871ae9e0121f6e54fbf18435bdf8f74681ff6",
+    "evaluation_metrics.py": "1aa997c18ef0fafab348f00295c1d63033f19a07ee478af8b36781dcd68193e3",
+    "evaluate_extraction.py": "9852caeaa17298de592d1cadee0d3258c82d37a433866d9266c724a59a966898",
+    "run_evaluation_predictions.py": "74665ecea52a13e303f12b9b26ee409af831103e27581e793b4fb0fb7609c4a5",
+    "collect_expanded_corpus.py": "ad63a7005c97549d15d035aa7ad89eaf4d6063b2d47abab6ef6a8c5eb0fe450a",
+    "prepare_evaluation.py": "97ac05f5b93afd34363821a16b6fbf2d875ae74ea4343da15c90746e849afd07",
+    "validate_text_extraction_run.py": "c37abe16d50fbef901da980775e948b8bce20adb4947a7fd4afdc0d672971bc2",
+    "graph_io.py": "886569edbe1b767a52a1918e619d8e71cb7dbf0d62a1bef3dd18fcd91b149787"
+  },
+  "registry_path": "outputs/task2/evaluation/frozen_work_registry.jsonl",
+  "registry_sha256": "d22546a070556378c9a8c85490275ce91270be01bc5bb65c38eaebf72d3d5fb5",
+  "movie_snapshot_sha256": "46a5b439866d7b6eaba9caaf2418a4d23756ce5bdc42cd1c7a544a87cb984b38",
+  "development_sha256": "f4b416b89dc96dee4f2cb9fb0ec0d5378651d9b1891850df60e42d814f0101bd",
+  "collection_plan_sha256": "0244bb154598756ab2c4ad7d4446bedf89da50933bc2c247537c829104fd8e18",
+  "protocol_sha256": "0aad4fa2de7cc1ffa82d15bc321016ec37a3819800715b3e10d9ca4b3555cd5a",
+  "annotation_guidelines_sha256": "3d5e02b35fca386477322154c99f3b5a03894b2ea83fde0dfca63fbc6de31e6a",
+  "heldout_text_seen_for_tuning": false
+}

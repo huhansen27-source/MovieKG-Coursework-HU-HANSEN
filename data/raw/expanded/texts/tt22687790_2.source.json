@@ -1,0 +1,64 @@
+{
+  "document_id": "doc:sha256:f4fb5eafb877c467de2c193b5eead82bdf1cc15758528e839138a7140215e14f",
+  "movie_id": "tt22687790",
+  "movie_title": "A Haunting in Venice",
+  "movie_year": 2023,
+  "title": "A Haunting in Venice",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/A_Haunting_in_Venice",
+  "source_revision_id": "1381195893",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=A+Haunting+in+Venice&oldid=1381195893",
+  "retrieved_at_utc": "2026-10-23T21:48:01.804510+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "f4fb5eafb877c467de2c193b5eead82bdf1cc15758528e839138a7140215e14f",
+  "text": "In 1947, Hercule Poirot lives in retirement in post-war Venice, employing ex-police officer Vitale as a bodyguard. On Halloween, mystery writer Ariadne Oliver convinces Poirot to attend a séance at the palazzo of opera singer Rowena and expose medium Joyce Reynolds as a fraud. Rowena has hired Joyce to help her commune with her daughter Alicia, who reportedly committed suicide after her fiancé, chef Maxime, broke off their engagement. Among the guests in attendance are Maxime, Rowena's housekeeper Olga, Drake family doctor Leslie and his son Leopold, and Joyce's Romani assistant, Desdemona Holland.\n",
+  "local_text_path": "data/raw/expanded/texts/tt22687790_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 2",
+      "local_start": 0,
+      "local_end": 605
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Halloween",
+      "target_url": "https://en.wikipedia.org/wiki/Halloween",
+      "observed_target_title": "Halloween"
+    },
+    {
+      "anchor_text": "séance",
+      "target_url": "https://en.wikipedia.org/wiki/S%C3%A9ance",
+      "observed_target_title": "Séance"
+    },
+    {
+      "anchor_text": "palazzo",
+      "target_url": "https://en.wikipedia.org/wiki/Palazzo",
+      "observed_target_title": "Palazzo"
+    },
+    {
+      "anchor_text": "medium",
+      "target_url": "https://en.wikipedia.org/wiki/Mediumship",
+      "observed_target_title": "Mediumship"
+    },
+    {
+      "anchor_text": "Romani",
+      "target_url": "https://en.wikipedia.org/wiki/Romani_people",
+      "observed_target_title": "Romani people"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "c26dba4a25ed2ebaa9e2eb672ae0ade725d341f9227c0656f68595268c7539a6",
+  "observed_imdb_ids": [
+    "tt22687790"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

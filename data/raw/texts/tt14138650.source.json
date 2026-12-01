@@ -1,0 +1,49 @@
+{
+  "document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+  "movie_id": "tt14138650",
+  "movie_title": "The Pale Blue Eye",
+  "movie_year": 2022,
+  "source_url": "https://en.wikipedia.org/wiki/The_Pale_Blue_Eye",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The_Pale_Blue_Eye&oldid=1381311390",
+  "source_revision_id": "1381311390",
+  "title": "The Pale Blue Eye",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "retrieved_at": "2026-10-23",
+  "retrieved_at_utc": "2026-10-23T20:39:01.099135+00:00",
+  "retrieval_timestamp_scope": "Collection-session completion; not an HTTP modification timestamp.",
+  "local_text_path": "data/raw/texts/tt14138650.txt",
+  "text_sha256": "9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+  "text": "The Pale Blue Eye is a 2022 American\n\nwritten and directed by Scott Cooper, adapted from the 2006 novel by Louis Bayard.\n",
+  "split": "development",
+  "language": "en",
+  "content_scope": "short_verbatim_body_excerpts_not_full_article",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "opening paragraph, title/year clause",
+      "local_start": 0,
+      "local_end": 36
+    },
+    {
+      "section": "Lead",
+      "source_locator": "opening paragraph, director and adaptation clause",
+      "local_start": 38,
+      "local_end": 120
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "2006 novel",
+      "target_url": "https://en.wikipedia.org/wiki/The_Pale_Blue_Eye_(novel)",
+      "observed_target_title": "The Pale Blue Eye (novel)",
+      "note": "Novel page separately inspected during collection; title, author and type confirmed."
+    }
+  ],
+  "access_notes": "Public article body accessed without sign-in or bypass. Original prose only; no images, infobox data or third-party quotation blocks copied.",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_guidance_url": "https://en.wikipedia.org/wiki/Wikipedia:Reusing_Wikipedia_content",
+  "attribution_notice": "Excerpted from the Wikipedia article \"The Pale Blue Eye\" by Wikipedia contributors, available under CC BY-SA 4.0. Source: https://en.wikipedia.org/w/index.php?title=The_Pale_Blue_Eye&oldid=1381311390",
+  "changes": "Selected exact prose substrings; removed rendered hyperlink markup; joined separate source spans with a blank line and added one final LF. No sentence rewriting or generated factual text."
+}

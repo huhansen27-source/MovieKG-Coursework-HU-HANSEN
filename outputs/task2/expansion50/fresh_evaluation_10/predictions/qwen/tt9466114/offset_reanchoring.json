@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde",
+    "original": [
+      0,
+      23
+    ],
+    "grounded": [
+      0,
+      15
+    ],
+    "text": "The Idea of You",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde",
+    "original": [
+      145,
+      162
+    ],
+    "grounded": [
+      0,
+      15
+    ],
+    "text": "The Idea of You",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde",
+    "original": [
+      128,
+      162
+    ],
+    "grounded": [
+      147,
+      197
+    ],
+    "text": "based on the novel of the same name by Robinne Lee",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde",
+    "original": [
+      145,
+      162
+    ],
+    "grounded": [
+      0,
+      15
+    ],
+    "text": "The Idea of You",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:97da3db3aa80c831f7aee32625d7f428515b21ea537eb62b2eb7f6d2fe267fa8",
+    "original": [
+      64,
+      81
+    ],
+    "grounded": [
+      79,
+      94
+    ],
+    "text": "The Idea of You",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

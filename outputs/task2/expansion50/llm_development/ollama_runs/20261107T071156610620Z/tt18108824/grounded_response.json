@@ -1,0 +1,104 @@
+{
+  "movie_id": "tt18108824",
+  "documents": [
+    {
+      "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 10,
+          "text": "The Friend",
+          "canonical_title": "The Friend",
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 110,
+          "end": 120,
+          "text": "2018 novel",
+          "canonical_title": "The Friend",
+          "author": "Sigrid Nunez",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt18108824",
+          "work_title": "The Friend",
+          "work_author": "Sigrid Nunez",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 97,
+            "end": 136,
+            "text": "Based on the 2018 novel by Sigrid Nunez"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+              "start": 110,
+              "end": 120,
+              "text": "2018 novel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 74,
+          "end": 78,
+          "text": "film",
+          "canonical_title": "The Friend",
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 180,
+          "end": 185,
+          "text": "novel",
+          "canonical_title": "The Friend",
+          "author": "Sigrid Nunez",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt18108824",
+          "work_title": "The Friend",
+          "work_author": "Sigrid Nunez",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 160,
+            "end": 218,
+            "text": "based upon the 2018 novel of the same name by Sigrid Nunez"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+              "start": 180,
+              "end": 185,
+              "text": "novel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:1e5414a99f6574b50ae7faaacefe663212d02a0d8ef3f70e427f7765e4ba5ce6",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:86b512955c861776726ea26948fb56b45a93c1f3230d824fb96d7f68c7a47121",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:796911b072855a1a9eaec7e917ab25767487c48b36babb35b48684b9b2a83998",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:463fd70ff24c2c6c5061ad9fddef02472b6af3419deeaaf81130fafee9175d14",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    }
+  ],
+  "invalid_entities": 0,
+  "invalid_relations": 0,
+  "raw_relations": 0,
+  "raw_supported_relations": 0,
+  "relation_outcomes": {},
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

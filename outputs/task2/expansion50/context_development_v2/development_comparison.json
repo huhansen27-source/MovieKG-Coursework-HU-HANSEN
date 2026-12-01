@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "method": "baseline v1.0.2",
+      "raw": 25,
+      "accepted": 7,
+      "rejected": 0,
+      "unresolved": 18,
+      "pairs": 7
+    },
+    {
+      "method": "improved v1.0.2",
+      "raw": 47,
+      "accepted": 18,
+      "rejected": 1,
+      "unresolved": 28,
+      "pairs": 12
+    },
+    {
+      "method": "context 2.0.0-dev3",
+      "raw": 48,
+      "accepted": 33,
+      "rejected": 2,
+      "unresolved": 13,
+      "pairs": 25
+    }
+  ],
+  "controlled_ablation": false,
+  "independent_metrics": null,
+  "changed_components": "Sentence segmentation, cue vocabulary, contextual movie/work matching and development entity reference enrichment all changed. Do not attribute any gain to one isolated component.",
+  "human_seed_overlap_is_not_recall": true
+}

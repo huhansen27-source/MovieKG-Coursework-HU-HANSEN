@@ -1,0 +1,16 @@
+{
+  "frozen_input_and_prediction_checks_passed": true,
+  "locked_prediction_artifacts_verified": 28,
+  "archive_timing": "Copied after successful integration; integration inputs were not edited during execution.",
+  "files": {
+    "data/processed/corpus_manifest_50.csv": "9847d260d383eca4e935c1b6bb8240042bc169f432b5e2d0ad6f7f77e00c951a",
+    "data/processed/work_registry_expansion50_reviewed_v1.jsonl": "1b5c0940ca8dcafa114e057a710887a47734bca42a125675b18064be287d556e",
+    "data/raw/expansion50/reviewed_passages.jsonl": "9dcff91a9b77a4c0eb23d4bf5f2c82ba35c8e38e7fb3b8334e5e95e4fea1bc0c",
+    "data/raw/expansion50/reviewed_sources.jsonl": "944a43326bcb6648864289d8f43ea9bda5d68babe939b912eece6d9786db98c1",
+    "outputs/task2/expansion50/preparation/human_approved_facts.jsonl": "9f2d3f5956eaad35cb3fddf2b29a7a06918381a4bab541ff8b9198fef9f8d2c3",
+    "outputs/task2/expansion50/preparation/preparation_report.json": "eaa87146b31903d887fca67d502aa32af3c2b0a74d392137620ad73fbc7b04a7",
+    "scripts/integrate_expansion50.py": "6d9ecd42447044cc6ba15ed29aae54a0818d05d50c47d6a217a36f6028a4a4bf",
+    "queries/q4_corpus_literary_adaptations.cypher": "6c88951f2058af7eb6c09d7d55e9baf26808eb314164d7afb607924651083010",
+    "queries/q5_corpus_shared_novels.cypher": "33d248e3eca2535dedfcf079a94a9e6a65c9974ed191e9a81560d670984f06a2"
+  }
+}

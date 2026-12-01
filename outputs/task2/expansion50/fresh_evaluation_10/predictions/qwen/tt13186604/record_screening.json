@@ -1,0 +1,47 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    },
+    {
+      "document_id": "doc:sha256:814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    },
+    {
+      "document_id": "doc:sha256:814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    },
+    {
+      "document_id": "doc:sha256:099ed988b6bb2c61b53ff8e6a323f0c5192386df99b72087232721965a89c990",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    }
+  ],
+  "invalid_entities": 3,
+  "invalid_relations": 1,
+  "raw_relations": 1,
+  "raw_supported_relations": 1,
+  "relation_outcomes": {
+    "invalid_record": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

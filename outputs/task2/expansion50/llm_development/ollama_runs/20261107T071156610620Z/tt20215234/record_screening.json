@@ -1,0 +1,41 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:c2f6d2b375a935b54260ff7e77d4aae18fecb219750cc0c51c638a1a5a807e1d",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "identity_needs_review",
+      "reasons": [
+        "novel_type_title_or_author_not_aligned"
+      ]
+    }
+  ],
+  "invalid_entities": 0,
+  "invalid_relations": 0,
+  "raw_relations": 1,
+  "raw_supported_relations": 1,
+  "relation_outcomes": {
+    "identity_needs_review": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

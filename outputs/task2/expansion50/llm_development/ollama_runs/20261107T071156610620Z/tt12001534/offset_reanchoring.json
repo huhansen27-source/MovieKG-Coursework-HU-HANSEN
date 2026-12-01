@@ -1,0 +1,58 @@
+[
+  {
+    "document_id": "doc:sha256:7d3bf09c0f2d212f53d7dbdd413530a8eccf5145c43d103599a054f9b210e0a0",
+    "original": [
+      0,
+      36
+    ],
+    "grounded": [
+      0,
+      24
+    ],
+    "text": "The Thursday Murder Club",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:7d3bf09c0f2d212f53d7dbdd413530a8eccf5145c43d103599a054f9b210e0a0",
+    "original": [
+      120,
+      146
+    ],
+    "grounded": [
+      153,
+      184
+    ],
+    "text": "the 2020 novel by Richard Osman",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:7d3bf09c0f2d212f53d7dbdd413530a8eccf5145c43d103599a054f9b210e0a0",
+    "original": [
+      116,
+      146
+    ],
+    "grounded": [
+      144,
+      184
+    ],
+    "text": "based on the 2020 novel by Richard Osman",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:7d3bf09c0f2d212f53d7dbdd413530a8eccf5145c43d103599a054f9b210e0a0",
+    "original": [
+      116,
+      146
+    ],
+    "grounded": [
+      144,
+      184
+    ],
+    "text": "based on the 2020 novel by Richard Osman",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

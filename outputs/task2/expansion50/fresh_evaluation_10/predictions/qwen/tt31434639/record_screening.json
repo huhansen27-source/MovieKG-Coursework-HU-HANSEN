@@ -1,0 +1,41 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:862c75b55d13350c4602306df82e51e3e1656438b14883d4387d62e7b2dd9024",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:862c75b55d13350c4602306df82e51e3e1656438b14883d4387d62e7b2dd9024",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "attribution_needs_review",
+      "reasons": [
+        "no_accepted_rule_evidence_at_this_span"
+      ]
+    },
+    {
+      "document_id": "doc:sha256:2eb51a1cc81012032073bb10f139d63cc4bc5962909b1404b45aa8b44b3768d2",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    }
+  ],
+  "invalid_entities": 1,
+  "invalid_relations": 0,
+  "raw_relations": 1,
+  "raw_supported_relations": 1,
+  "relation_outcomes": {
+    "attribution_needs_review": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

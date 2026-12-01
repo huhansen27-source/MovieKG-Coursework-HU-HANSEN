@@ -1,0 +1,87 @@
+{
+  "model": "qwen3.5:9b",
+  "model_metadata": {
+    "name": "qwen3.5:9b",
+    "model": "qwen3.5:9b",
+    "modified_at": "2026-11-07T01:00:11.0442017+03:00",
+    "size": 6550825550,
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "ollama_version": "0.40.15",
+  "provider": "local_ollama",
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 3600,
+    "think": false,
+    "structured_output": true
+  },
+  "scope": "development_only",
+  "requests_sha256": "bfa5829ccae95c1b8b252955683822409ae830a3929c377d97fca774ea833ae9",
+  "requests_planned": 3,
+  "results": [
+    {
+      "movie_id": "tt4593060",
+      "request_id": "llm-dev-request:sha256:4e5ff4d269f265ad9978d86834e390029b0bb5e520aecd6e16d84b37b139fb1c",
+      "status": "needs_review",
+      "elapsed_seconds": 89.313,
+      "done_reason": "stop",
+      "prompt_tokens": 1000,
+      "output_tokens": 808,
+      "error_type": "ValueError",
+      "error": "Non-verbatim or ambiguous quote; numeric offsets could not be grounded."
+    },
+    {
+      "movie_id": "tt0899043",
+      "request_id": "llm-dev-request:sha256:913518c6950038d30108fa95d66129369a126f25cdd1dfa4f3d1e211dbde0b1f",
+      "status": "structure_and_spans_valid",
+      "elapsed_seconds": 17.89,
+      "done_reason": "stop",
+      "prompt_tokens": 959,
+      "output_tokens": 723,
+      "reanchored_spans": 7,
+      "entities": 3,
+      "relations": 2,
+      "structure_and_exact_spans_valid": true,
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt30988739",
+      "request_id": "llm-dev-request:sha256:edbadf282811951b1f3ee103e9b40826564099880a817a76bed77835d66cb53f",
+      "status": "needs_review",
+      "elapsed_seconds": 6.375,
+      "done_reason": "stop",
+      "prompt_tokens": 860,
+      "output_tokens": 247,
+      "error_type": "ValueError",
+      "error": "Non-verbatim or ambiguous quote; numeric offsets could not be grounded."
+    }
+  ],
+  "graph_import_performed": false
+}

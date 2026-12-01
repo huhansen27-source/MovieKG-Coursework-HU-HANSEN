@@ -1,0 +1,59 @@
+{
+  "document_id": "doc:sha256:cc3e28636e9e68e3ff6ce344ea197729c9df8c87d6bbb72c8e6ce28d9c9861e5",
+  "movie_id": "tt2702920",
+  "movie_title": "The Secret Garden",
+  "movie_year": 2020,
+  "title": "The Secret Garden (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Secret_Garden_(2020_film)",
+  "source_revision_id": "1347802980",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Secret+Garden+%282020+film%29&oldid=1347802980",
+  "retrieved_at_utc": "2026-10-23T21:48:27.802136+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "cc3e28636e9e68e3ff6ce344ea197729c9df8c87d6bbb72c8e6ce28d9c9861e5",
+  "text": "In 1947, Mary Lennox is found abandoned in her home in British India, her parents having died from cholera and her having been forgotten in the turmoil of Partition. Mary is sent to her uncle, Archibald Craven's Misselthwaite Manor in Yorkshire, England. She is an unpleasant, unkind young girl who has had to repress her own emotions whilst growing up in the Raj.\n",
+  "local_text_path": "data/raw/expanded/texts/tt2702920_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 2",
+      "local_start": 0,
+      "local_end": 364
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "British India",
+      "target_url": "https://en.wikipedia.org/wiki/British_India",
+      "observed_target_title": "British India"
+    },
+    {
+      "anchor_text": "Partition",
+      "target_url": "https://en.wikipedia.org/wiki/Partition_of_India",
+      "observed_target_title": "Partition of India"
+    },
+    {
+      "anchor_text": "Yorkshire",
+      "target_url": "https://en.wikipedia.org/wiki/Yorkshire",
+      "observed_target_title": "Yorkshire"
+    },
+    {
+      "anchor_text": "Raj",
+      "target_url": "https://en.wikipedia.org/wiki/British_Raj",
+      "observed_target_title": "British Raj"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "81f28ce336e1ed4236cf8e14dd74a83211d6e95c3f6c08f2e7a8205fc684a3d4",
+  "observed_imdb_ids": [
+    "tt2702920"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

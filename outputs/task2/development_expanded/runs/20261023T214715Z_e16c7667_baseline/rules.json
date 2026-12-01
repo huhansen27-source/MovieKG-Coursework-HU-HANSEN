@@ -1,0 +1,15 @@
+{
+  "variant": "baseline",
+  "cues": [
+    "\\bbased\\s+on\\b"
+  ],
+  "shared_guards": [
+    "Reject local negation or hypothetical adaptation statements.",
+    "Reject explicit non-novel objects; book alone is insufficient.",
+    "Resolve movies by IMDb ID plus title and year in the supplied snapshot.",
+    "Resolve works by author, kind and explicit title or scoped source link.",
+    "A series redirect requires a specific book title and ordinal context.",
+    "Do not merge unknown works by title; retain unresolved matches.",
+    "Do not transfer a relative-clause adaptation claim from a remade film to the article movie."
+  ]
+}

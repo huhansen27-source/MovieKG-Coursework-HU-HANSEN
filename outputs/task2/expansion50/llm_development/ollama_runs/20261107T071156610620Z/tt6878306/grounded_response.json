@@ -1,0 +1,95 @@
+{
+  "movie_id": "tt6878306",
+  "documents": [
+    {
+      "document_id": "doc:sha256:97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 17,
+          "text": "News of the World",
+          "canonical_title": "News of the World",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 0,
+          "end": 17,
+          "text": "News of the World",
+          "canonical_title": "News of the World",
+          "author": "Paulette Jiles",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt6878306",
+          "work_title": "News of the World",
+          "work_author": "Paulette Jiles",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 94,
+            "end": 152,
+            "text": "based on the 2016 novel of the same name by Paulette Jiles"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+              "start": 94,
+              "end": 152,
+              "text": "based on the 2016 novel of the same name by Paulette Jiles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:ef03c21aa46c81ef3a6d7b6573eb6260684876b01c7fe90ee74481bc9b6e7e83",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:2e7c60e3074762001f7120bd4e3368eaf870c7890f31a2fbaad526d0bd272fea",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 82,
+          "end": 102,
+          "text": "Paulette Jiles novel",
+          "canonical_title": null,
+          "author": "Paulette Jiles",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt6878306",
+          "work_title": null,
+          "work_author": "Paulette Jiles",
+          "work_kind": "novel",
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 64,
+            "end": 102,
+            "text": "adaptation of the Paulette Jiles novel"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:2e7c60e3074762001f7120bd4e3368eaf870c7890f31a2fbaad526d0bd272fea",
+              "start": 64,
+              "end": 102,
+              "text": "adaptation of the Paulette Jiles novel"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

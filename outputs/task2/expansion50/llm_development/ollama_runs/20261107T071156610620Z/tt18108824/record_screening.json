@@ -1,0 +1,67 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:71118fb3ed69e21f050875c9af7db38ee99544aeda93ab9c3c64deb3b7b3a77d",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "rule_aligned_candidate",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:5659e09dcea617e169efc5c45302c9a158c2d93d6bb1c111984d2f4cc0b0ae04",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "source_guarded",
+      "reasons": [
+        "development_stage_identity_requires_review"
+      ]
+    }
+  ],
+  "invalid_entities": 0,
+  "invalid_relations": 0,
+  "raw_relations": 2,
+  "raw_supported_relations": 2,
+  "relation_outcomes": {
+    "rule_aligned_candidate": 1,
+    "source_guarded": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

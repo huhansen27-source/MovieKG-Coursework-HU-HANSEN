@@ -1,0 +1,54 @@
+{
+  "baseline": "Task 1 structured movie knowledge graph",
+  "exported_at_utc": "2026-10-23T20:09:10.918244+00:00",
+  "database": "neo4j",
+  "python_version": "3.11.9",
+  "neo4j_driver_version": "6.4.1",
+  "counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570
+  },
+  "files": [
+    {
+      "file": "movies_nodes.csv",
+      "type": "Movie",
+      "rows": 123293,
+      "columns": [
+        "tconst",
+        "title",
+        "year",
+        "genres"
+      ],
+      "bytes": 5981617,
+      "sha256": "46a5b439866d7b6eaba9caaf2418a4d23756ce5bdc42cd1c7a544a87cb984b38"
+    },
+    {
+      "file": "persons_nodes.csv",
+      "type": "Person",
+      "rows": 745175,
+      "columns": [
+        "nconst",
+        "name",
+        "birthYear"
+      ],
+      "bytes": 20781038,
+      "sha256": "99cb9aae20c7090542da60309983b4e9f31e048bb066667e7b610cb6d75418f0"
+    },
+    {
+      "file": "movie_person_edges.csv",
+      "type": "PARTICIPATED_IN",
+      "rows": 1538570,
+      "columns": [
+        "tconst",
+        "nconst",
+        "role"
+      ],
+      "bytes": 47125566,
+      "sha256": "12470ab557a3fecf35e0c485103bca053051d8d92fbae187ffad7be398f89702"
+    }
+  ],
+  "scope": "Movie and Person columns listed above, and PARTICIPATED_IN roles. Not a full DBMS backup.",
+  "consistency": "Export while no other graph writes run. Counts checked before and after; not a transactional snapshot.",
+  "rebuild": "python scripts/import_structured.py --data-dir outputs/task1"
+}

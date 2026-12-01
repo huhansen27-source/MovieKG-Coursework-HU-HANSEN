@@ -1,0 +1,54 @@
+{
+  "document_id": "doc:sha256:15dd6a83782b9c736769b32e3359cc5be46ed8a782b962e11e928c35f56ced50",
+  "movie_id": "tt22687790",
+  "movie_title": "A Haunting in Venice",
+  "movie_year": 2023,
+  "title": "A Haunting in Venice",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/A_Haunting_in_Venice",
+  "source_revision_id": "1381195893",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=A+Haunting+in+Venice&oldid=1381195893",
+  "retrieved_at_utc": "2026-10-23T21:48:01.805510+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "15dd6a83782b9c736769b32e3359cc5be46ed8a782b962e11e928c35f56ced50",
+  "text": "The president of 20th Century Studios, Steve Asbell, revealed in March 2022 that a script for a third Hercule Poirot film had been written by Michael Green, with Branagh set to return as director and star. The film's plot was loosely based on Hallowe'en Party, a lesser-known late Poirot novel. The film was confirmed in October 2022, with Jamie Dornan, Tina Fey, Jude Hill, Kelly Reilly, and Michelle Yeoh in the main cast. Branagh described the film as a \"supernatural thriller\" rather than a full-fledged horror film.\n",
+  "local_text_path": "data/raw/expanded/texts/tt22687790_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production / Development",
+      "source_locator": "eligible rendered body paragraph 9",
+      "local_start": 0,
+      "local_end": 520
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "20th Century Studios",
+      "target_url": "https://en.wikipedia.org/wiki/20th_Century_Studios",
+      "observed_target_title": "20th Century Studios"
+    },
+    {
+      "anchor_text": "Michael Green",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Green_(writer)",
+      "observed_target_title": "Michael Green (writer)"
+    },
+    {
+      "anchor_text": "Hallowe'en Party",
+      "target_url": "https://en.wikipedia.org/wiki/Hallowe%27en_Party",
+      "observed_target_title": "Hallowe'en Party"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "c26dba4a25ed2ebaa9e2eb672ae0ade725d341f9227c0656f68595268c7539a6",
+  "observed_imdb_ids": [
+    "tt22687790"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

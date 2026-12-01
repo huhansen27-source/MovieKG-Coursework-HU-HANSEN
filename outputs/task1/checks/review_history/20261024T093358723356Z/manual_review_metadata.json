@@ -1,0 +1,10 @@
+{
+  "generated_at_utc": "2026-10-23T21:05:10.175565+00:00",
+  "database": "neo4j",
+  "sample_design": "Purposive development check: five pilot films, five anchor people, ten principal participation facts. Not a random accuracy estimate or held-out evaluation.",
+  "rows": 30,
+  "automatic_agreements": 30,
+  "human_review_complete": false,
+  "provenance": "Original project CSV record numbers (header is record 1); database values queried independently.",
+  "limitation": "An assistant-generated comparison worksheet is not completed human annotation."
+}

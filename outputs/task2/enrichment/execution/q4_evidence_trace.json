@@ -1,0 +1,58 @@
+[
+  {
+    "movie_id": "tt1160419",
+    "work_id": "work:frank-herbert:dune",
+    "evidence_id": "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Dune_(2021_film)&oldid=1380568702",
+    "passage_text": "It is the first of a two-part adaptation of the 1965 novel by Frank Herbert",
+    "context_spans": [
+      {
+        "start": 78,
+        "end": 91,
+        "text": "Frank Herbert",
+        "purpose": "work_author"
+      },
+      {
+        "start": 60,
+        "end": 91,
+        "text": "the 1965 novel by Frank Herbert",
+        "purpose": "linked_novel_description_with_author"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "text": "It",
+        "purpose": "movie_anaphor"
+      }
+    ],
+    "source_run_id": "20261023T214715Z_e16c7667_improved"
+  },
+  {
+    "movie_id": "tt15239678",
+    "work_id": "work:frank-herbert:dune",
+    "evidence_id": "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Dune:_Part_Two&oldid=1380719911",
+    "passage_text": "is the second film in a two-part adaptation of Frank Herbert's 1965 science fiction novel Dune",
+    "context_spans": [
+      {
+        "start": 63,
+        "end": 76,
+        "text": "Frank Herbert",
+        "purpose": "work_author"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "Dune",
+        "purpose": "work_title"
+      },
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Dune: Part Two",
+        "purpose": "movie_title"
+      }
+    ],
+    "source_run_id": "20261023T214715Z_e16c7667_improved"
+  }
+]

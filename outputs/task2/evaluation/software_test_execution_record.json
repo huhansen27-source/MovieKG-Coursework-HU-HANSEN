@@ -1,0 +1,33 @@
+{
+  "recorded_at_utc": "2026-10-24T08:57:40.306115+00:00",
+  "total_test_cases": 47,
+  "executions": [
+    {
+      "test_file": "test_text_extraction.py",
+      "test_cases": 31,
+      "test_file_sha256": "10fe9138ff37897582f4b0c5f45e41bbee0e4b1189a624eedc29e34523c22032",
+      "observed_exit_code": 0,
+      "result": "passed"
+    },
+    {
+      "test_file": "test_evaluation_metrics.py",
+      "test_cases": 15,
+      "test_file_sha256": "0fce634f2748b6a935b371af3b086c4911354431db1aa346da2d3e91a17385eb",
+      "observed_exit_code": 0,
+      "result": "passed"
+    },
+    {
+      "test_file": "test_evaluation_pipeline.py",
+      "test_cases": 1,
+      "test_file_sha256": "1792ebc10a92c6f83ecd126f5ce3f39fa72f5c5412f9607505bf48fefede5c8e",
+      "observed_exit_code": 0,
+      "result": "passed"
+    }
+  ],
+  "tested_module_hashes": {
+    "text_extraction.py": "38ce3117a3d946e63a4aee1db4191c9d03ff83b3d3298639823e0f849a9572d4",
+    "evaluation_metrics.py": "1aa997c18ef0fafab348f00295c1d63033f19a07ee478af8b36781dcd68193e3",
+    "evaluate_extraction.py": "9852caeaa17298de592d1cadee0d3258c82d37a433866d9266c724a59a966898"
+  },
+  "provenance": "Successful test invocations and their output were observed in the implementation session. This execution record is bookkeeping for those runs, not an additional test run or real human annotation."
+}

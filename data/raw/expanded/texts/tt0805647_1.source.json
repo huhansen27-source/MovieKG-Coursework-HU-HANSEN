@@ -1,0 +1,114 @@
+{
+  "document_id": "doc:sha256:f8b728a513ca8459e9b9c97215aad541b700c681065e34165291aeef635dc2d5",
+  "movie_id": "tt0805647",
+  "movie_title": "The Witches",
+  "movie_year": 2020,
+  "title": "The Witches (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Witches_(2020_film)",
+  "source_revision_id": "1381377041",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Witches+%282020+film%29&oldid=1381377041",
+  "retrieved_at_utc": "2026-10-23T21:48:33.164164+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "f8b728a513ca8459e9b9c97215aad541b700c681065e34165291aeef635dc2d5",
+  "text": "The Witches (also known as Roald Dahl's The Witches), is a 2020 dark fantasy comedy film co-produced and directed by Robert Zemeckis, who co-wrote the screenplay with Kenya Barris and Guillermo del Toro, based on Roald Dahl's novel The Witches (1983). It is the second film adaptation of the novel, following The Witches (1990). The film stars Anne Hathaway, Octavia Spencer, Stanley Tucci, Kristin Chenoweth, and Jahzir Bruno, with narration by Chris Rock.\n",
+  "local_text_path": "data/raw/expanded/texts/tt0805647_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 457
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "dark fantasy",
+      "target_url": "https://en.wikipedia.org/wiki/Dark_fantasy",
+      "observed_target_title": "Dark fantasy"
+    },
+    {
+      "anchor_text": "comedy film",
+      "target_url": "https://en.wikipedia.org/wiki/Comedy_film",
+      "observed_target_title": "Comedy film"
+    },
+    {
+      "anchor_text": "Robert Zemeckis",
+      "target_url": "https://en.wikipedia.org/wiki/Robert_Zemeckis",
+      "observed_target_title": "Robert Zemeckis"
+    },
+    {
+      "anchor_text": "Kenya Barris",
+      "target_url": "https://en.wikipedia.org/wiki/Kenya_Barris",
+      "observed_target_title": "Kenya Barris"
+    },
+    {
+      "anchor_text": "Guillermo del Toro",
+      "target_url": "https://en.wikipedia.org/wiki/Guillermo_del_Toro",
+      "observed_target_title": "Guillermo del Toro"
+    },
+    {
+      "anchor_text": "Roald Dahl",
+      "target_url": "https://en.wikipedia.org/wiki/Roald_Dahl",
+      "observed_target_title": "Roald Dahl"
+    },
+    {
+      "anchor_text": "The Witches",
+      "target_url": "https://en.wikipedia.org/wiki/The_Witches_(novel)",
+      "observed_target_title": "The Witches (novel)"
+    },
+    {
+      "anchor_text": "film adaptation",
+      "target_url": "https://en.wikipedia.org/wiki/Film_adaptation",
+      "observed_target_title": "Film adaptation"
+    },
+    {
+      "anchor_text": "The Witches",
+      "target_url": "https://en.wikipedia.org/wiki/The_Witches_(1990_film)",
+      "observed_target_title": "The Witches (1990 film)"
+    },
+    {
+      "anchor_text": "Anne Hathaway",
+      "target_url": "https://en.wikipedia.org/wiki/Anne_Hathaway",
+      "observed_target_title": "Anne Hathaway"
+    },
+    {
+      "anchor_text": "Octavia Spencer",
+      "target_url": "https://en.wikipedia.org/wiki/Octavia_Spencer",
+      "observed_target_title": "Octavia Spencer"
+    },
+    {
+      "anchor_text": "Stanley Tucci",
+      "target_url": "https://en.wikipedia.org/wiki/Stanley_Tucci",
+      "observed_target_title": "Stanley Tucci"
+    },
+    {
+      "anchor_text": "Kristin Chenoweth",
+      "target_url": "https://en.wikipedia.org/wiki/Kristin_Chenoweth",
+      "observed_target_title": "Kristin Chenoweth"
+    },
+    {
+      "anchor_text": "Jahzir Bruno",
+      "target_url": "https://en.wikipedia.org/wiki/Jahzir_Bruno",
+      "observed_target_title": "Jahzir Bruno"
+    },
+    {
+      "anchor_text": "Chris Rock",
+      "target_url": "https://en.wikipedia.org/wiki/Chris_Rock",
+      "observed_target_title": "Chris Rock"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "7f974ec9a4d84de72e32ead6d97b9d86dac53c8bfa4b43e295d385b01c4ce38f",
+  "observed_imdb_ids": [
+    "tt0805647"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

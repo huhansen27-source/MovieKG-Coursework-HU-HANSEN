@@ -1,0 +1,59 @@
+{
+  "document_id": "doc:sha256:fd0cc5bf30faf663c24baa8b3f53d4c397c133bbe7453aa38438943cb7fdd9c4",
+  "movie_id": "tt7657566",
+  "movie_title": "Death on the Nile",
+  "movie_year": 2022,
+  "title": "Death on the Nile (2022 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Death_on_the_Nile_(2022_film)",
+  "source_revision_id": "1380145082",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Death+on+the+Nile+%282022+film%29&oldid=1380145082",
+  "retrieved_at_utc": "2026-10-23T21:47:55.697646+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "fd0cc5bf30faf663c24baa8b3f53d4c397c133bbe7453aa38438943cb7fdd9c4",
+  "text": "In 2015, Christie's great-grandson James Prichard, chairman of Agatha Christie Limited, expressed enthusiasm for sequels, citing the positive collaboration with Branagh and the production team. In May 2017, Branagh expressed interest in further installments if the first film were successful. On November 20, 2017, it was announced that 20th Century Fox was developing Death on the Nile as a sequel to their version of Murder on the Orient Express with Michael Green returning to pen the script and Kenneth Branagh set to return as Poirot, and as the film's director.\n",
+  "local_text_path": "data/raw/expanded/texts/tt7657566_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production / Development",
+      "source_locator": "eligible rendered body paragraph 12",
+      "local_start": 0,
+      "local_end": 567
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "20th Century Fox",
+      "target_url": "https://en.wikipedia.org/wiki/20th_Century_Fox",
+      "observed_target_title": "20th Century Fox"
+    },
+    {
+      "anchor_text": "Murder on the Orient Express",
+      "target_url": "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express_(2017_film)",
+      "observed_target_title": "Murder on the Orient Express (2017 film)"
+    },
+    {
+      "anchor_text": "Michael Green",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Green_(writer)",
+      "observed_target_title": "Michael Green (writer)"
+    },
+    {
+      "anchor_text": "Kenneth Branagh",
+      "target_url": "https://en.wikipedia.org/wiki/Kenneth_Branagh",
+      "observed_target_title": "Kenneth Branagh"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "7ccc60178f20253f27b953286f0e6d5097d912b4165883257ac904c9077c9dfc",
+  "observed_imdb_ids": [
+    "tt7657566"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

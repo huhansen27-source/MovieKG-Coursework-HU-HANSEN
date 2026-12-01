@@ -1,0 +1,189 @@
+{
+  "prepared_at_utc": "2026-11-06T20:28:38.166330+00:00",
+  "films": 50,
+  "development": 30,
+  "evaluation": 20,
+  "original_25_preserved": true,
+  "recovered_development_films": [
+    {
+      "movie_id": "tt9214832",
+      "title": "Emma.",
+      "year": 2020,
+      "split": "development",
+      "origin": "preserved_original_25",
+      "candidate_id": "",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=Emma+%282020+film%29&oldid=1381585941",
+      "legacy_split_verified": true,
+      "local_csv_presence": true,
+      "local_csv_title": "Emma.",
+      "local_csv_year": "2020",
+      "identity_status": "exact_id_title_year"
+    },
+    {
+      "movie_id": "tt4244994",
+      "title": "The Last Duel",
+      "year": 2021,
+      "split": "development",
+      "origin": "preserved_original_25",
+      "candidate_id": "",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=The+Last+Duel+%282021+film%29&oldid=1381473408",
+      "legacy_split_verified": true,
+      "local_csv_presence": true,
+      "local_csv_title": "The Last Duel",
+      "local_csv_year": "2021",
+      "identity_status": "exact_id_title_year"
+    },
+    {
+      "movie_id": "tt9243804",
+      "title": "The Green Knight",
+      "year": 2021,
+      "split": "development",
+      "origin": "preserved_original_25",
+      "candidate_id": "",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=The+Green+Knight+%28film%29&oldid=1380909321",
+      "legacy_split_verified": true,
+      "local_csv_presence": true,
+      "local_csv_title": "The Green Knight",
+      "local_csv_year": "2021",
+      "identity_status": "exact_id_title_year"
+    },
+    {
+      "movie_id": "tt9288822",
+      "title": "The Wonder",
+      "year": 2022,
+      "split": "development",
+      "origin": "preserved_original_25",
+      "candidate_id": "",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=The+Wonder+%28film%29&oldid=1374005102",
+      "legacy_split_verified": true,
+      "local_csv_presence": true,
+      "local_csv_title": "The Wonder",
+      "local_csv_year": "2022",
+      "identity_status": "exact_id_title_year"
+    },
+    {
+      "movie_id": "tt7405458",
+      "title": "A Man Called Otto",
+      "year": 2022,
+      "split": "development",
+      "origin": "preserved_original_25",
+      "candidate_id": "",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=A+Man+Called+Otto&oldid=1377016174",
+      "legacy_split_verified": true,
+      "local_csv_presence": true,
+      "local_csv_title": "A Man Called Otto",
+      "local_csv_year": "2022",
+      "identity_status": "exact_id_title_year"
+    },
+    {
+      "movie_id": "tt1016150",
+      "title": "All Quiet on the Western Front",
+      "year": 2022,
+      "split": "development",
+      "origin": "preserved_original_25",
+      "candidate_id": "",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=All+Quiet+on+the+Western+Front+%282022+film%29&oldid=1380212508",
+      "legacy_split_verified": true,
+      "local_csv_presence": true,
+      "local_csv_title": "All Quiet on the Western Front",
+      "local_csv_year": "2022",
+      "identity_status": "exact_id_title_year"
+    },
+    {
+      "movie_id": "tt15679400",
+      "title": "Knock at the Cabin",
+      "year": 2023,
+      "split": "development",
+      "origin": "preserved_original_25",
+      "candidate_id": "",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=Knock+at+the+Cabin&oldid=1381286225",
+      "legacy_split_verified": true,
+      "local_csv_presence": true,
+      "local_csv_title": "Knock at the Cabin",
+      "local_csv_year": "2023",
+      "identity_status": "exact_id_title_year"
+    }
+  ],
+  "reserves_excluded": [
+    {
+      "candidate_id": "C024",
+      "title": "The Lost Daughter",
+      "movie_id": "tt9100054",
+      "disposition": "reserve_only_not_in_formal_50",
+      "reason": "Original seven development records recovered; preserve original corpus."
+    },
+    {
+      "candidate_id": "C025",
+      "title": "The Power of the Dog",
+      "movie_id": "tt10293406",
+      "disposition": "reserve_only_not_in_formal_50",
+      "reason": "Original seven development records recovered; preserve original corpus."
+    },
+    {
+      "candidate_id": "C026",
+      "title": "Passing",
+      "movie_id": "tt8893974",
+      "disposition": "reserve_only_not_in_formal_50",
+      "reason": "Original seven development records recovered; preserve original corpus."
+    },
+    {
+      "candidate_id": "C027",
+      "title": "The Devil All the Time",
+      "movie_id": "tt7395114",
+      "disposition": "reserve_only_not_in_formal_50",
+      "reason": "Original seven development records recovered; preserve original corpus."
+    },
+    {
+      "candidate_id": "C028",
+      "title": "I'm Thinking of Ending Things",
+      "movie_id": "tt7939766",
+      "disposition": "reserve_only_not_in_formal_50",
+      "reason": "Original seven development records recovered; preserve original corpus."
+    },
+    {
+      "candidate_id": "C029",
+      "title": "The Last Letter from Your Lover",
+      "movie_id": "tt1893273",
+      "disposition": "reserve_only_not_in_formal_50",
+      "reason": "Original seven development records recovered; preserve original corpus."
+    },
+    {
+      "candidate_id": "C030",
+      "title": "Lady Chatterley's Lover",
+      "movie_id": "tt14369780",
+      "disposition": "reserve_only_not_in_formal_50",
+      "reason": "Original seven development records recovered; preserve original corpus."
+    }
+  ],
+  "local_csv_movies_found": 50,
+  "local_identity_exceptions": [],
+  "approved_development_facts": 13,
+  "distinct_reviewed_works": 12,
+  "ready_for_live_preflight": 13,
+  "source_passages": 46,
+  "passage_hash_checks_passed": 46,
+  "excluded_unapproved_cases": [
+    {
+      "candidate_id": "C014",
+      "decision": "Pending",
+      "reason": "No BASED_ON approved; no negative global claim created"
+    },
+    {
+      "candidate_id": "C015",
+      "decision": "Pending",
+      "reason": "No BASED_ON approved; no negative global claim created"
+    }
+  ],
+  "source_input_hashes": {
+    "data/raw/expansion50/library_reads/candidates_human_confirmed.json": "32c8b1a1c5d891953906ad2c3178f64900e720bc9a850a543dc414e34d20542c",
+    "data/raw/expansion50/library_reads/development_human_confirmed.json": "0aa0aa76df2e331c33154bc302a888bff15d760e0fd36700adf0ee51ce404d1c",
+    "data/raw/expanded/corpus_inventory.csv": "d74b53c8ac5e1463f622e0f77b46722e53d56a07832ea683c5f1d830ababea7e"
+  },
+  "graph_import_performed": false,
+  "frozen_evaluation_modified": false,
+  "frozen_inputs_and_methods_verified": true,
+  "verified_locked_prediction_artifacts": 28,
+  "new_evaluation_texts_collected": false,
+  "new_model_calls": 0,
+  "note": "CSV presence is not a live Neo4j check. Original source data and frozen evaluation remain unchanged. Frozen-method extraction must be rerun separately from this reviewed curation."
+}

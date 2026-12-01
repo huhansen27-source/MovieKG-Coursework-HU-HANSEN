@@ -1,0 +1,51 @@
+﻿movie_id,title,year,split,origin,candidate_id,source_url,legacy_split_verified,local_csv_presence,local_csv_title,local_csv_year,identity_status
+tt1160419,Dune: Part One,2021,development,preserved_original_25,C016,https://en.wikipedia.org/w/index.php?title=Dune_(2021_film)&oldid=1380568702,True,True,Dune: Part One,2021,exact_id_title_year
+tt15239678,Dune: Part Two,2024,development,preserved_original_25,C017,https://en.wikipedia.org/w/index.php?title=Dune:_Part_Two&oldid=1380719911,True,True,Dune: Part Two,2024,exact_id_title_year
+tt6571548,The White Tiger,2021,development,preserved_original_25,C018,https://en.wikipedia.org/w/index.php?title=The_White_Tiger_(2021_film)&oldid=1379136852,True,True,The White Tiger,2021,exact_id_title_year
+tt7846844,Enola Holmes,2020,development,preserved_original_25,C019,https://en.wikipedia.org/w/index.php?title=Enola_Holmes_(film)&oldid=1381147107,True,True,Enola Holmes,2020,exact_id_title_year
+tt14138650,The Pale Blue Eye,2022,development,preserved_original_25,C020,https://en.wikipedia.org/w/index.php?title=The_Pale_Blue_Eye&oldid=1381311390,True,True,The Pale Blue Eye,2022,exact_id_title_year
+tt9214832,Emma.,2020,development,preserved_original_25,,https://en.wikipedia.org/w/index.php?title=Emma+%282020+film%29&oldid=1381585941,True,True,Emma.,2020,exact_id_title_year
+tt2235695,Rebecca,2020,development,preserved_original_25,C021,https://en.wikipedia.org/w/index.php?title=Rebecca+%282020+film%29&oldid=1374004684,True,True,Rebecca,2020,exact_id_title_year
+tt6878306,News of the World,2020,development,preserved_original_25,C022,https://en.wikipedia.org/w/index.php?title=News+of+the+World+%28film%29&oldid=1378167863,True,True,News of the World,2020,exact_id_title_year
+tt4244994,The Last Duel,2021,development,preserved_original_25,,https://en.wikipedia.org/w/index.php?title=The+Last+Duel+%282021+film%29&oldid=1381473408,True,True,The Last Duel,2021,exact_id_title_year
+tt9243804,The Green Knight,2021,development,preserved_original_25,,https://en.wikipedia.org/w/index.php?title=The+Green+Knight+%28film%29&oldid=1380909321,True,True,The Green Knight,2021,exact_id_title_year
+tt9288822,The Wonder,2022,development,preserved_original_25,,https://en.wikipedia.org/w/index.php?title=The+Wonder+%28film%29&oldid=1374005102,True,True,The Wonder,2022,exact_id_title_year
+tt9411972,Where the Crawdads Sing,2022,development,preserved_original_25,C023,https://en.wikipedia.org/w/index.php?title=Where+the+Crawdads+Sing+%28film%29&oldid=1374235443,True,True,Where the Crawdads Sing,2022,exact_id_title_year
+tt7405458,A Man Called Otto,2022,development,preserved_original_25,,https://en.wikipedia.org/w/index.php?title=A+Man+Called+Otto&oldid=1377016174,True,True,A Man Called Otto,2022,exact_id_title_year
+tt1016150,All Quiet on the Western Front,2022,development,preserved_original_25,,https://en.wikipedia.org/w/index.php?title=All+Quiet+on+the+Western+Front+%282022+film%29&oldid=1380212508,True,True,All Quiet on the Western Front,2022,exact_id_title_year
+tt15679400,Knock at the Cabin,2023,development,preserved_original_25,,https://en.wikipedia.org/w/index.php?title=Knock+at+the+Cabin&oldid=1381286225,True,True,Knock at the Cabin,2023,exact_id_title_year
+tt13456318,Persuasion,2022,evaluation,preserved_original_25,C031,https://en.wikipedia.org/w/index.php?title=Persuasion+%282022+film%29&oldid=1370736769,True,True,Persuasion,2022,exact_id_title_year
+tt7657566,Death on the Nile,2022,evaluation,preserved_original_25,C032,https://en.wikipedia.org/w/index.php?title=Death+on+the+Nile+%282022+film%29&oldid=1380145082,True,True,Death on the Nile,2022,exact_id_title_year
+tt22687790,A Haunting in Venice,2023,evaluation,preserved_original_25,C033,https://en.wikipedia.org/w/index.php?title=A+Haunting+in+Venice&oldid=1381195893,True,True,A Haunting in Venice,2023,exact_id_title_year
+tt10545296,The Hunger Games: The Ballad of Songbirds & Snakes,2023,evaluation,preserved_original_25,C034,https://en.wikipedia.org/w/index.php?title=The+Hunger+Games%3A+The+Ballad+of+Songbirds+%26+Snakes&oldid=1381581975,True,True,The Hunger Games: The Ballad of Songbirds & Snakes,2023,exact_id_title_year
+tt6166392,Wonka,2023,evaluation,preserved_original_25,C035,https://en.wikipedia.org/w/index.php?title=Wonka+%28film%29&oldid=1380021459,True,True,Wonka,2023,exact_id_title_year
+tt1051906,The Invisible Man,2020,evaluation,preserved_original_25,C036,https://en.wikipedia.org/w/index.php?title=The+Invisible+Man+%282020+film%29&oldid=1381532687,True,True,The Invisible Man,2020,exact_id_title_year
+tt7504726,The Call of the Wild,2020,evaluation,preserved_original_25,C037,https://en.wikipedia.org/w/index.php?title=The+Call+of+the+Wild+%282020+film%29&oldid=1378963061,True,True,The Call of the Wild,2020,exact_id_title_year
+tt2702920,The Secret Garden,2020,evaluation,preserved_original_25,C038,https://en.wikipedia.org/w/index.php?title=The+Secret+Garden+%282020+film%29&oldid=1347802980,True,True,The Secret Garden,2020,exact_id_title_year
+tt0805647,The Witches,2020,evaluation,preserved_original_25,C039,https://en.wikipedia.org/w/index.php?title=The+Witches+%282020+film%29&oldid=1381377041,True,True,The Witches,2020,exact_id_title_year
+tt3089630,Artemis Fowl,2020,evaluation,preserved_original_25,C040,https://en.wikipedia.org/w/index.php?title=Artemis+Fowl+%28film%29&oldid=1379758493,True,True,Artemis Fowl,2020,exact_id_title_year
+tt4593060,Pinocchio,2022,development,human_confirmed_new_candidate,C001,https://www.imdb.com/title/tt4593060/,True,True,Pinocchio,2022,exact_id_title_year
+tt1488589,Guillermo del Toro's Pinocchio,2022,development,human_confirmed_new_candidate,C002,https://www.imdb.com/title/tt1488589/,True,True,Guillermo del Toro's Pinocchio,2022,exact_id_title_year
+tt20215234,Conclave,2024,development,human_confirmed_new_candidate,C003,https://www.imdb.com/title/tt20215234/,True,True,Conclave,2024,exact_id_title_year
+tt23055660,Nickel Boys,2024,development,human_confirmed_new_candidate,C004,https://www.imdb.com/title/tt23055660/,True,True,Nickel Boys,2024,exact_id_title_year
+tt11097384,Spaceman,2024,development,human_confirmed_new_candidate,C005,https://www.imdb.com/title/tt11097384/,True,True,Spaceman,2024,exact_id_title_year
+tt29623480,The Wild Robot,2024,development,human_confirmed_new_candidate,C006,https://www.imdb.com/title/tt29623480/,True,True,The Wild Robot,2024,exact_id_title_year
+tt12299608,Mickey 17,2025,development,human_confirmed_new_candidate,C007,https://www.imdb.com/title/tt12299608/,True,True,Mickey 17,2025,exact_id_title_year
+tt0899043,The Amateur,2025,development,human_confirmed_new_candidate,C008,https://www.imdb.com/title/tt0899043/,True,True,The Amateur,2025,exact_id_title_year
+tt18108824,The Friend,2024,development,human_confirmed_new_candidate,C009,https://www.imdb.com/title/tt18108824/,True,True,The Friend,2024,exact_id_title_year
+tt29114029,The Tearsmith,2024,development,human_confirmed_new_candidate,C010,https://www.imdb.com/title/tt29114029/,True,True,The Tearsmith,2024,exact_id_title_year
+tt1312221,Frankenstein,2025,development,human_confirmed_new_candidate,C011,https://www.imdb.com/title/tt1312221/,True,True,Frankenstein,2025,exact_id_title_year
+tt10374610,The Long Walk,2025,development,human_confirmed_new_candidate,C012,https://www.imdb.com/title/tt10374610/,True,True,The Long Walk,2025,exact_id_title_year
+tt12001534,The Thursday Murder Club,2025,development,human_confirmed_new_candidate,C013,https://www.imdb.com/title/tt12001534/,True,True,The Thursday Murder Club,2025,exact_id_title_year
+tt30988739,Black Bag,2025,development,human_confirmed_new_candidate,C014,https://www.imdb.com/title/tt30988739/,True,True,Black Bag,2025,exact_id_title_year
+tt16311594,F1: The Movie,2025,development,human_confirmed_new_candidate,C015,https://www.imdb.com/title/tt16311594/,True,True,F1: The Movie,2025,exact_id_title_year
+tt10655524,It Ends with Us,2024,evaluation,human_confirmed_new_candidate,C041,https://www.imdb.com/title/tt10655524/,True,True,It Ends with Us,2024,exact_id_title_year
+tt13186604,Uglies,2024,evaluation,human_confirmed_new_candidate,C042,https://www.imdb.com/title/tt13186604/,True,True,Uglies,2024,exact_id_title_year
+tt9466114,The Idea of You,2024,evaluation,human_confirmed_new_candidate,C043,https://www.imdb.com/title/tt9466114/,True,True,The Idea of You,2024,exact_id_title_year
+tt26736843,The Watchers,2024,evaluation,human_confirmed_new_candidate,C044,https://www.imdb.com/title/tt26736843/,True,True,The Watchers,2024,exact_id_title_year
+tt10245072,Salem's Lot,2024,evaluation,human_confirmed_new_candidate,C045,https://www.imdb.com/title/tt10245072/,True,True,Salem's Lot,2024,exact_id_title_year
+tt12810074,Nightbitch,2024,evaluation,human_confirmed_new_candidate,C046,https://www.imdb.com/title/tt12810074/,True,True,Nightbitch,2024,exact_id_title_year
+tt29439114,The Room Next Door,2024,evaluation,human_confirmed_new_candidate,C047,https://www.imdb.com/title/tt29439114/,True,True,The Room Next Door,2024,exact_id_title_year
+tt20194882,Lonely Planet,2024,evaluation,human_confirmed_new_candidate,C048,https://www.imdb.com/title/tt20194882/,True,True,Lonely Planet,2024,exact_id_title_year
+tt31434639,Warfare,2025,evaluation,human_confirmed_new_candidate,C049,https://www.imdb.com/title/tt31434639/,True,True,Warfare,2025,exact_id_title_year
+tt7737800,Woman of the Hour,2023,evaluation,human_confirmed_new_candidate,C050,https://www.imdb.com/title/tt7737800/,True,True,Woman of the Hour,2023,exact_id_title_year

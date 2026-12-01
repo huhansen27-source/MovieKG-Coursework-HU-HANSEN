@@ -1,0 +1,26 @@
+{
+  "movie_person_edges.csv": {
+    "bytes": 47580494,
+    "sha256": "395efd39bd92aa1eee7f7a4f8fafeee84d99a867fb4821cc145f8c43fa2b3751"
+  },
+  "movies_nodes.csv": {
+    "bytes": 6228215,
+    "sha256": "3176c73fc07c8be760994181b6dfef7bcd2867efab90e8aea7d27893d1cd5665"
+  },
+  "outputs/task1/movie_person_edges.csv": {
+    "bytes": 47125566,
+    "sha256": "12470ab557a3fecf35e0c485103bca053051d8d92fbae187ffad7be398f89702"
+  },
+  "outputs/task1/movies_nodes.csv": {
+    "bytes": 5981617,
+    "sha256": "46a5b439866d7b6eaba9caaf2418a4d23756ce5bdc42cd1c7a544a87cb984b38"
+  },
+  "outputs/task1/persons_nodes.csv": {
+    "bytes": 20781038,
+    "sha256": "99cb9aae20c7090542da60309983b4e9f31e048bb066667e7b610cb6d75418f0"
+  },
+  "persons_nodes.csv": {
+    "bytes": 20978221,
+    "sha256": "77d679c0c1aea7949e367a7803bb17d30e8dce9fb0638de65997d5b1baca4584"
+  }
+}

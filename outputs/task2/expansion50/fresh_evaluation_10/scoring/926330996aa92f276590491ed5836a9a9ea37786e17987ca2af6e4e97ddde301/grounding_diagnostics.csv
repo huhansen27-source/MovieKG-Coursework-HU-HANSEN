@@ -1,0 +1,20 @@
+﻿method,film,document_id,predicted_movie,predicted_work,movie_id,work_id,exact_text_match,reference_work_id
+baseline,It Ends with Us,doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc,It,the 2016 novel by Colleen Hoover,tt10655524,,False,
+baseline,Uglies,doc:sha256:814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88,Uglies,"the novel of the same name by Scott Westerfeld, the plot centers around a future post-apocalyptic dystopian society in which people are considered ""ugly"" until they become ""pretty"" by enduring extensive cosmetic surgery at the age of 16",tt13186604,,False,
+baseline,The Idea of You,doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde,The Idea of You,the novel of the same name by Robinne Lee,tt9466114,,True,work:robinne-lee:the-idea-of-you
+baseline,The Watchers,doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b,The Watchers,the 2021 novel by A,tt26736843,,False,
+baseline,Nightbitch,doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946,Nightbitch,the 2021 novel by Rachel Yoder,tt12810074,,True,work:rachel-yoder:nightbitch
+improved,It Ends with Us,doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc,It,the 2016 novel by Colleen Hoover,tt10655524,,False,
+improved,Uglies,doc:sha256:814d788b7123126d98bce412bfcc3e13767e2b27276505796be7f12a0a598b88,Uglies,"the novel of the same name by Scott Westerfeld, the plot centers around a future post-apocalyptic dystopian society in which people are considered ""ugly"" until they become ""pretty"" by enduring extensive cosmetic surgery at the age of 16",tt13186604,,False,
+improved,The Idea of You,doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde,The Idea of You,the novel of the same name by Robinne Lee,tt9466114,,True,work:robinne-lee:the-idea-of-you
+improved,The Watchers,doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b,The Watchers,the 2021 novel by A,tt26736843,,False,
+improved,Nightbitch,doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946,Nightbitch,the 2021 novel by Rachel Yoder,tt12810074,,True,work:rachel-yoder:nightbitch
+context,It Ends with Us,doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc,It Ends with Us,the 2016 novel by Colleen Hoover,tt10655524,,True,work:colleen-hoover:it-ends-with-us
+context,The Idea of You,doc:sha256:f7bf1d1b18d97dcb286c70064379d0ba5465252f165fe5076a19779841953cde,The Idea of You,the novel of the same name by Robinne Lee,tt9466114,,True,work:robinne-lee:the-idea-of-you
+context,The Watchers,doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b,The Watchers,the 2021 novel by A. M. Shine,tt26736843,,True,work:a-m-shine:the-watchers
+context,Nightbitch,doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946,Nightbitch,the 2021 novel by Rachel Yoder,tt12810074,,True,work:rachel-yoder:nightbitch
+context,The Room Next Door,doc:sha256:e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d,The Room Next Door,the 2020 novel What Are You Going Through by Sigrid Nunez,tt29439114,,True,work:sigrid-nunez:what-are-you-going-through
+qwen,It Ends with Us,doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc,It Ends with Us,novel,tt10655524,,False,
+qwen,The Watchers,doc:sha256:f8c528fd4015ed552d57cd94ab6a00775c8e00ed5322c427a1248c07162b450b,The Watchers,novel,tt26736843,,False,
+qwen,Nightbitch,doc:sha256:4e84b687e7505692ac5bf621f3c338edf58f64a36e5805e4d118c80fb2f97946,Nightbitch,Nightbitch,tt12810074,,False,
+qwen,The Room Next Door,doc:sha256:e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d,The Room Next Door,What Are You Going Through,tt29439114,,False,

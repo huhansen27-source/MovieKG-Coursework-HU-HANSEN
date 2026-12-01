@@ -1,0 +1,253 @@
+[
+  {
+    "document_id": "doc:sha256:e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d",
+    "movie_id": "tt29439114",
+    "movie_title": "The Room Next Door",
+    "movie_year": 2024,
+    "title": "The Room Next Door",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Room_Next_Door",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Room+Next+Door&oldid=1381958449",
+    "source_revision_id": "1381958449",
+    "retrieved_at_utc": "2026-11-07T08:49:16.111234+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "The Room Next Door (Spanish: La habitación de al lado) is a 2024 Spanish drama film written and directed by Pedro Almodóvar, in his English-language feature debut, based on the 2020 novel What Are You Going Through by Sigrid Nunez. Tilda Swinton and Julianne Moore star with John Turturro and Alessandro Nivola in supporting roles. The plot follows the relationship between two close friends (Swinton and Moore) as the former faces the prospect of ending her life due to terminal illness.\n",
+    "text_sha256": "e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt29439114_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 488
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "drama film",
+        "target_url": "https://en.wikipedia.org/wiki/Drama_film",
+        "observed_target_title": "Drama film"
+      },
+      {
+        "anchor_text": "Pedro Almodóvar",
+        "target_url": "https://en.wikipedia.org/wiki/Pedro_Almod%C3%B3var",
+        "observed_target_title": "Pedro Almodóvar"
+      },
+      {
+        "anchor_text": "What Are You Going Through",
+        "target_url": "https://en.wikipedia.org/wiki/What_Are_You_Going_Through",
+        "observed_target_title": "What Are You Going Through"
+      },
+      {
+        "anchor_text": "Sigrid Nunez",
+        "target_url": "https://en.wikipedia.org/wiki/Sigrid_Nunez",
+        "observed_target_title": "Sigrid Nunez"
+      },
+      {
+        "anchor_text": "Tilda Swinton",
+        "target_url": "https://en.wikipedia.org/wiki/Tilda_Swinton",
+        "observed_target_title": "Tilda Swinton"
+      },
+      {
+        "anchor_text": "Julianne Moore",
+        "target_url": "https://en.wikipedia.org/wiki/Julianne_Moore",
+        "observed_target_title": "Julianne Moore"
+      },
+      {
+        "anchor_text": "John Turturro",
+        "target_url": "https://en.wikipedia.org/wiki/John_Turturro",
+        "observed_target_title": "John Turturro"
+      },
+      {
+        "anchor_text": "Alessandro Nivola",
+        "target_url": "https://en.wikipedia.org/wiki/Alessandro_Nivola",
+        "observed_target_title": "Alessandro Nivola"
+      },
+      {
+        "anchor_text": "ending her life due to terminal illness",
+        "target_url": "https://en.wikipedia.org/wiki/Euthanasia",
+        "observed_target_title": "Euthanasia"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt29439114"
+    ],
+    "source_api_response_sha256": "63b30b149181a02612c8ec9463d26eb65ab7ab27631b8e161a8688435d01934d",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:378c29a8e4dded9d0a9a5ae8e901974af216376f1b7a6d3f393f5819c4e67e31",
+    "movie_id": "tt29439114",
+    "movie_title": "The Room Next Door",
+    "movie_year": 2024,
+    "title": "The Room Next Door",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Room_Next_Door",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Room+Next+Door&oldid=1381958449",
+    "source_revision_id": "1381958449",
+    "retrieved_at_utc": "2026-11-07T08:49:16.111234+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Ingrid is a successful author who learns that Martha, a friend with whom she once worked at the same magazine, has terminal cancer. They reconnect at the Manhattan hospital where Martha is being treated, and Martha tells Ingrid her life story. In the 1970s, Martha became impregnated by Fred, a young man she had met in college. Fred left to fight in the Vietnam War, returning with PTSD. Fred later left and remarried, leaving Martha's daughter Michelle to constantly ask her mother about Fred's whereabouts as she grew up. Wanting to appease her daughter, Martha reached out to Fred's wife, who informed her that Fred had died trying to save a nonexistent person whose voices he hallucinated from a house fire. Michelle grew resentful of her mother and became estranged. In the present day, Martha has no family, and reveals to Ingrid that she recently bought euthanasia pills so that she could secretly end her life.\n",
+    "text_sha256": "378c29a8e4dded9d0a9a5ae8e901974af216376f1b7a6d3f393f5819c4e67e31",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt29439114_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 919
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Vietnam War",
+        "target_url": "https://en.wikipedia.org/wiki/Vietnam_War",
+        "observed_target_title": "Vietnam War"
+      },
+      {
+        "anchor_text": "PTSD",
+        "target_url": "https://en.wikipedia.org/wiki/PTSD",
+        "observed_target_title": "PTSD"
+      },
+      {
+        "anchor_text": "hallucinated",
+        "target_url": "https://en.wikipedia.org/wiki/Hallucination",
+        "observed_target_title": "Hallucination"
+      },
+      {
+        "anchor_text": "euthanasia pills",
+        "target_url": "https://en.wikipedia.org/wiki/Assisted_suicide",
+        "observed_target_title": "Assisted suicide"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt29439114"
+    ],
+    "source_api_response_sha256": "63b30b149181a02612c8ec9463d26eb65ab7ab27631b8e161a8688435d01934d",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:b679b95c71c13acd3fb2cb917e742031a1ff8ca28776b880f5c994cc8628ee1e",
+    "movie_id": "tt29439114",
+    "movie_title": "The Room Next Door",
+    "movie_year": 2024,
+    "title": "The Room Next Door",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/The_Room_Next_Door",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Room+Next+Door&oldid=1381958449",
+    "source_revision_id": "1381958449",
+    "retrieved_at_utc": "2026-11-07T08:49:16.111234+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Almodóvar talked about plans to shoot an English-language film set in New York City on the eve of his trip to the 2023 Cannes Film Festival. The title The Room Next Door was advertised in late 2023. In January 2024, El Deseo announced that Julianne Moore and Tilda Swinton had been cast in the lead roles with John Turturro as another cast member. Swinton described the film as \"a natural successor, strangely, to Pain and Glory\". The film is an El Deseo production with the participation of Movistar Plus+. Filming began on 3 March 2024 in Madrid. Alessandro Nivola joined the cast that same month. Shooting locations also included New York City. On 12 June 2024, Juan Diego Botto, Raúl Arévalo, Melina Matthews, and Victoria Luengo were announced as additional cast members. Edu Grau was the film's cinematographer.\n",
+    "text_sha256": "b679b95c71c13acd3fb2cb917e742031a1ff8ca28776b880f5c994cc8628ee1e",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt29439114_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 6",
+        "local_start": 0,
+        "local_end": 817
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "New York City",
+        "target_url": "https://en.wikipedia.org/wiki/New_York_City",
+        "observed_target_title": "New York City"
+      },
+      {
+        "anchor_text": "2023 Cannes Film Festival",
+        "target_url": "https://en.wikipedia.org/wiki/2023_Cannes_Film_Festival",
+        "observed_target_title": "2023 Cannes Film Festival"
+      },
+      {
+        "anchor_text": "El Deseo",
+        "target_url": "https://en.wikipedia.org/wiki/El_Deseo",
+        "observed_target_title": "El Deseo"
+      },
+      {
+        "anchor_text": "Julianne Moore",
+        "target_url": "https://en.wikipedia.org/wiki/Julianne_Moore",
+        "observed_target_title": "Julianne Moore"
+      },
+      {
+        "anchor_text": "Tilda Swinton",
+        "target_url": "https://en.wikipedia.org/wiki/Tilda_Swinton",
+        "observed_target_title": "Tilda Swinton"
+      },
+      {
+        "anchor_text": "John Turturro",
+        "target_url": "https://en.wikipedia.org/wiki/John_Turturro",
+        "observed_target_title": "John Turturro"
+      },
+      {
+        "anchor_text": "Pain and Glory",
+        "target_url": "https://en.wikipedia.org/wiki/Pain_and_Glory",
+        "observed_target_title": "Pain and Glory"
+      },
+      {
+        "anchor_text": "Movistar Plus+",
+        "target_url": "https://en.wikipedia.org/wiki/Movistar_Plus%2B",
+        "observed_target_title": "Movistar Plus+"
+      },
+      {
+        "anchor_text": "Madrid",
+        "target_url": "https://en.wikipedia.org/wiki/Madrid",
+        "observed_target_title": "Madrid"
+      },
+      {
+        "anchor_text": "Alessandro Nivola",
+        "target_url": "https://en.wikipedia.org/wiki/Alessandro_Nivola",
+        "observed_target_title": "Alessandro Nivola"
+      },
+      {
+        "anchor_text": "Juan Diego Botto",
+        "target_url": "https://en.wikipedia.org/wiki/Juan_Diego_Botto",
+        "observed_target_title": "Juan Diego Botto"
+      },
+      {
+        "anchor_text": "Raúl Arévalo",
+        "target_url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Ar%C3%A9valo",
+        "observed_target_title": "Raúl Arévalo"
+      },
+      {
+        "anchor_text": "Melina Matthews",
+        "target_url": "https://en.wikipedia.org/wiki/Melina_Matthews",
+        "observed_target_title": "Melina Matthews"
+      },
+      {
+        "anchor_text": "Victoria Luengo",
+        "target_url": "https://en.wikipedia.org/wiki/Vicky_Luengo",
+        "observed_target_title": "Vicky Luengo"
+      },
+      {
+        "anchor_text": "Edu Grau",
+        "target_url": "https://en.wikipedia.org/wiki/Eduard_Grau",
+        "observed_target_title": "Eduard Grau"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt29439114"
+    ],
+    "source_api_response_sha256": "63b30b149181a02612c8ec9463d26eb65ab7ab27631b8e161a8688435d01934d",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

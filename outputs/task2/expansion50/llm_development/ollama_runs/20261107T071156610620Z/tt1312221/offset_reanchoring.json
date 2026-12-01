@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:3b39f08e3d6327fb8635ced68cc8faa6aec31edd4b0602b6849ebcae07a456f4",
+    "original": [
+      123,
+      140
+    ],
+    "grounded": [
+      124,
+      154
+    ],
+    "text": "the 1818 novel by Mary Shelley",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:3b39f08e3d6327fb8635ced68cc8faa6aec31edd4b0602b6849ebcae07a456f4",
+    "original": [
+      96,
+      140
+    ],
+    "grounded": [
+      115,
+      154
+    ],
+    "text": "based on the 1818 novel by Mary Shelley",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:3b39f08e3d6327fb8635ced68cc8faa6aec31edd4b0602b6849ebcae07a456f4",
+    "original": [
+      96,
+      140
+    ],
+    "grounded": [
+      115,
+      154
+    ],
+    "text": "based on the 1818 novel by Mary Shelley",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:df5fcf0fb8f032982dc43dcc1cdd3abf0233f56c932b289e970bc8646ff0a858",
+    "original": [
+      0,
+      19
+    ],
+    "grounded": [
+      45,
+      57
+    ],
+    "text": "Frankenstein",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:06eaddbcb72d25902523378bc1259b6911e07c178062de6fad84a8c1790d5135",
+    "original": [
+      0,
+      19
+    ],
+    "grounded": [
+      0,
+      12
+    ],
+    "text": "Frankenstein",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

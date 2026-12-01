@@ -1,0 +1,94 @@
+{
+  "document_id": "doc:sha256:916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+  "movie_id": "tt7405458",
+  "movie_title": "A Man Called Otto",
+  "movie_year": 2022,
+  "title": "A Man Called Otto",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/A_Man_Called_Otto",
+  "source_revision_id": "1377016174",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=A+Man+Called+Otto&oldid=1377016174",
+  "retrieved_at_utc": "2026-10-23T21:33:03.952953+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+  "text": "A Man Called Otto is a 2022 American comedy-drama film directed by Marc Forster from a screenplay by David Magee. It is a remake of the 2015 Swedish film A Man Called Ove, which was based on the 2012 novel of the same name by Fredrik Backman. The film stars Tom Hanks and his son Truman in the title role, with Mariana Treviño, Rachel Keller, and Manuel Garcia-Rulfo in supporting roles. The plot follows a bitter old man who reluctantly gets involved in the lives of his neighbors.\n",
+  "local_text_path": "data/raw/expanded/texts/tt7405458_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 482
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "comedy-drama",
+      "target_url": "https://en.wikipedia.org/wiki/Comedy_drama",
+      "observed_target_title": "Comedy drama"
+    },
+    {
+      "anchor_text": "Marc Forster",
+      "target_url": "https://en.wikipedia.org/wiki/Marc_Forster",
+      "observed_target_title": "Marc Forster"
+    },
+    {
+      "anchor_text": "David Magee",
+      "target_url": "https://en.wikipedia.org/wiki/David_Magee",
+      "observed_target_title": "David Magee"
+    },
+    {
+      "anchor_text": "remake",
+      "target_url": "https://en.wikipedia.org/wiki/Remake",
+      "observed_target_title": "Remake"
+    },
+    {
+      "anchor_text": "A Man Called Ove",
+      "target_url": "https://en.wikipedia.org/wiki/A_Man_Called_Ove_(film)",
+      "observed_target_title": "A Man Called Ove (film)"
+    },
+    {
+      "anchor_text": "of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/A_Man_Called_Ove_(novel)",
+      "observed_target_title": "A Man Called Ove (novel)"
+    },
+    {
+      "anchor_text": "Fredrik Backman",
+      "target_url": "https://en.wikipedia.org/wiki/Fredrik_Backman",
+      "observed_target_title": "Fredrik Backman"
+    },
+    {
+      "anchor_text": "Tom Hanks",
+      "target_url": "https://en.wikipedia.org/wiki/Tom_Hanks",
+      "observed_target_title": "Tom Hanks"
+    },
+    {
+      "anchor_text": "Mariana Treviño",
+      "target_url": "https://en.wikipedia.org/wiki/Mariana_Trevi%C3%B1o",
+      "observed_target_title": "Mariana Treviño"
+    },
+    {
+      "anchor_text": "Rachel Keller",
+      "target_url": "https://en.wikipedia.org/wiki/Rachel_Keller_(actress)",
+      "observed_target_title": "Rachel Keller (actress)"
+    },
+    {
+      "anchor_text": "Manuel Garcia-Rulfo",
+      "target_url": "https://en.wikipedia.org/wiki/Manuel_Garcia-Rulfo",
+      "observed_target_title": "Manuel Garcia-Rulfo"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "a49305a99ab20f64dd777fc3e1d99dd7d43485856d58c90fd94c488426df6cf0",
+  "observed_imdb_ids": [
+    "tt7405458"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

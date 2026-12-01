@@ -1,0 +1,63 @@
+{
+  "movie_id": "tt23055660",
+  "documents": [
+    {
+      "document_id": "doc:sha256:08473f99778809591e20aa6b4356fc41a23379dcba5c01c51184ce7b40dcdf8f",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 77,
+          "end": 92,
+          "text": "The Nickel Boys",
+          "canonical_title": "The Nickel Boys",
+          "author": "Colson Whitehead",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt23055660",
+          "work_title": "The Nickel Boys",
+          "work_author": "Colson Whitehead",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 53,
+            "end": 112,
+            "text": "based on the 2019 novel The Nickel Boys by Colson Whitehead"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:08473f99778809591e20aa6b4356fc41a23379dcba5c01c51184ce7b40dcdf8f",
+              "start": 53,
+              "end": 112,
+              "text": "based on the 2019 novel The Nickel Boys by Colson Whitehead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:efc0c82a3ca877e42119b734524a6c0dae1d8067bd870a58889252db3ffac27b",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:df79752fff9b7dfdc04956162a1799094b6cf55c4e9beefc12fa3fc549308b60",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 11,
+          "text": "Nickel Boys",
+          "canonical_title": "Nickel Boys",
+          "author": null,
+          "kind": "film"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:7db129c4694579dd7aa37b987658ad042cde36238eb578ea27b723d1b7e98b2c",
+    "original": [
+      0,
+      13
+    ],
+    "grounded": [
+      0,
+      9
+    ],
+    "text": "Mickey 17",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:7db129c4694579dd7aa37b987658ad042cde36238eb578ea27b723d1b7e98b2c",
+    "original": [
+      96,
+      104
+    ],
+    "grounded": [
+      127,
+      134
+    ],
+    "text": "Mickey7",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:7db129c4694579dd7aa37b987658ad042cde36238eb578ea27b723d1b7e98b2c",
+    "original": [
+      96,
+      104
+    ],
+    "grounded": [
+      127,
+      134
+    ],
+    "text": "Mickey7",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:7db129c4694579dd7aa37b987658ad042cde36238eb578ea27b723d1b7e98b2c",
+    "original": [
+      83,
+      125
+    ],
+    "grounded": [
+      103,
+      152
+    ],
+    "text": "based on the 2022 novel Mickey7 by Edward Ashton.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:358d0f44202aa43cf53f06925ee2933620452bca382fde2f5310ccef612b10c8",
+    "original": [
+      13,
+      26
+    ],
+    "grounded": [
+      199,
+      208
+    ],
+    "text": "Mickey 18",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

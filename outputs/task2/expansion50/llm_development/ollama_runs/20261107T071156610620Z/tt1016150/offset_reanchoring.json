@@ -1,0 +1,100 @@
+[
+  {
+    "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+    "original": [
+      0,
+      37
+    ],
+    "grounded": [
+      0,
+      30
+    ],
+    "text": "All Quiet on the Western Front",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+    "original": [
+      104,
+      132
+    ],
+    "grounded": [
+      40,
+      62
+    ],
+    "text": "Im Westen nichts Neues",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+    "original": [
+      146,
+      175
+    ],
+    "grounded": [
+      70,
+      93
+    ],
+    "text": "Nothing New in the West",
+    "record_type": "entities",
+    "raw_index": 2
+  },
+  {
+    "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+    "original": [
+      193,
+      224
+    ],
+    "grounded": [
+      0,
+      30
+    ],
+    "text": "All Quiet on the Western Front",
+    "record_type": "entities",
+    "raw_index": 3
+  },
+  {
+    "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+    "original": [
+      92,
+      132
+    ],
+    "grounded": [
+      132,
+      196
+    ],
+    "text": "based on the 1929 novel of the same name by Erich Maria Remarque",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+    "original": [
+      0,
+      37
+    ],
+    "grounded": [
+      0,
+      30
+    ],
+    "text": "All Quiet on the Western Front",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:acdc1eb5fc32f63f673af1dff32623dbd53f5b215864b2043d077b08023669e3",
+    "original": [
+      109,
+      140
+    ],
+    "grounded": [
+      153,
+      161
+    ],
+    "text": "the book",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

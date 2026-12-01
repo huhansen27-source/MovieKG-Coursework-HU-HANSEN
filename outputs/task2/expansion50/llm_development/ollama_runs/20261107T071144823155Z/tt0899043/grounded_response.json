@@ -1,0 +1,95 @@
+{
+  "movie_id": "tt0899043",
+  "documents": [
+    {
+      "document_id": "doc:sha256:12c4a40625115826382530252ad43de0f0ae645ad70670ff5a5f9760c3fa354d",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 11,
+          "text": "The Amateur",
+          "canonical_title": "The Amateur",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 143,
+          "end": 171,
+          "text": "1981 novel by Robert Littell",
+          "canonical_title": null,
+          "author": "Robert Littell",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt0899043",
+          "work_title": "1981 novel by Robert Littell",
+          "work_author": "Robert Littell",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 124,
+            "end": 171,
+            "text": "It is based on the 1981 novel by Robert Littell"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:12c4a40625115826382530252ad43de0f0ae645ad70670ff5a5f9760c3fa354d",
+              "start": 124,
+              "end": 171,
+              "text": "It is based on the 1981 novel by Robert Littell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:88fe38f6b369024e499e16c839ed8012169c3ffdc0e0d80e353fc4553541ea49",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 39,
+          "end": 59,
+          "text": "Robert Littell novel",
+          "canonical_title": null,
+          "author": "Robert Littell",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt0899043",
+          "work_title": "Robert Littell novel",
+          "work_author": "Robert Littell",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 39,
+            "end": 59,
+            "text": "Robert Littell novel"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:88fe38f6b369024e499e16c839ed8012169c3ffdc0e0d80e353fc4553541ea49",
+              "start": 39,
+              "end": 59,
+              "text": "Robert Littell novel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:b3ca6c46539a9943564144b60afad0acef179803e645e6012f6aa95b278434a1",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

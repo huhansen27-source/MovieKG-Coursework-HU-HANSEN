@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-11-29T20:03:38.458004+00:00",
+  "database": "moviekg-v2-20261129t200338z-7f3a86",
+  "run_directory": "outputs/full_rebuild_v2/20261129t200338z-7f3a86",
+  "source_database": "neo4j",
+  "original_database_preserved": true,
+  "new_model_calls": 0,
+  "external_data_downloads": 0,
+  "steps": [
+    {
+      "script": "import_structured.py",
+      "status": "passed",
+      "completed_at_utc": "2026-11-29T20:05:47.099900+00:00"
+    },
+    {
+      "script": "apply_supplement_and_verify_7_queries",
+      "status": "passed",
+      "completed_at_utc": "2026-11-29T20:05:51.454546+00:00"
+    }
+  ],
+  "original_counts_before": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24,
+    "BASED_ON": 26
+  },
+  "empty_database_verified": true,
+  "original_counts_after": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24,
+    "BASED_ON": 26
+  },
+  "completed_at_utc": "2026-11-29T20:05:51.454546+00:00",
+  "task1_import_started_empty": true,
+  "final_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24,
+    "BASED_ON": 26
+  },
+  "based_on_by_status": {
+    "accepted": 25,
+    "withdrawn": 1
+  },
+  "zero_growth_text_reimport": true,
+  "original_graph_counts_unchanged": true,
+  "query_row_counts": {
+    "q1": 15,
+    "q2": 15,
+    "q3": 9,
+    "q4": 2,
+    "q5": 1,
+    "q4_corpus": 27,
+    "q5_corpus": 1
+  },
+  "matches_handover_verification_exact": true
+}

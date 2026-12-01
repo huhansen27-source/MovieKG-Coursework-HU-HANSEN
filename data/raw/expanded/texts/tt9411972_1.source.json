@@ -1,0 +1,104 @@
+{
+  "document_id": "doc:sha256:72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+  "movie_id": "tt9411972",
+  "movie_title": "Where the Crawdads Sing",
+  "movie_year": 2022,
+  "title": "Where the Crawdads Sing (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Where_the_Crawdads_Sing_(film)",
+  "source_revision_id": "1374235443",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Where+the+Crawdads+Sing+%28film%29&oldid=1374235443",
+  "retrieved_at_utc": "2026-10-23T21:32:59.185722+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+  "text": "Where the Crawdads Sing is a 2022 American mystery drama film based on the 2018 novel by Delia Owens. The film follows Kya, an abandoned yet defiant girl, who raises herself to adulthood in a North Carolina marshland, becoming a naturalist in the process. When the town's hotshot is found dead, she is the prime suspect and is tried for murder. Directed by Olivia Newman and written by Lucy Alibar, the film stars Daisy Edgar-Jones, Taylor John Smith, Harris Dickinson, Michael Hyatt, Sterling Macer Jr., Jojo Regina, Garret Dillahunt, Ahna O'Reilly, and David Strathairn.\n",
+  "local_text_path": "data/raw/expanded/texts/tt9411972_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 572
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "mystery drama film",
+      "target_url": "https://en.wikipedia.org/wiki/Mystery_film",
+      "observed_target_title": "Mystery film"
+    },
+    {
+      "anchor_text": "the 2018 novel",
+      "target_url": "https://en.wikipedia.org/wiki/Where_the_Crawdads_Sing",
+      "observed_target_title": "Where the Crawdads Sing"
+    },
+    {
+      "anchor_text": "Delia Owens",
+      "target_url": "https://en.wikipedia.org/wiki/Delia_Owens",
+      "observed_target_title": "Delia Owens"
+    },
+    {
+      "anchor_text": "naturalist",
+      "target_url": "https://en.wikipedia.org/wiki/Naturalist",
+      "observed_target_title": "Naturalist"
+    },
+    {
+      "anchor_text": "Olivia Newman",
+      "target_url": "https://en.wikipedia.org/wiki/Olivia_Newman",
+      "observed_target_title": "Olivia Newman"
+    },
+    {
+      "anchor_text": "Lucy Alibar",
+      "target_url": "https://en.wikipedia.org/wiki/Lucy_Alibar",
+      "observed_target_title": "Lucy Alibar"
+    },
+    {
+      "anchor_text": "Daisy Edgar-Jones",
+      "target_url": "https://en.wikipedia.org/wiki/Daisy_Edgar-Jones",
+      "observed_target_title": "Daisy Edgar-Jones"
+    },
+    {
+      "anchor_text": "Taylor John Smith",
+      "target_url": "https://en.wikipedia.org/wiki/Taylor_John_Smith",
+      "observed_target_title": "Taylor John Smith"
+    },
+    {
+      "anchor_text": "Harris Dickinson",
+      "target_url": "https://en.wikipedia.org/wiki/Harris_Dickinson",
+      "observed_target_title": "Harris Dickinson"
+    },
+    {
+      "anchor_text": "Michael Hyatt",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Hyatt",
+      "observed_target_title": "Michael Hyatt"
+    },
+    {
+      "anchor_text": "Garret Dillahunt",
+      "target_url": "https://en.wikipedia.org/wiki/Garret_Dillahunt",
+      "observed_target_title": "Garret Dillahunt"
+    },
+    {
+      "anchor_text": "Ahna O'Reilly",
+      "target_url": "https://en.wikipedia.org/wiki/Ahna_O%27Reilly",
+      "observed_target_title": "Ahna O'Reilly"
+    },
+    {
+      "anchor_text": "David Strathairn",
+      "target_url": "https://en.wikipedia.org/wiki/David_Strathairn",
+      "observed_target_title": "David Strathairn"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "ad1758788c577d8dd95de30cd4478b25b2b6373df7cefff127d0b1213cdf2941",
+  "observed_imdb_ids": [
+    "tt9411972"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

@@ -1,0 +1,54 @@
+{
+  "document_id": "doc:sha256:3b2ec0f0d3c97bdfa6723146c48599f0186405bb03ac6f6efbb5bbe724bc31d4",
+  "movie_id": "tt2702920",
+  "movie_title": "The Secret Garden",
+  "movie_year": 2020,
+  "title": "The Secret Garden (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Secret_Garden_(2020_film)",
+  "source_revision_id": "1347802980",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Secret+Garden+%282020+film%29&oldid=1347802980",
+  "retrieved_at_utc": "2026-10-23T21:48:27.803174+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "3b2ec0f0d3c97bdfa6723146c48599f0186405bb03ac6f6efbb5bbe724bc31d4",
+  "text": "In 2016, Heyday Films and StudioCanal teamed up to adapt the book into a new movie version, hiring Jack Thorne to write the screenplay.\n",
+  "local_text_path": "data/raw/expanded/texts/tt2702920_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production",
+      "source_locator": "eligible rendered body paragraph 10",
+      "local_start": 0,
+      "local_end": 135
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Heyday Films",
+      "target_url": "https://en.wikipedia.org/wiki/Heyday_Films",
+      "observed_target_title": "Heyday Films"
+    },
+    {
+      "anchor_text": "StudioCanal",
+      "target_url": "https://en.wikipedia.org/wiki/StudioCanal",
+      "observed_target_title": "StudioCanal"
+    },
+    {
+      "anchor_text": "Jack Thorne",
+      "target_url": "https://en.wikipedia.org/wiki/Jack_Thorne",
+      "observed_target_title": "Jack Thorne"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "81f28ce336e1ed4236cf8e14dd74a83211d6e95c3f6c08f2e7a8205fc684a3d4",
+  "observed_imdb_ids": [
+    "tt2702920"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

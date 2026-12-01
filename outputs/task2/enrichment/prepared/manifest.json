@@ -1,0 +1,35 @@
+{
+  "prepared_at_utc": "2026-10-24T11:20:04.326586+00:00",
+  "source_run_id": "20261023T214715Z_e16c7667_improved",
+  "source_run_directory": "outputs/task2/development_expanded/runs/20261023T214715Z_e16c7667_improved",
+  "source_evidence_sha256": "1d0ee19a2222dbd3dae586283b9e93c9972a75985e3cb47cb0f2193b0781d751",
+  "source_replay_validation": {
+    "run_id": "20261023T214715Z_e16c7667_improved",
+    "variant": "improved",
+    "hashes_valid": true,
+    "exact_raw_replay": true,
+    "exact_evidence_replay": true,
+    "span_validation": true,
+    "decision_files_valid": true,
+    "decision_counts": {
+      "accepted": 8,
+      "rejected": 0,
+      "unresolved": 8
+    },
+    "candidates": 16,
+    "accepted": 8,
+    "graph_or_model_calls_during_replay": 0
+  },
+  "facts": 8,
+  "works": 7,
+  "movies": 8,
+  "review_basis": "Automatic guards, exact archived replay and assistant source inspection; not human gold approval.",
+  "span_caveats": "Rebecca and News of the World object spans extend into cast clauses. Underlying full passages explicitly support the resolved novel adaptation; raw spans are retained without correction.",
+  "hashes": {
+    "evidence.jsonl": "a0a4467027cddc2d9879989949a1238bce6395b65c6e4d98edd7361c063797d9",
+    "works.jsonl": "72b8fe20c330b368bd1a97dd38a84a7344ca65e806a699e0968e08f962df7706",
+    "documents.jsonl": "b19f7d5ee8e8441d38384f7fe5b898f632c8fe076b60df56414720f9963d1db1",
+    "movie_identities.jsonl": "d773dbaea2531c8d40a80ce15733d7e04844fafb6cb0b7a6e45b984571db0f1c",
+    "all_candidate_decisions.jsonl": "1d0ee19a2222dbd3dae586283b9e93c9972a75985e3cb47cb0f2193b0781d751"
+  }
+}

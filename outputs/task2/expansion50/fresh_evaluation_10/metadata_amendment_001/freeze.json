@@ -1,0 +1,30 @@
+{
+  "frozen_at_utc": "2026-11-07T08:47:16.551704+00:00",
+  "fresh_evaluation_prose_accessed_before_freeze": false,
+  "code_hashes": {
+    "prepare_fresh_evaluation.py": "24dcff64f793d90d49713d411935ff4ad16786f2f21b769ebe82538a8b4c32ab",
+    "run_fresh_evaluation.py": "10c0365e22f4852a1c56ca42f0c407b5632ed7e97dcbc781c7b56c698039ebe8",
+    "fresh_evaluation_adapters.py": "c7e7c519dc5c7b12ce75618f22ffc7bcb5241500eb938bea9c55484a37890a67",
+    "context_extraction_v2.py": "7e6ffe64ebe173e170382ffde3c696775dcf3c77f68cd183206a0631fa76980b",
+    "text_extraction.py": "38ce3117a3d946e63a4aee1db4191c9d03ff83b3d3298639823e0f849a9572d4",
+    "evaluation_metrics.py": "1aa997c18ef0fafab348f00295c1d63033f19a07ee478af8b36781dcd68193e3",
+    "collect_expanded_corpus.py": "ad63a7005c97549d15d035aa7ad89eaf4d6063b2d47abab6ef6a8c5eb0fe450a",
+    "run_ollama_development.py": "f1c387f5bf05f0f2eccd80e9030ae3675a321880d06015d1c02731559e6511e6",
+    "prepare_llm_development.py": "0743b9abbb2f7fe3f28011fbbb74de2d9bba84c40571c83f608341c6e6a9815a",
+    "screen_ollama_development.py": "f2db08510363644cf7b58b0010a780cbdc7554c4d8d0bb790426343cdef9fda3",
+    "ingest_development_review.py": "bc2c65151caf80261a466c84b578d6aea12c578b485b02f643e94edb5206769d",
+    "import_human_signoff_45.py": "8580ec46e3925bacc0422af4bca2474fc87ad310636f67232bbee3a1ac85b161",
+    "prepare_evaluation.py": "97ac05f5b93afd34363821a16b6fbf2d875ae74ea4343da15c90746e849afd07",
+    "build_annotation_page.py": "cf0b69f7e03007b33eedff6958192515fe9e1b528f7d1dca4f9858edb01ba678",
+    "graph_io.py": "886569edbe1b767a52a1918e619d8e71cb7dbf0d62a1bef3dd18fcd91b149787"
+  },
+  "file_hashes": {
+    "protocol.json": "154c4dc37fffafa8302160baf0ca5f9387d29bb82a6d694a417159192c627871",
+    "baseline_registry.jsonl": "d22546a070556378c9a8c85490275ce91270be01bc5bb65c38eaebf72d3d5fb5",
+    "context_registry.jsonl": "8d51ffdd2a21241ed218457403ece4dc283a505a4160cf7749a46ac82e554674",
+    "non_novel_types.json": "33d654fdef5f094167de575af91065b4da09a620f656b9b85f567aafdd53c7bd",
+    "annotation_guidelines.md": "3d5e02b35fca386477322154c99f3b5a03894b2ea83fde0dfca63fbc6de31e6a"
+  },
+  "movie_snapshot_sha256": "46a5b439866d7b6eaba9caaf2418a4d23756ce5bdc42cd1c7a544a87cb984b38",
+  "development_sha256": "676d40fe778dfdb27b83eefebb4f921647709b3f63733dfc4650075dcda85535"
+}

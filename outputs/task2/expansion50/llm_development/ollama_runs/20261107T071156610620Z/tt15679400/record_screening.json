@@ -1,0 +1,67 @@
+{
+  "document_coverage_valid": true,
+  "records": [
+    {
+      "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "rule_aligned_candidate",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+      "record_type": "entities",
+      "raw_index": 0,
+      "span_status": "invalid",
+      "outcome": "invalid_record",
+      "reason": "Quote occurs more than once and the supplied offset is invalid."
+    },
+    {
+      "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+      "record_type": "entities",
+      "raw_index": 1,
+      "span_status": "valid",
+      "outcome": "grounded_entity",
+      "reasons": []
+    },
+    {
+      "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+      "record_type": "relations",
+      "raw_index": 0,
+      "model_status": "supported",
+      "span_status": "valid",
+      "outcome": "identity_needs_review",
+      "reasons": [
+        "novel_type_title_or_author_not_aligned"
+      ]
+    }
+  ],
+  "invalid_entities": 1,
+  "invalid_relations": 0,
+  "raw_relations": 2,
+  "raw_supported_relations": 2,
+  "relation_outcomes": {
+    "rule_aligned_candidate": 1,
+    "identity_needs_review": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false
+}

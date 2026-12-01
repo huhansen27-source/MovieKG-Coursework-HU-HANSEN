@@ -1,0 +1,119 @@
+{
+  "movie_id": "tt1160419",
+  "documents": [
+    {
+      "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 14,
+          "text": "Dune: Part One",
+          "canonical_title": null,
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 64,
+          "end": 74,
+          "text": "1965 novel",
+          "canonical_title": null,
+          "author": "Frank Herbert",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt1160419",
+          "work_title": null,
+          "work_author": "Frank Herbert",
+          "work_kind": "novel",
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 64,
+            "end": 74,
+            "text": "1965 novel"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+              "start": 16,
+              "end": 91,
+              "text": "It is the first of a two-part adaptation of the 1965 novel by Frank Herbert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 26,
+          "end": 40,
+          "text": "Dune: Part One",
+          "canonical_title": null,
+          "author": null,
+          "kind": null
+        },
+        {
+          "entity_type": "Work",
+          "start": 237,
+          "end": 247,
+          "text": "1965 novel",
+          "canonical_title": null,
+          "author": "Frank Herbert",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt1160419",
+          "work_title": null,
+          "work_author": "Frank Herbert",
+          "work_kind": "novel",
+          "qualifier": "based_on",
+          "evidence": {
+            "start": 237,
+            "end": 247,
+            "text": "1965 novel"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9",
+              "start": 189,
+              "end": 264,
+              "text": "It is the first of a two-part adaptation of the 1965 novel by Frank Herbert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:6ba70ac66882a80c4f332ab0a2c906ac07574fd3eb2c98c5c128e18e79e9c970",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:c6cf6b54b986f52924ed85aa1182e2fa25d17a54ce58af6f534cabd940108a5f",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 45,
+          "end": 55,
+          "text": "novel Dune",
+          "canonical_title": null,
+          "author": "Frank Herbert",
+          "kind": "novel"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

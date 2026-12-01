@@ -1,0 +1,44 @@
+[
+  {
+    "document_id": "doc:sha256:85180f7e3b078154d07fdef08626a306903d88dee4ddc309a9a3e1821b530a18",
+    "original": [
+      96,
+      109
+    ],
+    "grounded": [
+      0,
+      13
+    ],
+    "text": "The Tearsmith",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:85180f7e3b078154d07fdef08626a306903d88dee4ddc309a9a3e1821b530a18",
+    "original": [
+      83,
+      109
+    ],
+    "grounded": [
+      117,
+      165
+    ],
+    "text": "based on the novel of the same name by Erin Doom",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:85180f7e3b078154d07fdef08626a306903d88dee4ddc309a9a3e1821b530a18",
+    "original": [
+      83,
+      109
+    ],
+    "grounded": [
+      117,
+      165
+    ],
+    "text": "based on the novel of the same name by Erin Doom",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

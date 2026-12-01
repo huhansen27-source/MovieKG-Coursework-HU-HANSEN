@@ -1,0 +1,154 @@
+[
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt1160419",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:frank-herbert:dune",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:1315fef154b1f7d942eb3d882175b66410e63525580f94271a6d2b4fbc0bea30",
+      "evidence_id": "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb",
+      "evidence_ids": [
+        "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb"
+      ],
+      "status": "accepted"
+    }
+  },
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt14138650",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:louis-bayard:the-pale-blue-eye",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:68ffb614e02f693e12a361ddee424003ea8539253c681ed5698d2e8fb29d5a01",
+      "evidence_id": "evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d",
+      "evidence_ids": [
+        "evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d"
+      ],
+      "status": "accepted"
+    }
+  },
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt15239678",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:frank-herbert:dune",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:61820d7c6f771561f1e2b38774bf05479f72d083e8163e8ea7ce14a3761eee68",
+      "evidence_id": "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec",
+      "evidence_ids": [
+        "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec"
+      ],
+      "status": "accepted"
+    }
+  },
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt2235695",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:daphne-du-maurier:rebecca",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:f5a837279da7fe8b11ef1833aae2eed23fee416a30d0071ac4af3c7b11be75bc",
+      "evidence_id": "evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1",
+      "evidence_ids": [
+        "evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1"
+      ],
+      "status": "accepted"
+    }
+  },
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt6571548",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:aravind-adiga:the-white-tiger",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:b8852d26be5512ef813b4167d18327e01d214502ba79a5d7c1308b6aa181bea6",
+      "evidence_id": "evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f",
+      "evidence_ids": [
+        "evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f"
+      ],
+      "status": "accepted"
+    }
+  },
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt6878306",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:paulette-jiles:news-of-the-world",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:b7d62b9012f1cd9a7693a0b17b75583a7bceb0750f510011179b8e9f75f1b6cc",
+      "evidence_id": "evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19",
+      "evidence_ids": [
+        "evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19"
+      ],
+      "status": "accepted"
+    }
+  },
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt7846844",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:9393cc8df351f379c3e424021720421d1eab6831eb15cbd0609ee5998a2b67c5",
+      "evidence_id": "evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391",
+      "evidence_ids": [
+        "evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391"
+      ],
+      "status": "accepted"
+    }
+  },
+  {
+    "from_labels": [
+      "Movie"
+    ],
+    "movie_id": "tt9411972",
+    "to_labels": [
+      "Work"
+    ],
+    "work_id": "work:delia-owens:where-the-crawdads-sing",
+    "properties": {
+      "schema_version": "1.0.0",
+      "assertion_id": "assertion:sha256:9872667faefbfcb6fbc1bab0bf74ba0aa0d498b7a80679e70beaef47c033fc9f",
+      "evidence_id": "evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589",
+      "evidence_ids": [
+        "evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589"
+      ],
+      "status": "accepted"
+    }
+  }
+]

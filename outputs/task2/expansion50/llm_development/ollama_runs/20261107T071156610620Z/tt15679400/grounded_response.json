@@ -1,0 +1,95 @@
+{
+  "movie_id": "tt15679400",
+  "documents": [
+    {
+      "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 18,
+          "text": "Knock at the Cabin",
+          "canonical_title": "Knock at the Cabin",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 248,
+          "end": 281,
+          "text": "The Cabin at the End of the World",
+          "canonical_title": "The Cabin at the End of the World",
+          "author": "Paul G. Tremblay",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt15679400",
+          "work_title": "The Cabin at the End of the World",
+          "work_author": "Paul G. Tremblay",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 218,
+            "end": 301,
+            "text": "It is based on the 2018 novel The Cabin at the End of the World by Paul G. Tremblay"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:36ae2204833c508a6203eedd413d2a1611deb8eac97ba2eef0f6ff0c2fd5d622",
+              "start": 248,
+              "end": 281,
+              "text": "The Cabin at the End of the World"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:9744e4f3dfa4ce382b5bb82dbee74a54c7b8c86716710699820ad79d17b02835",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 61,
+          "end": 94,
+          "text": "The Cabin at the End of the World",
+          "canonical_title": "The Cabin at the End of the World",
+          "author": "Paul Tremblay",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt15679400",
+          "work_title": "The Cabin at the End of the World",
+          "work_author": "Paul Tremblay",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 0,
+            "end": 111,
+            "text": "Knock at the Cabin is an adaptation of the 2018 horror novel The Cabin at the End of the World by Paul Tremblay"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c",
+              "start": 61,
+              "end": 94,
+              "text": "The Cabin at the End of the World"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

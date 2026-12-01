@@ -1,0 +1,94 @@
+{
+  "document_id": "doc:sha256:a43b1a3b992d5fdcc3771e499d54635dc5c2a607f9ee48c3587251d9e854c308",
+  "movie_id": "tt2235695",
+  "movie_title": "Rebecca",
+  "movie_year": 2020,
+  "title": "Rebecca (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Rebecca_(2020_film)",
+  "source_revision_id": "1374004684",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Rebecca+%282020+film%29&oldid=1374004684",
+  "retrieved_at_utc": "2026-10-23T21:32:32.765702+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "a43b1a3b992d5fdcc3771e499d54635dc5c2a607f9ee48c3587251d9e854c308",
+  "text": "Rebecca is a 2020 British romantic thriller film directed by Ben Wheatley from a screenplay by Jane Goldman, Joe Shrapnel and Anna Waterhouse. Based on the 1938 novel Rebecca by Daphne du Maurier, the film stars Lily James, Armie Hammer, Kristin Scott Thomas, Keeley Hawes, Ann Dowd, and Sam Riley. The film is about the intrigues that arise after a young woman marries a wealthy widower whose memory of his first wife, Rebecca, overshadows them both.\n",
+  "local_text_path": "data/raw/expanded/texts/tt2235695_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 451
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "romantic thriller",
+      "target_url": "https://en.wikipedia.org/wiki/Romantic_thriller",
+      "observed_target_title": "Romantic thriller"
+    },
+    {
+      "anchor_text": "Ben Wheatley",
+      "target_url": "https://en.wikipedia.org/wiki/Ben_Wheatley",
+      "observed_target_title": "Ben Wheatley"
+    },
+    {
+      "anchor_text": "Jane Goldman",
+      "target_url": "https://en.wikipedia.org/wiki/Jane_Goldman",
+      "observed_target_title": "Jane Goldman"
+    },
+    {
+      "anchor_text": "Rebecca",
+      "target_url": "https://en.wikipedia.org/wiki/Rebecca_(novel)",
+      "observed_target_title": "Rebecca (novel)"
+    },
+    {
+      "anchor_text": "Daphne du Maurier",
+      "target_url": "https://en.wikipedia.org/wiki/Daphne_du_Maurier",
+      "observed_target_title": "Daphne du Maurier"
+    },
+    {
+      "anchor_text": "Lily James",
+      "target_url": "https://en.wikipedia.org/wiki/Lily_James",
+      "observed_target_title": "Lily James"
+    },
+    {
+      "anchor_text": "Armie Hammer",
+      "target_url": "https://en.wikipedia.org/wiki/Armie_Hammer",
+      "observed_target_title": "Armie Hammer"
+    },
+    {
+      "anchor_text": "Kristin Scott Thomas",
+      "target_url": "https://en.wikipedia.org/wiki/Kristin_Scott_Thomas",
+      "observed_target_title": "Kristin Scott Thomas"
+    },
+    {
+      "anchor_text": "Keeley Hawes",
+      "target_url": "https://en.wikipedia.org/wiki/Keeley_Hawes",
+      "observed_target_title": "Keeley Hawes"
+    },
+    {
+      "anchor_text": "Ann Dowd",
+      "target_url": "https://en.wikipedia.org/wiki/Ann_Dowd",
+      "observed_target_title": "Ann Dowd"
+    },
+    {
+      "anchor_text": "Sam Riley",
+      "target_url": "https://en.wikipedia.org/wiki/Sam_Riley",
+      "observed_target_title": "Sam Riley"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "c718f1b018be7ccae93e0e9b7e7e954f58767a9f2207a5f7258b8b8ca9ab51c9",
+  "observed_imdb_ids": [
+    "tt2235695"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

@@ -1,0 +1,61 @@
+﻿variant,movie_id,movie_title,raw_candidates,accepted,unresolved,rejected
+baseline,tt0899043,The Amateur,1,0,1,0
+baseline,tt1016150,All Quiet on the Western Front,1,0,1,0
+baseline,tt10374610,The Long Walk,1,0,1,0
+baseline,tt11097384,Spaceman,1,1,0,0
+baseline,tt1160419,Dune: Part One,1,0,1,0
+baseline,tt12001534,The Thursday Murder Club,1,0,1,0
+baseline,tt12299608,Mickey 17,1,1,0,0
+baseline,tt1312221,Frankenstein,1,0,1,0
+baseline,tt14138650,The Pale Blue Eye,0,0,0,0
+baseline,tt1488589,Guillermo del Toro's Pinocchio,1,1,0,0
+baseline,tt15239678,Dune: Part Two,0,0,0,0
+baseline,tt15679400,Knock at the Cabin,2,0,2,0
+baseline,tt16311594,F1: The Movie,0,0,0,0
+baseline,tt18108824,The Friend,1,0,1,0
+baseline,tt20215234,Conclave,1,0,1,0
+baseline,tt2235695,Rebecca,1,1,0,0
+baseline,tt23055660,Nickel Boys,1,1,0,0
+baseline,tt29114029,The Tearsmith,1,0,1,0
+baseline,tt29623480,The Wild Robot,1,0,1,0
+baseline,tt30988739,Black Bag,0,0,0,0
+baseline,tt4244994,The Last Duel,1,0,1,0
+baseline,tt4593060,Pinocchio,2,0,2,0
+baseline,tt6571548,The White Tiger,0,0,0,0
+baseline,tt6878306,News of the World,1,1,0,0
+baseline,tt7405458,A Man Called Otto,1,0,1,0
+baseline,tt7846844,Enola Holmes,0,0,0,0
+baseline,tt9214832,Emma.,1,0,1,0
+baseline,tt9243804,The Green Knight,0,0,0,0
+baseline,tt9288822,The Wonder,1,0,1,0
+baseline,tt9411972,Where the Crawdads Sing,1,1,0,0
+improved,tt0899043,The Amateur,2,0,2,0
+improved,tt1016150,All Quiet on the Western Front,2,0,2,0
+improved,tt10374610,The Long Walk,1,0,1,0
+improved,tt11097384,Spaceman,1,1,0,0
+improved,tt1160419,Dune: Part One,3,2,1,0
+improved,tt12001534,The Thursday Murder Club,1,0,1,0
+improved,tt12299608,Mickey 17,1,1,0,0
+improved,tt1312221,Frankenstein,1,0,1,0
+improved,tt14138650,The Pale Blue Eye,3,3,0,0
+improved,tt1488589,Guillermo del Toro's Pinocchio,1,1,0,0
+improved,tt15239678,Dune: Part Two,2,2,0,0
+improved,tt15679400,Knock at the Cabin,4,0,4,0
+improved,tt16311594,F1: The Movie,0,0,0,0
+improved,tt18108824,The Friend,1,0,1,0
+improved,tt20215234,Conclave,1,0,1,0
+improved,tt2235695,Rebecca,1,1,0,0
+improved,tt23055660,Nickel Boys,1,1,0,0
+improved,tt29114029,The Tearsmith,1,0,1,0
+improved,tt29623480,The Wild Robot,1,0,1,0
+improved,tt30988739,Black Bag,0,0,0,0
+improved,tt4244994,The Last Duel,1,0,1,0
+improved,tt4593060,Pinocchio,2,0,2,0
+improved,tt6571548,The White Tiger,3,2,1,0
+improved,tt6878306,News of the World,2,1,1,0
+improved,tt7405458,A Man Called Otto,2,0,1,1
+improved,tt7846844,Enola Holmes,4,1,3,0
+improved,tt9214832,Emma.,1,0,1,0
+improved,tt9243804,The Green Knight,0,0,0,0
+improved,tt9288822,The Wonder,2,0,2,0
+improved,tt9411972,Where the Crawdads Sing,2,2,0,0

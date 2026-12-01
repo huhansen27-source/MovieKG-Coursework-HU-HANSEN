@@ -1,0 +1,86 @@
+[
+  {
+    "document_id": "doc:sha256:12c4a40625115826382530252ad43de0f0ae645ad70670ff5a5f9760c3fa354d",
+    "original": [
+      0,
+      25
+    ],
+    "grounded": [
+      0,
+      11
+    ],
+    "text": "The Amateur"
+  },
+  {
+    "document_id": "doc:sha256:12c4a40625115826382530252ad43de0f0ae645ad70670ff5a5f9760c3fa354d",
+    "original": [
+      103,
+      124
+    ],
+    "grounded": [
+      143,
+      171
+    ],
+    "text": "1981 novel by Robert Littell"
+  },
+  {
+    "document_id": "doc:sha256:12c4a40625115826382530252ad43de0f0ae645ad70670ff5a5f9760c3fa354d",
+    "original": [
+      76,
+      124
+    ],
+    "grounded": [
+      124,
+      171
+    ],
+    "text": "It is based on the 1981 novel by Robert Littell"
+  },
+  {
+    "document_id": "doc:sha256:12c4a40625115826382530252ad43de0f0ae645ad70670ff5a5f9760c3fa354d",
+    "original": [
+      76,
+      124
+    ],
+    "grounded": [
+      124,
+      171
+    ],
+    "text": "It is based on the 1981 novel by Robert Littell"
+  },
+  {
+    "document_id": "doc:sha256:88fe38f6b369024e499e16c839ed8012169c3ffdc0e0d80e353fc4553541ea49",
+    "original": [
+      53,
+      74
+    ],
+    "grounded": [
+      39,
+      59
+    ],
+    "text": "Robert Littell novel"
+  },
+  {
+    "document_id": "doc:sha256:88fe38f6b369024e499e16c839ed8012169c3ffdc0e0d80e353fc4553541ea49",
+    "original": [
+      53,
+      74
+    ],
+    "grounded": [
+      39,
+      59
+    ],
+    "text": "Robert Littell novel"
+  },
+  {
+    "document_id": "doc:sha256:88fe38f6b369024e499e16c839ed8012169c3ffdc0e0d80e353fc4553541ea49",
+    "original": [
+      53,
+      74
+    ],
+    "grounded": [
+      39,
+      59
+    ],
+    "text": "Robert Littell novel"
+  }
+]

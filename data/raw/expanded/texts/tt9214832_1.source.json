@@ -1,0 +1,109 @@
+{
+  "document_id": "doc:sha256:52c5c799052c7b5af3089e16d9f80dbf7d27b7b9a06c11da9b7e95fd6dcb9024",
+  "movie_id": "tt9214832",
+  "movie_title": "Emma.",
+  "movie_year": 2020,
+  "title": "Emma (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Emma_(2020_film)",
+  "source_revision_id": "1381585941",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Emma+%282020+film%29&oldid=1381585941",
+  "retrieved_at_utc": "2026-10-23T21:32:27.909710+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "52c5c799052c7b5af3089e16d9f80dbf7d27b7b9a06c11da9b7e95fd6dcb9024",
+  "text": "Emma (stylised as Emma.) is a 2020 period romantic comedy film directed by Autumn de Wilde, from a screenplay by Eleanor Catton, based on the 1815 novel by Jane Austen. It stars Anya Taylor-Joy as Miss Emma Woodhouse, a wealthy and elegant young woman living with her father in Regency-era England who amuses herself with matchmaking and meddles in the romantic lives of those closest to her. The film also stars Johnny Flynn, Josh O'Connor, Callum Turner, Mia Goth, Miranda Hart, and Bill Nighy.\n",
+  "local_text_path": "data/raw/expanded/texts/tt9214832_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 496
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "period",
+      "target_url": "https://en.wikipedia.org/wiki/Historical_drama",
+      "observed_target_title": "Historical drama"
+    },
+    {
+      "anchor_text": "romantic comedy",
+      "target_url": "https://en.wikipedia.org/wiki/Romantic_comedy",
+      "observed_target_title": "Romantic comedy"
+    },
+    {
+      "anchor_text": "Autumn de Wilde",
+      "target_url": "https://en.wikipedia.org/wiki/Autumn_de_Wilde",
+      "observed_target_title": "Autumn de Wilde"
+    },
+    {
+      "anchor_text": "Eleanor Catton",
+      "target_url": "https://en.wikipedia.org/wiki/Eleanor_Catton",
+      "observed_target_title": "Eleanor Catton"
+    },
+    {
+      "anchor_text": "the 1815 novel",
+      "target_url": "https://en.wikipedia.org/wiki/Emma_(novel)",
+      "observed_target_title": "Emma (novel)"
+    },
+    {
+      "anchor_text": "Jane Austen",
+      "target_url": "https://en.wikipedia.org/wiki/Jane_Austen",
+      "observed_target_title": "Jane Austen"
+    },
+    {
+      "anchor_text": "Anya Taylor-Joy",
+      "target_url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+      "observed_target_title": "Anya Taylor-Joy"
+    },
+    {
+      "anchor_text": "Regency-era",
+      "target_url": "https://en.wikipedia.org/wiki/Regency_era",
+      "observed_target_title": "Regency era"
+    },
+    {
+      "anchor_text": "Johnny Flynn",
+      "target_url": "https://en.wikipedia.org/wiki/Johnny_Flynn",
+      "observed_target_title": "Johnny Flynn"
+    },
+    {
+      "anchor_text": "Josh O'Connor",
+      "target_url": "https://en.wikipedia.org/wiki/Josh_O%27Connor",
+      "observed_target_title": "Josh O'Connor"
+    },
+    {
+      "anchor_text": "Callum Turner",
+      "target_url": "https://en.wikipedia.org/wiki/Callum_Turner",
+      "observed_target_title": "Callum Turner"
+    },
+    {
+      "anchor_text": "Mia Goth",
+      "target_url": "https://en.wikipedia.org/wiki/Mia_Goth",
+      "observed_target_title": "Mia Goth"
+    },
+    {
+      "anchor_text": "Miranda Hart",
+      "target_url": "https://en.wikipedia.org/wiki/Miranda_Hart",
+      "observed_target_title": "Miranda Hart"
+    },
+    {
+      "anchor_text": "Bill Nighy",
+      "target_url": "https://en.wikipedia.org/wiki/Bill_Nighy",
+      "observed_target_title": "Bill Nighy"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "dc269f8971dcfeb3b6121b9ff863ff4846a5b3cbd5da8b15f85180939a3250a1",
+  "observed_imdb_ids": [
+    "tt9214832"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

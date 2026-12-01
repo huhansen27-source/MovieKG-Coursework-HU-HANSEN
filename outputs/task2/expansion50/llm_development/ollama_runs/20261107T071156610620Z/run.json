@@ -1,0 +1,840 @@
+{
+  "model": "qwen3.5:9b",
+  "model_metadata": {
+    "name": "qwen3.5:9b",
+    "model": "qwen3.5:9b",
+    "modified_at": "2026-11-07T01:00:11.0442017+03:00",
+    "size": 6550825550,
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "ollama_version": "0.40.15",
+  "provider": "local_ollama",
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 3600,
+    "think": false,
+    "structured_output": true
+  },
+  "scope": "development_only",
+  "requests_sha256": "bfa5829ccae95c1b8b252955683822409ae830a3929c377d97fca774ea833ae9",
+  "requests_planned": 30,
+  "results": [
+    {
+      "movie_id": "tt1160419",
+      "request_id": "llm-dev-request:sha256:f98f5c84ade2c8373cb9bf4d32464eba45e29af04d6edc56e696b9ba5fa568b4",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 80.328,
+      "done_reason": "stop",
+      "prompt_tokens": 1214,
+      "output_tokens": 886,
+      "reanchored_spans": 9,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "identity_needs_review": 2
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt15239678",
+      "request_id": "llm-dev-request:sha256:c41d44c39d862a10a91d1eef0b1726fa3de2ee0368c1b49d687f2776b87e3031",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 26.5,
+      "done_reason": "stop",
+      "prompt_tokens": 1286,
+      "output_tokens": 1077,
+      "reanchored_spans": 0,
+      "document_coverage_valid": true,
+      "invalid_entities": 3,
+      "invalid_relations": 3,
+      "raw_relations": 3,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "invalid_record": 3
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 0,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt6571548",
+      "request_id": "llm-dev-request:sha256:9c9e4006656602e7b228b261cb4679672e8e20c97fe2d91f9d04330d3ffea98e",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 24.578,
+      "done_reason": "stop",
+      "prompt_tokens": 1050,
+      "output_tokens": 1000,
+      "reanchored_spans": 9,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 3,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "identity_needs_review": 2,
+        "model_uncertain": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 1,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt7846844",
+      "request_id": "llm-dev-request:sha256:8bf698058d4617c7067600716e4fc620f6c78e9b124fffb8ef48ddcfd337c1fa",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 31.016,
+      "done_reason": "stop",
+      "prompt_tokens": 1255,
+      "output_tokens": 1261,
+      "reanchored_spans": 11,
+      "document_coverage_valid": true,
+      "invalid_entities": 1,
+      "invalid_relations": 0,
+      "raw_relations": 3,
+      "raw_supported_relations": 3,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 3
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 3,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt14138650",
+      "request_id": "llm-dev-request:sha256:0548a1349423bdbd6372cd918eeb8d44ae53853f817dd833aaa8615deef1be9b",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 27.422,
+      "done_reason": "stop",
+      "prompt_tokens": 1017,
+      "output_tokens": 1110,
+      "reanchored_spans": 11,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 3,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "attribution_needs_review": 1,
+        "identity_needs_review": 1,
+        "model_uncertain": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 1,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt9214832",
+      "request_id": "llm-dev-request:sha256:a5e6e99ef44635ecaffeb1e65dd0fd8d135af4982d65c223954ef2c95a3ad7db",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 11.063,
+      "done_reason": "stop",
+      "prompt_tokens": 964,
+      "output_tokens": 439,
+      "reanchored_spans": 3,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt2235695",
+      "request_id": "llm-dev-request:sha256:8432efdfafd4a375668d57f7532039f839b7f3e2e28cbb44dc9a37aadc78c562",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 11.234,
+      "done_reason": "stop",
+      "prompt_tokens": 953,
+      "output_tokens": 452,
+      "reanchored_spans": 0,
+      "document_coverage_valid": true,
+      "invalid_entities": 2,
+      "invalid_relations": 1,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "invalid_record": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 0,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt6878306",
+      "request_id": "llm-dev-request:sha256:fe2db6c7668752af981defbbdfb42db4d73a39cdbdbda0a8c8a73e8144530597",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 18.359,
+      "done_reason": "stop",
+      "prompt_tokens": 1128,
+      "output_tokens": 739,
+      "reanchored_spans": 7,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1,
+        "source_guarded": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt4244994",
+      "request_id": "llm-dev-request:sha256:5f62aada726170b164f1a7c20ca75bdc26408ebfe578bbc2c12dc7f701e91174",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 13.532,
+      "done_reason": "stop",
+      "prompt_tokens": 1186,
+      "output_tokens": 541,
+      "reanchored_spans": 3,
+      "document_coverage_valid": true,
+      "invalid_entities": 1,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "source_guarded": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt9243804",
+      "request_id": "llm-dev-request:sha256:000de17bd149c601d562e29757e566d7861a0b96d1815023846d915f05a29eb1",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 19.172,
+      "done_reason": "stop",
+      "prompt_tokens": 906,
+      "output_tokens": 778,
+      "reanchored_spans": 7,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "attribution_needs_review": 2
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt9288822",
+      "request_id": "llm-dev-request:sha256:9423edf2457b1dd05f9f2e7dfa936a606bb21e24da823b6b81144afa25cb13a1",
+      "status": "screened",
+      "response_source": "archived_raw",
+      "reused_from": "MovieKG-Coursework\\outputs\\task2\\expansion50\\llm_development\\ollama_runs\\20261107T065846758959Z\\tt9288822",
+      "elapsed_seconds": 0.0,
+      "done_reason": "stop",
+      "prompt_tokens": 1060,
+      "output_tokens": 704,
+      "reanchored_spans": 7,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "identity_needs_review": 1,
+        "source_guarded": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt9411972",
+      "request_id": "llm-dev-request:sha256:58aa8cddb4d7b59ffe801368e3150e0646e9b1c5434dcf0a20e9779e360e8060",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 20.735,
+      "done_reason": "stop",
+      "prompt_tokens": 1153,
+      "output_tokens": 847,
+      "reanchored_spans": 8,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 2
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt7405458",
+      "request_id": "llm-dev-request:sha256:814813f5ee0a6f8349998b588a661c00224bc6d443a95d9e770a06e6eef4a269",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 15.25,
+      "done_reason": "stop",
+      "prompt_tokens": 1022,
+      "output_tokens": 617,
+      "reanchored_spans": 6,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "source_guarded": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt1016150",
+      "request_id": "llm-dev-request:sha256:442bcc9d8b616865fa39fb29d38ede27aba7e0138a920f1c2f9d7056db5d355b",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 17.235,
+      "done_reason": "stop",
+      "prompt_tokens": 1202,
+      "output_tokens": 698,
+      "reanchored_spans": 7,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt15679400",
+      "request_id": "llm-dev-request:sha256:a855e270d5ee8d47e3d7934bdc2c032e098455b7f6036b721f0385ba420e5dbf",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 21.359,
+      "done_reason": "stop",
+      "prompt_tokens": 1160,
+      "output_tokens": 870,
+      "reanchored_spans": 7,
+      "document_coverage_valid": true,
+      "invalid_entities": 1,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1,
+        "identity_needs_review": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt4593060",
+      "request_id": "llm-dev-request:sha256:4e5ff4d269f265ad9978d86834e390029b0bb5e520aecd6e16d84b37b139fb1c",
+      "status": "screened_with_record_errors",
+      "response_source": "archived_raw",
+      "reused_from": "MovieKG-Coursework\\outputs\\task2\\expansion50\\llm_development\\ollama_runs\\20261107T070611904028Z\\tt4593060",
+      "elapsed_seconds": 0.016,
+      "done_reason": "stop",
+      "prompt_tokens": 1000,
+      "output_tokens": 808,
+      "reanchored_spans": 4,
+      "document_coverage_valid": true,
+      "invalid_entities": 2,
+      "invalid_relations": 1,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "source_guarded": 1,
+        "invalid_record": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt1488589",
+      "request_id": "llm-dev-request:sha256:129907dbdd67d23de8407159054086172d454f3ec40f11b29d99799764cd665d",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 12.0,
+      "done_reason": "stop",
+      "prompt_tokens": 952,
+      "output_tokens": 484,
+      "reanchored_spans": 4,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 0,
+      "relation_outcomes": {
+        "model_uncertain": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 0,
+        "uncertain": 1,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt20215234",
+      "request_id": "llm-dev-request:sha256:fa4dc11145474317916e6a5351b0a03c6118670c5b93c7b7c4560f3ecd5c1f6c",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 11.156,
+      "done_reason": "stop",
+      "prompt_tokens": 913,
+      "output_tokens": 448,
+      "reanchored_spans": 4,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "identity_needs_review": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt23055660",
+      "request_id": "llm-dev-request:sha256:2f21695c10a37d005fe1c31232038f3afc5d7447d5816877e5effbba17b6f2d4",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 13.234,
+      "done_reason": "stop",
+      "prompt_tokens": 946,
+      "output_tokens": 539,
+      "reanchored_spans": 4,
+      "document_coverage_valid": true,
+      "invalid_entities": 1,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt11097384",
+      "request_id": "llm-dev-request:sha256:875db8012971ce4cc6e6599d4ee6649799aeb30944092717d1266bdaeab92b0a",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 13.812,
+      "done_reason": "stop",
+      "prompt_tokens": 852,
+      "output_tokens": 562,
+      "reanchored_spans": 4,
+      "document_coverage_valid": true,
+      "invalid_entities": 1,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt29623480",
+      "request_id": "llm-dev-request:sha256:50f10457e256b5dac338419c6ed5ae77e8d004f350e0d2ebee1e91db751efaed",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 12.328,
+      "done_reason": "stop",
+      "prompt_tokens": 916,
+      "output_tokens": 499,
+      "reanchored_spans": 5,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "identity_needs_review": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt12299608",
+      "request_id": "llm-dev-request:sha256:1ebd3535166ed63a81d6c741a89219fe648877fd3e1e1c804cac58043da8d326",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 12.891,
+      "done_reason": "stop",
+      "prompt_tokens": 941,
+      "output_tokens": 523,
+      "reanchored_spans": 5,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt0899043",
+      "request_id": "llm-dev-request:sha256:913518c6950038d30108fa95d66129369a126f25cdd1dfa4f3d1e211dbde0b1f",
+      "status": "screened",
+      "response_source": "archived_raw",
+      "reused_from": "MovieKG-Coursework\\outputs\\task2\\expansion50\\llm_development\\ollama_runs\\20261107T070611904028Z\\tt0899043",
+      "elapsed_seconds": 0.015,
+      "done_reason": "stop",
+      "prompt_tokens": 959,
+      "output_tokens": 723,
+      "reanchored_spans": 7,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "identity_needs_review": 1,
+        "source_guarded": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt18108824",
+      "request_id": "llm-dev-request:sha256:da543a8c6068e58350380c7fd29094ee3b1f09222efcca206d2cc1d4a114ce91",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 19.297,
+      "done_reason": "stop",
+      "prompt_tokens": 987,
+      "output_tokens": 790,
+      "reanchored_spans": 8,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 2,
+      "raw_supported_relations": 2,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1,
+        "source_guarded": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 2,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt29114029",
+      "request_id": "llm-dev-request:sha256:2288778f234d0509d90bb78129acb102b560b2a4c842a814492972fcb150a397",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 12.984,
+      "done_reason": "stop",
+      "prompt_tokens": 846,
+      "output_tokens": 527,
+      "reanchored_spans": 3,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "identity_needs_review": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt1312221",
+      "request_id": "llm-dev-request:sha256:92b520165c4a9f615342a7de7cec51534b9a55c6ef1abbf5a62784af6b17f3d2",
+      "status": "screened_with_record_errors",
+      "response_source": "new_inference",
+      "elapsed_seconds": 14.375,
+      "done_reason": "stop",
+      "prompt_tokens": 834,
+      "output_tokens": 589,
+      "reanchored_spans": 5,
+      "document_coverage_valid": true,
+      "invalid_entities": 1,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "identity_needs_review": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt10374610",
+      "request_id": "llm-dev-request:sha256:dc750950c42c3ff654c207e04ab519b23c8654dea2bdb7adee9b09e47c8744bb",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 13.047,
+      "done_reason": "stop",
+      "prompt_tokens": 871,
+      "output_tokens": 532,
+      "reanchored_spans": 5,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt12001534",
+      "request_id": "llm-dev-request:sha256:30701cecc83bf51afa064d4e7a922aa8ebab617fb205f870412bb3213405990c",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 11.578,
+      "done_reason": "stop",
+      "prompt_tokens": 932,
+      "output_tokens": 469,
+      "reanchored_spans": 4,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 1,
+      "raw_supported_relations": 1,
+      "relation_outcomes": {
+        "rule_aligned_candidate": 1
+      },
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 1,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt30988739",
+      "request_id": "llm-dev-request:sha256:edbadf282811951b1f3ee103e9b40826564099880a817a76bed77835d66cb53f",
+      "status": "screened_with_record_errors",
+      "response_source": "archived_raw",
+      "reused_from": "MovieKG-Coursework\\outputs\\task2\\expansion50\\llm_development\\ollama_runs\\20261107T070611904028Z\\tt30988739",
+      "elapsed_seconds": 0.016,
+      "done_reason": "stop",
+      "prompt_tokens": 860,
+      "output_tokens": 247,
+      "reanchored_spans": 1,
+      "document_coverage_valid": true,
+      "invalid_entities": 1,
+      "invalid_relations": 0,
+      "raw_relations": 0,
+      "raw_supported_relations": 0,
+      "relation_outcomes": {},
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 0,
+        "uncertain": 0,
+        "negated": 0
+      }
+    },
+    {
+      "movie_id": "tt16311594",
+      "request_id": "llm-dev-request:sha256:294dabeb012b87f34c0ee7ff20fac99f64d7ec75fa2a711b98ab97939f90e8b1",
+      "status": "screened",
+      "response_source": "new_inference",
+      "elapsed_seconds": 4.64,
+      "done_reason": "stop",
+      "prompt_tokens": 914,
+      "output_tokens": 178,
+      "reanchored_spans": 0,
+      "document_coverage_valid": true,
+      "invalid_entities": 0,
+      "invalid_relations": 0,
+      "raw_relations": 0,
+      "raw_supported_relations": 0,
+      "relation_outcomes": {},
+      "semantic_claims_independently_verified": false,
+      "graph_import_performed": false,
+      "relation_status_counts": {
+        "supported": 0,
+        "uncertain": 0,
+        "negated": 0
+      }
+    }
+  ],
+  "graph_import_performed": false,
+  "screen_version": "per-record-source-screen-v1",
+  "rule_archive": {
+    "run_directory": "outputs/task2/expansion50/context_development_v2/runs/20261106T213706Z_a1be8415",
+    "evidence_sha256": "92defe727a3886f5449f112519c98ef7c7dde54ac8668f4e3630c614c93b0e33"
+  },
+  "replay_only": false
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "document_id": "doc:sha256:86b512955c861776726ea26948fb56b45a93c1f3230d824fb96d7f68c7a47121",
+    "movie_id": "tt20194882",
+    "movie_title": "Lonely Planet",
+    "movie_year": 2024,
+    "title": "Lonely Planet (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Lonely_Planet_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Lonely+Planet+%28film%29&oldid=1374024846",
+    "source_revision_id": "1374024846",
+    "retrieved_at_utc": "2026-11-07T08:49:20.617071+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Lonely Planet is a 2024 American romantic drama film written and directed by Susannah Grant. It stars Laura Dern and Liam Hemsworth.\n",
+    "text_sha256": "86b512955c861776726ea26948fb56b45a93c1f3230d824fb96d7f68c7a47121",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt20194882_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 132
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "romantic",
+        "target_url": "https://en.wikipedia.org/wiki/Romance_film",
+        "observed_target_title": "Romance film"
+      },
+      {
+        "anchor_text": "drama film",
+        "target_url": "https://en.wikipedia.org/wiki/Drama_film",
+        "observed_target_title": "Drama film"
+      },
+      {
+        "anchor_text": "Susannah Grant",
+        "target_url": "https://en.wikipedia.org/wiki/Susannah_Grant",
+        "observed_target_title": "Susannah Grant"
+      },
+      {
+        "anchor_text": "Laura Dern",
+        "target_url": "https://en.wikipedia.org/wiki/Laura_Dern",
+        "observed_target_title": "Laura Dern"
+      },
+      {
+        "anchor_text": "Liam Hemsworth",
+        "target_url": "https://en.wikipedia.org/wiki/Liam_Hemsworth",
+        "observed_target_title": "Liam Hemsworth"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt20194882"
+    ],
+    "source_api_response_sha256": "bd147909728fd05e8673f0162334cadea0c705372f3d9813d9d0f8c4c056ada4",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:796911b072855a1a9eaec7e917ab25767487c48b36babb35b48684b9b2a83998",
+    "movie_id": "tt20194882",
+    "movie_title": "Lonely Planet",
+    "movie_year": 2024,
+    "title": "Lonely Planet (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Lonely_Planet_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Lonely+Planet+%28film%29&oldid=1374024846",
+    "source_revision_id": "1374024846",
+    "retrieved_at_utc": "2026-11-07T08:49:20.617071+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Highly successful writer Katherine Loewe travels to a writer's retreat in an exotic Moroccan mountain resort to finish her latest novel. Though normally prolific, she finds herself struggling after breaking up with her sculptor partner, who wants her to move out of his idyllic farmhouse after living together for fourteen years.\n",
+    "text_sha256": "796911b072855a1a9eaec7e917ab25767487c48b36babb35b48684b9b2a83998",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt20194882_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 1",
+        "local_start": 0,
+        "local_end": 329
+      }
+    ],
+    "body_links": [],
+    "observed_imdb_ids": [
+      "tt20194882"
+    ],
+    "source_api_response_sha256": "bd147909728fd05e8673f0162334cadea0c705372f3d9813d9d0f8c4c056ada4",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:463fd70ff24c2c6c5061ad9fddef02472b6af3419deeaaf81130fafee9175d14",
+    "movie_id": "tt20194882",
+    "movie_title": "Lonely Planet",
+    "movie_year": 2024,
+    "title": "Lonely Planet (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/Lonely_Planet_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Lonely+Planet+%28film%29&oldid=1374024846",
+    "source_revision_id": "1374024846",
+    "retrieved_at_utc": "2026-11-07T08:49:20.617071+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Other guests include the insecure and much younger Lily Kemp, whose debut novel has received critical and financial success. She has asked her finance manager boyfriend Owen Brophy to accompany her.\n",
+    "text_sha256": "463fd70ff24c2c6c5061ad9fddef02472b6af3419deeaaf81130fafee9175d14",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt20194882_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 198
+      }
+    ],
+    "body_links": [],
+    "observed_imdb_ids": [
+      "tt20194882"
+    ],
+    "source_api_response_sha256": "bd147909728fd05e8673f0162334cadea0c705372f3d9813d9d0f8c4c056ada4",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

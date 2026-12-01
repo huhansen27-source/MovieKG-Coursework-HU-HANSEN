@@ -1,0 +1,14 @@
+{
+  "run_id": "20261106T204851388309Z",
+  "counters": {
+    "nodes_created": 12,
+    "relationships_created": 13
+  },
+  "counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 19,
+    "BASED_ON": 21
+  }
+}

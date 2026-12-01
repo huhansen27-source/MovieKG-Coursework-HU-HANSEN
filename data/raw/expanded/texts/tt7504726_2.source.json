@@ -1,0 +1,59 @@
+{
+  "document_id": "doc:sha256:cdf5c8f8652fdb1b00b9997cafc106118e5c26672c0accea8248ba8f27cc2579",
+  "movie_id": "tt7504726",
+  "movie_title": "The Call of the Wild",
+  "movie_year": 2020,
+  "title": "The Call of the Wild (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild_(2020_film)",
+  "source_revision_id": "1378963061",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Call+of+the+Wild+%282020+film%29&oldid=1378963061",
+  "retrieved_at_utc": "2026-10-23T21:48:22.643455+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "cdf5c8f8652fdb1b00b9997cafc106118e5c26672c0accea8248ba8f27cc2579",
+  "text": "During the late 19th century, Buck, a large, gentle mix of Saint Bernard and Scotch Shepherd, lives contentedly with his master, Judge Miller, in Santa Clara, California. One night, Buck is abducted and shipped to the Yukon aboard a freighter to be sold. During the voyage, a crew member beats him with a club to enforce discipline. Once in Alaska, an elderly frontiersman named John Thornton drops his harmonica which Buck retrieves for him, moments before being sold to Perrault and his partner Francoise for their dog sled to deliver mail across the Yukon. Perrault hopes that with Buck, he can make the long trek to the mail depot before the deadline. Buck is introduced to the other dogs; Dolly, Pike, Jo, Billie, Dub, Dave, Sol-leks, and the pack leader, a husky named Spitz.\n",
+  "local_text_path": "data/raw/expanded/texts/tt7504726_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 2",
+      "local_start": 0,
+      "local_end": 781
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "late 19th century",
+      "target_url": "https://en.wikipedia.org/wiki/Gold_rush",
+      "observed_target_title": "Gold rush"
+    },
+    {
+      "anchor_text": "Santa Clara, California",
+      "target_url": "https://en.wikipedia.org/wiki/Santa_Clara,_California",
+      "observed_target_title": "Santa Clara, California"
+    },
+    {
+      "anchor_text": "Yukon",
+      "target_url": "https://en.wikipedia.org/wiki/Yukon",
+      "observed_target_title": "Yukon"
+    },
+    {
+      "anchor_text": "Alaska",
+      "target_url": "https://en.wikipedia.org/wiki/Alaska",
+      "observed_target_title": "Alaska"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "2491f69384d6914f53a384018be5942d56679b64ce4be29af2a6c371bd11f683",
+  "observed_imdb_ids": [
+    "tt7504726"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

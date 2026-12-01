@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d",
+    "original": [
+      0,
+      26
+    ],
+    "grounded": [
+      0,
+      18
+    ],
+    "text": "The Room Next Door",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d",
+    "original": [
+      143,
+      179
+    ],
+    "grounded": [
+      188,
+      214
+    ],
+    "text": "What Are You Going Through",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d",
+    "original": [
+      127,
+      179
+    ],
+    "grounded": [
+      164,
+      230
+    ],
+    "text": "based on the 2020 novel What Are You Going Through by Sigrid Nunez",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:e9c72140c4f376274edc6b9ba2121855b751de094f422e0684b7277b17a00b2d",
+    "original": [
+      143,
+      179
+    ],
+    "grounded": [
+      188,
+      214
+    ],
+    "text": "What Are You Going Through",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:b679b95c71c13acd3fb2cb917e742031a1ff8ca28776b880f5c994cc8628ee1e",
+    "original": [
+      109,
+      135
+    ],
+    "grounded": [
+      151,
+      169
+    ],
+    "text": "The Room Next Door",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

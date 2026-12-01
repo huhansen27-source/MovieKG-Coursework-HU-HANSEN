@@ -1,0 +1,44 @@
+[
+  {
+    "document_id": "doc:sha256:01045748a19295b694ca3c2a48321717e28167c760ecf3cd48a8a95d8a92904b",
+    "original": [
+      163,
+      208
+    ],
+    "grounded": [
+      168,
+      253
+    ],
+    "text": "The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:01045748a19295b694ca3c2a48321717e28167c760ecf3cd48a8a95d8a92904b",
+    "original": [
+      156,
+      208
+    ],
+    "grounded": [
+      145,
+      253
+    ],
+    "text": "based on the 2004 book The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:01045748a19295b694ca3c2a48321717e28167c760ecf3cd48a8a95d8a92904b",
+    "original": [
+      156,
+      208
+    ],
+    "grounded": [
+      145,
+      253
+    ],
+    "text": "based on the 2004 book The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

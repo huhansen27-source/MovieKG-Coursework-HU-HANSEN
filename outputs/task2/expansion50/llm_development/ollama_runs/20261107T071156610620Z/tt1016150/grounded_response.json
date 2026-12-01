@@ -1,0 +1,90 @@
+{
+  "movie_id": "tt1016150",
+  "documents": [
+    {
+      "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 30,
+          "text": "All Quiet on the Western Front",
+          "canonical_title": "All Quiet on the Western Front",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 40,
+          "end": 62,
+          "text": "Im Westen nichts Neues",
+          "canonical_title": "All Quiet on the Western Front",
+          "author": null,
+          "kind": "novel"
+        },
+        {
+          "entity_type": "Work",
+          "start": 70,
+          "end": 93,
+          "text": "Nothing New in the West",
+          "canonical_title": "All Quiet on the Western Front",
+          "author": null,
+          "kind": "novel"
+        },
+        {
+          "entity_type": "Work",
+          "start": 0,
+          "end": 30,
+          "text": "All Quiet on the Western Front",
+          "canonical_title": "All Quiet on the Western Front",
+          "author": "Erich Maria Remarque",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt1016150",
+          "work_title": "All Quiet on the Western Front",
+          "work_author": "Erich Maria Remarque",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 132,
+            "end": 196,
+            "text": "based on the 1929 novel of the same name by Erich Maria Remarque"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:892f4c8cdd38a1d1c0efcad3eff6a1ec8b1f4146f893060029dac46315ef039b",
+              "start": 0,
+              "end": 30,
+              "text": "All Quiet on the Western Front"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:8c9495e4081bdb1935c05c7842f87d7ff8a085af3e61e78f5c36fb24b102a7f1",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:acdc1eb5fc32f63f673af1dff32623dbd53f5b215864b2043d077b08023669e3",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 153,
+          "end": 161,
+          "text": "the book",
+          "canonical_title": null,
+          "author": null,
+          "kind": "novel"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

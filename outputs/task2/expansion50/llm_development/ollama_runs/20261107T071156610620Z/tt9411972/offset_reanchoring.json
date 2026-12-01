@@ -1,0 +1,114 @@
+[
+  {
+    "document_id": "doc:sha256:72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+    "original": [
+      0,
+      35
+    ],
+    "grounded": [
+      0,
+      23
+    ],
+    "text": "Where the Crawdads Sing",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+    "original": [
+      73,
+      98
+    ],
+    "grounded": [
+      75,
+      100
+    ],
+    "text": "2018 novel by Delia Owens",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+    "original": [
+      36,
+      71
+    ],
+    "grounded": [
+      62,
+      100
+    ],
+    "text": "based on the 2018 novel by Delia Owens",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:72e5740b403d17628ddef27a63abb047565f04ec0912226efce504ac28b5b383",
+    "original": [
+      36,
+      71
+    ],
+    "grounded": [
+      62,
+      100
+    ],
+    "text": "based on the 2018 novel by Delia Owens",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:d45efc0d253c370a8e5ddc096b106f43dc6cf5276d1de251a02d4dc380c3e487",
+    "original": [
+      345,
+      369
+    ],
+    "grounded": [
+      412,
+      423
+    ],
+    "text": "\"Kya\" Clark",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:e12c669607d3bab7606751af8f5a3bd6931cf81e3fdd6590979f8804321abfb4",
+    "original": [
+      104,
+      129
+    ],
+    "grounded": [
+      101,
+      156
+    ],
+    "text": "Delia Owens' best-selling novel Where the Crawdads Sing",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:e12c669607d3bab7606751af8f5a3bd6931cf81e3fdd6590979f8804321abfb4",
+    "original": [
+      86,
+      143
+    ],
+    "grounded": [
+      72,
+      156
+    ],
+    "text": "adapt the film adaptation of Delia Owens' best-selling novel Where the Crawdads Sing",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:e12c669607d3bab7606751af8f5a3bd6931cf81e3fdd6590979f8804321abfb4",
+    "original": [
+      86,
+      143
+    ],
+    "grounded": [
+      72,
+      156
+    ],
+    "text": "adapt the film adaptation of Delia Owens' best-selling novel Where the Crawdads Sing",
+    "record_type": "relations",
+    "raw_index": 0
+  }
+]

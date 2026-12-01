@@ -1,0 +1,9 @@
+﻿director_id,director_name,movie_id,movie_title,year,work_id,work_title,author,evidence_id
+nm0102873,Harry Bradbeer,tt7846844,Enola Holmes,2020,work:nancy-springer:the-case-of-the-missing-marquess,The Case of the Missing Marquess,Nancy Springer,evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391
+nm0178376,Scott Cooper,tt14138650,The Pale Blue Eye,2022,work:louis-bayard:the-pale-blue-eye,The Pale Blue Eye,Louis Bayard,evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d
+nm0339030,Paul Greengrass,tt6878306,News of the World,2020,work:paulette-jiles:news-of-the-world,News of the World,Paulette Jiles,evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19
+nm0898288,Denis Villeneuve,tt1160419,Dune: Part One,2021,work:frank-herbert:dune,Dune,Frank Herbert,evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb
+nm0898288,Denis Villeneuve,tt15239678,Dune: Part Two,2024,work:frank-herbert:dune,Dune,Frank Herbert,evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec
+nm1023919,Ramin Bahrani,tt6571548,The White Tiger,2021,work:aravind-adiga:the-white-tiger,The White Tiger,Aravind Adiga,evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f
+nm1296554,Ben Wheatley,tt2235695,Rebecca,2020,work:daphne-du-maurier:rebecca,Rebecca,Daphne du Maurier,evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1
+nm3229507,Olivia Newman,tt9411972,Where the Crawdads Sing,2022,work:delia-owens:where-the-crawdads-sing,Where the Crawdads Sing,Delia Owens,evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589

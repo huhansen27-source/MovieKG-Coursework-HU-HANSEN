@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "run_id": "20261106T204851388309Z",
+  "database": "neo4j",
+  "before_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 7,
+    "BASED_ON": 8
+  },
+  "after_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 19,
+    "BASED_ON": 21
+  },
+  "created": {
+    "nodes_created": 12,
+    "relationships_created": 13
+  },
+  "repeated_created": {
+    "nodes_created": 0,
+    "relationships_created": 0
+  },
+  "approved_facts": 13,
+  "distinct_reviewed_works": 12,
+  "fixed_questions": [
+    {
+      "question": "Q1",
+      "before_rows": 15,
+      "after_rows": 15,
+      "unchanged": true
+    },
+    {
+      "question": "Q2",
+      "before_rows": 15,
+      "after_rows": 15,
+      "unchanged": true
+    },
+    {
+      "question": "Q3",
+      "before_rows": 9,
+      "after_rows": 9,
+      "unchanged": true
+    },
+    {
+      "question": "Q4",
+      "before_rows": 2,
+      "after_rows": 2,
+      "unchanged": true
+    },
+    {
+      "question": "Q5",
+      "before_rows": 1,
+      "after_rows": 1,
+      "unchanged": true
+    }
+  ],
+  "expanded_questions": [
+    {
+      "question": "Q4_all_corpus_directors",
+      "before_rows": 8,
+      "after_rows": 23
+    },
+    {
+      "question": "Q5_all_corpus_shared_works",
+      "before_rows": 1,
+      "after_rows": 2
+    }
+  ],
+  "independent_source_join_checks_passed": true,
+  "structured_full_content_preserved": true,
+  "frozen_evaluation_unchanged": true,
+  "method": "Human-confirmed development curation; not frozen extractor predictions.",
+  "scope": "Corpus-only Q4 lists all directors; original Denis Villeneuve Q4 and Dune-only Q5 remain unchanged. Missing edges are not negative real-world claims."
+}

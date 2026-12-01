@@ -1,0 +1,62 @@
+{
+  "movie_id": "tt9214832",
+  "documents": [
+    {
+      "document_id": "doc:sha256:52c5c799052c7b5af3089e16d9f80dbf7d27b7b9a06c11da9b7e95fd6dcb9024",
+      "entities": [
+        {
+          "entity_type": "Movie",
+          "start": 0,
+          "end": 4,
+          "text": "Emma",
+          "canonical_title": "Emma.",
+          "author": null,
+          "kind": "film"
+        },
+        {
+          "entity_type": "Work",
+          "start": 147,
+          "end": 152,
+          "text": "novel",
+          "canonical_title": "Emma",
+          "author": "Jane Austen",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt9214832",
+          "work_title": "Emma",
+          "work_author": "Jane Austen",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 129,
+            "end": 167,
+            "text": "based on the 1815 novel by Jane Austen"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:52c5c799052c7b5af3089e16d9f80dbf7d27b7b9a06c11da9b7e95fd6dcb9024",
+              "start": 147,
+              "end": 152,
+              "text": "novel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:66e0f568016c21f8c9ee4ccab73fd8e2166686b2b8784a5229032498a5ef5e02",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:05df822af3ce0628d8f21b9966b1d08de6fc0e5e9a3744bffdd37003e25ef778",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

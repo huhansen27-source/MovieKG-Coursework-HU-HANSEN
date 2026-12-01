@@ -1,0 +1,134 @@
+{
+  "document_id": "doc:sha256:39138a79167a45b5c3cc1bd9772c324c44d19b9008e196114ef5fc7143ee5217",
+  "movie_id": "tt10545296",
+  "movie_title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "movie_year": 2023,
+  "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_The_Ballad_of_Songbirds_&_Snakes",
+  "source_revision_id": "1381581975",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Hunger+Games%3A+The+Ballad+of+Songbirds+%26+Snakes&oldid=1381581975",
+  "retrieved_at_utc": "2026-10-23T21:48:07.211886+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "39138a79167a45b5c3cc1bd9772c324c44d19b9008e196114ef5fc7143ee5217",
+  "text": "The Hunger Games: The Ballad of Songbirds & Snakes is a 2023 American dystopian film produced and directed by Francis Lawrence from a screenplay by Michael Lesslie and Michael Arndt, based on the 2020 novel The Ballad of Songbirds and Snakes by Suzanne Collins. It serves as a prequel to The Hunger Games (2012) and the fifth installment in The Hunger Games film series. The film stars Tom Blyth, Rachel Zegler, Hunter Schafer, Jason Schwartzman, Peter Dinklage, Josh Andrés Rivera and Viola Davis. In the film, Coriolanus Snow (Blyth) is called on to mentor Lucy Gray Baird (Zegler), a Games tribute, as he seeks to restore his family's prosperity in Panem.\n",
+  "local_text_path": "data/raw/expanded/texts/tt10545296_1.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 658
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "dystopian film",
+      "target_url": "https://en.wikipedia.org/wiki/Dystopian_film",
+      "observed_target_title": "Dystopian film"
+    },
+    {
+      "anchor_text": "Francis Lawrence",
+      "target_url": "https://en.wikipedia.org/wiki/Francis_Lawrence",
+      "observed_target_title": "Francis Lawrence"
+    },
+    {
+      "anchor_text": "Michael Lesslie",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Lesslie",
+      "observed_target_title": "Michael Lesslie"
+    },
+    {
+      "anchor_text": "Michael Arndt",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Arndt",
+      "observed_target_title": "Michael Arndt"
+    },
+    {
+      "anchor_text": "The Ballad of Songbirds and Snakes",
+      "target_url": "https://en.wikipedia.org/wiki/The_Ballad_of_Songbirds_and_Snakes",
+      "observed_target_title": "The Ballad of Songbirds and Snakes"
+    },
+    {
+      "anchor_text": "Suzanne Collins",
+      "target_url": "https://en.wikipedia.org/wiki/Suzanne_Collins",
+      "observed_target_title": "Suzanne Collins"
+    },
+    {
+      "anchor_text": "prequel",
+      "target_url": "https://en.wikipedia.org/wiki/Prequel",
+      "observed_target_title": "Prequel"
+    },
+    {
+      "anchor_text": "The Hunger Games",
+      "target_url": "https://en.wikipedia.org/wiki/The_Hunger_Games_(film)",
+      "observed_target_title": "The Hunger Games (film)"
+    },
+    {
+      "anchor_text": "The Hunger Games film series",
+      "target_url": "https://en.wikipedia.org/wiki/The_Hunger_Games_(franchise)",
+      "observed_target_title": "The Hunger Games (franchise)"
+    },
+    {
+      "anchor_text": "Tom Blyth",
+      "target_url": "https://en.wikipedia.org/wiki/Tom_Blyth",
+      "observed_target_title": "Tom Blyth"
+    },
+    {
+      "anchor_text": "Rachel Zegler",
+      "target_url": "https://en.wikipedia.org/wiki/Rachel_Zegler",
+      "observed_target_title": "Rachel Zegler"
+    },
+    {
+      "anchor_text": "Hunter Schafer",
+      "target_url": "https://en.wikipedia.org/wiki/Hunter_Schafer",
+      "observed_target_title": "Hunter Schafer"
+    },
+    {
+      "anchor_text": "Jason Schwartzman",
+      "target_url": "https://en.wikipedia.org/wiki/Jason_Schwartzman",
+      "observed_target_title": "Jason Schwartzman"
+    },
+    {
+      "anchor_text": "Peter Dinklage",
+      "target_url": "https://en.wikipedia.org/wiki/Peter_Dinklage",
+      "observed_target_title": "Peter Dinklage"
+    },
+    {
+      "anchor_text": "Josh Andrés Rivera",
+      "target_url": "https://en.wikipedia.org/wiki/Josh_Andr%C3%A9s_Rivera",
+      "observed_target_title": "Josh Andrés Rivera"
+    },
+    {
+      "anchor_text": "Viola Davis",
+      "target_url": "https://en.wikipedia.org/wiki/Viola_Davis",
+      "observed_target_title": "Viola Davis"
+    },
+    {
+      "anchor_text": "Coriolanus Snow",
+      "target_url": "https://en.wikipedia.org/wiki/Coriolanus_Snow",
+      "observed_target_title": "Coriolanus Snow"
+    },
+    {
+      "anchor_text": "Lucy Gray Baird",
+      "target_url": "https://en.wikipedia.org/wiki/Lucy_Gray_Baird",
+      "observed_target_title": "Lucy Gray Baird"
+    },
+    {
+      "anchor_text": "Panem",
+      "target_url": "https://en.wikipedia.org/wiki/Panem",
+      "observed_target_title": "Panem"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "5ee2d1ccf34b588def1b7e277c4c1abb92d5f2af5053e386a9c6c673e36e4589",
+  "observed_imdb_ids": [
+    "tt10545296"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

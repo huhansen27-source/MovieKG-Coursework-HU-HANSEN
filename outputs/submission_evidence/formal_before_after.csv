@@ -1,0 +1,6 @@
+﻿question,baseline_rows,current_rows,same_rows
+Q1,15,15,True
+Q2,15,15,True
+Q3,9,9,True
+Q4,0,2,False
+Q5,0,1,False

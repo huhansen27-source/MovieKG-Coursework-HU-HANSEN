@@ -1,0 +1,53 @@
+{
+  "movie_id": "tt4244994",
+  "documents": [
+    {
+      "document_id": "doc:sha256:01045748a19295b694ca3c2a48321717e28167c760ecf3cd48a8a95d8a92904b",
+      "entities": [
+        {
+          "entity_type": "Work",
+          "start": 168,
+          "end": 253,
+          "text": "The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France",
+          "canonical_title": "The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France",
+          "author": "Eric Jager",
+          "kind": "novel"
+        }
+      ],
+      "relations": [
+        {
+          "relation_type": "BASED_ON",
+          "status": "supported",
+          "subject_movie_id": "tt4244994",
+          "work_title": "The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France",
+          "work_author": "Eric Jager",
+          "work_kind": "novel",
+          "qualifier": null,
+          "evidence": {
+            "start": 145,
+            "end": 253,
+            "text": "based on the 2004 book The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France"
+          },
+          "identity_context": [
+            {
+              "document_id": "doc:sha256:01045748a19295b694ca3c2a48321717e28167c760ecf3cd48a8a95d8a92904b",
+              "start": 145,
+              "end": 253,
+              "text": "based on the 2004 book The Last Duel: A True Story of Crime, Scandal, and Trial by Combat in Medieval France"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc:sha256:a9bbbb3db07a62677458b275cd1aa03c1ee70b580603f9ec1a694e795d99cd00",
+      "entities": [],
+      "relations": []
+    },
+    {
+      "document_id": "doc:sha256:fde9bf2dc9141b1bc4b1b23256113d5be1908b013124a688db0ba3dec68d964d",
+      "entities": [],
+      "relations": []
+    }
+  ]
+}

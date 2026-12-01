@@ -1,0 +1,128 @@
+[
+  {
+    "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+    "original": [
+      0,
+      15
+    ],
+    "grounded": [
+      0,
+      14
+    ],
+    "text": "Dune: Part One",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+    "original": [
+      62,
+      70
+    ],
+    "grounded": [
+      64,
+      74
+    ],
+    "text": "1965 novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+    "original": [
+      52,
+      60
+    ],
+    "grounded": [
+      64,
+      74
+    ],
+    "text": "1965 novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+    "original": [
+      47,
+      83
+    ],
+    "grounded": [
+      16,
+      91
+    ],
+    "text": "It is the first of a two-part adaptation of the 1965 novel by Frank Herbert",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9",
+    "original": [
+      0,
+      15
+    ],
+    "grounded": [
+      26,
+      40
+    ],
+    "text": "Dune: Part One",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9",
+    "original": [
+      124,
+      132
+    ],
+    "grounded": [
+      237,
+      247
+    ],
+    "text": "1965 novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9",
+    "original": [
+      116,
+      124
+    ],
+    "grounded": [
+      237,
+      247
+    ],
+    "text": "1965 novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9",
+    "original": [
+      108,
+      144
+    ],
+    "grounded": [
+      189,
+      264
+    ],
+    "text": "It is the first of a two-part adaptation of the 1965 novel by Frank Herbert",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:c6cf6b54b986f52924ed85aa1182e2fa25d17a54ce58af6f534cabd940108a5f",
+    "original": [
+      28,
+      36
+    ],
+    "grounded": [
+      45,
+      55
+    ],
+    "text": "novel Dune",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

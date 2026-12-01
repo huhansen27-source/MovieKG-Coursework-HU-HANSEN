@@ -1,0 +1,41 @@
+{
+  "backup": {
+    "inspection": "|                                                                                                                                       FILE | DATABASE |                          DATABASE ID |          TIME (UTC) | FULL | COMPRESSED | LOWEST TX | HIGHEST TX | STORE ID HASH | RECOVERED |\n| file:///D:/gpt/2026-10-23/https-github-com-huhansen27-source-movie/neo4j-backup-verified-20261109T200054Z/neo4j-2026-11-09T20-01-02.backup |    neo4j | 733e4dd6-0526-4e86-9555-205fef8c261e | 2026-11-09T20:01:02 | true |       true |         1 |        713 |     622076457 |      true |",
+    "artifact": "neo4j-2026-11-09T20-01-02.backup",
+    "bytes": 42892569,
+    "sha256": "8776df01692629ada816f052310b178089727c99a09a74dfaf075c80f96a8d1c",
+    "database": "neo4j"
+  },
+  "backup_path": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\neo4j-backup-verified-20261109T200054Z\\neo4j-2026-11-09T20-01-02.backup",
+  "input_sha256": "721ed3d740f3b03b7aca84da23af879000638e5586af2e270fcd43817dafe1bb",
+  "movie_ids_matched": 25,
+  "existing_input_pairs": 24,
+  "before": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 23,
+    "BASED_ON": 25
+  },
+  "after": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24,
+    "BASED_ON": 26
+  },
+  "applied": {
+    "nodes_created": 1,
+    "relationships_created": 1,
+    "properties_set": 111
+  },
+  "repeat": {
+    "nodes_created": 0,
+    "relationships_created": 0,
+    "properties_set": 0
+  },
+  "final_query": "MATCH ()-[r:BASED_ON]->() RETURN count(r) AS total_relations",
+  "result": {
+    "total_relations": 26
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+    "original": [
+      0,
+      13
+    ],
+    "grounded": [
+      0,
+      12
+    ],
+    "text": "'Salem's Lot",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+    "original": [
+      96,
+      105
+    ],
+    "grounded": [
+      115,
+      120
+    ],
+    "text": "novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+    "original": [
+      96,
+      105
+    ],
+    "grounded": [
+      115,
+      120
+    ],
+    "text": "novel",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:a667a5bdc37a706dccb73478348a6490addb21c66fdd569eacdf38ff1769af3e",
+    "original": [
+      83,
+      105
+    ],
+    "grounded": [
+      97,
+      136
+    ],
+    "text": "based on the 1975 novel by Stephen King",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:2143abe8c695aaf8231bd3d71d247f5c0436ead67dcaa0f9c832a87e65fb8e42",
+    "original": [
+      0,
+      13
+    ],
+    "grounded": [
+      0,
+      12
+    ],
+    "text": "'Salem's Lot",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-10-23T21:05:10.175565+00:00",
+  "database": "neo4j",
+  "sample_design": "Purposive development check: five pilot films, five anchor people, ten principal participation facts. Not a random accuracy estimate or held-out evaluation.",
+  "rows": 30,
+  "automatic_agreements": 30,
+  "human_review_complete": true,
+  "provenance": "Original project CSV record numbers (header is record 1); database values queried independently.",
+  "limitation": "An assistant-generated comparison worksheet is not completed human annotation.",
+  "human_approved_rows": 30,
+  "human_review_updated_at_utc": "2026-10-24T09:43:19.003476+00:00",
+  "human_review_note": "All 30 sampled facts approved by HANSEN HU through explicit chat confirmations of displayed source records and saved graph audit values. This checks sampled import fidelity, not external factual accuracy. No fresh live graph verification is claimed."
+}

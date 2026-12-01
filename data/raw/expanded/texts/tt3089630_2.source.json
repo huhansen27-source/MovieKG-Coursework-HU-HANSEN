@@ -1,0 +1,59 @@
+{
+  "document_id": "doc:sha256:f7e43ac781fd7cf229662cca0d01dc7ce229978165d37fb1ceb5a9a3c116990c",
+  "movie_id": "tt3089630",
+  "movie_title": "Artemis Fowl",
+  "movie_year": 2020,
+  "title": "Artemis Fowl (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Artemis_Fowl_(film)",
+  "source_revision_id": "1379758493",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Artemis+Fowl+%28film%29&oldid=1379758493",
+  "retrieved_at_utc": "2026-10-23T21:48:38.065717+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "f7e43ac781fd7cf229662cca0d01dc7ce229978165d37fb1ceb5a9a3c116990c",
+  "text": "On the coast of Ireland, a media frenzy descends on Fowl Manor, where a stolen collection of world-famous relics is linked to wealthy businessman, Artemis Fowl I. Arrested at the manor, Mulch Diggums is interrogated by British intelligence and claims that his employer has stolen the powerful \"Aculos\". Offering to prove the existence of magic, Diggums tells the story of Artemis Fowl Jr.\n",
+  "local_text_path": "data/raw/expanded/texts/tt3089630_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 3",
+      "local_start": 0,
+      "local_end": 388
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "relics",
+      "target_url": "https://en.wikipedia.org/wiki/Relics",
+      "observed_target_title": "Relics"
+    },
+    {
+      "anchor_text": "Mulch Diggums",
+      "target_url": "https://en.wikipedia.org/wiki/Mulch_Diggums",
+      "observed_target_title": "Mulch Diggums"
+    },
+    {
+      "anchor_text": "British intelligence",
+      "target_url": "https://en.wikipedia.org/wiki/British_intelligence_agencies",
+      "observed_target_title": "British intelligence agencies"
+    },
+    {
+      "anchor_text": "Artemis Fowl Jr",
+      "target_url": "https://en.wikipedia.org/wiki/Artemis_Fowl_II",
+      "observed_target_title": "Artemis Fowl II"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "ba0a298642b8825396f8ec8c0730b607314d693cfd30743bc4f5e0077f6e2d17",
+  "observed_imdb_ids": [
+    "tt3089630"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

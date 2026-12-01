@@ -1,0 +1,58 @@
+[
+  {
+    "document_id": "doc:sha256:2decd324025367fc02b7dca48cd40efdc573723b553d7c4c5112c3912d8b4f51",
+    "original": [
+      134,
+      162
+    ],
+    "grounded": [
+      155,
+      182
+    ],
+    "text": "The Adventures of Pinocchio",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:2decd324025367fc02b7dca48cd40efdc573723b553d7c4c5112c3912d8b4f51",
+    "original": [
+      128,
+      162
+    ],
+    "grounded": [
+      155,
+      182
+    ],
+    "text": "The Adventures of Pinocchio",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:2decd324025367fc02b7dca48cd40efdc573723b553d7c4c5112c3912d8b4f51",
+    "original": [
+      134,
+      162
+    ],
+    "grounded": [
+      155,
+      182
+    ],
+    "text": "The Adventures of Pinocchio",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:0b2633d0fc1cb6e7d768b9104a155d1d13a8e323c1a70a5557ca94639695c819",
+    "original": [
+      46,
+      75
+    ],
+    "grounded": [
+      70,
+      97
+    ],
+    "text": "The Adventures of Pinocchio",
+    "record_type": "entities",
+    "raw_index": 1
+  }
+]

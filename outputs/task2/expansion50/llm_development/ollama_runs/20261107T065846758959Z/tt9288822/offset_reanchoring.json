@@ -1,0 +1,86 @@
+[
+  {
+    "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+    "original": [
+      0,
+      16
+    ],
+    "grounded": [
+      0,
+      10
+    ],
+    "text": "The Wonder"
+  },
+  {
+    "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+    "original": [
+      124,
+      135
+    ],
+    "grounded": [
+      0,
+      10
+    ],
+    "text": "The Wonder"
+  },
+  {
+    "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+    "original": [
+      106,
+      135
+    ],
+    "grounded": [
+      141,
+      193
+    ],
+    "text": "based on the 2016 novel of the same name by Donoghue"
+  },
+  {
+    "document_id": "doc:sha256:8d44eef4bb213879ae062ed4a2e561d0f1a7d54d0c3b3cb7c859e97c52703f56",
+    "original": [
+      124,
+      135
+    ],
+    "grounded": [
+      0,
+      10
+    ],
+    "text": "The Wonder"
+  },
+  {
+    "document_id": "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f",
+    "original": [
+      96,
+      107
+    ],
+    "grounded": [
+      105,
+      115
+    ],
+    "text": "The Wonder"
+  },
+  {
+    "document_id": "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f",
+    "original": [
+      76,
+      107
+    ],
+    "grounded": [
+      73,
+      115
+    ],
+    "text": "Sebastián Lelio's adaptation of The Wonder"
+  },
+  {
+    "document_id": "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f",
+    "original": [
+      96,
+      107
+    ],
+    "grounded": [
+      105,
+      115
+    ],
+    "text": "The Wonder"
+  }
+]

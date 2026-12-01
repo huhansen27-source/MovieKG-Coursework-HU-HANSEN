@@ -1,0 +1,77 @@
+{
+  "status": "development_run_complete",
+  "run_id": "20261106T213706Z_a1be8415",
+  "run_directory": "outputs/task2/expansion50/context_development_v2/runs/20261106T213706Z_a1be8415",
+  "method_version": "2.0.0-dev3",
+  "documents": 96,
+  "development_films": 30,
+  "raw_candidates": 48,
+  "decisions": {
+    "accepted": 33,
+    "unresolved": 13,
+    "rejected": 2
+  },
+  "distinct_accepted_pairs": 25,
+  "human_positive_seed_pair_overlap": 17,
+  "human_positive_seed_pairs": 17,
+  "positive_overlap_is_not_recall": true,
+  "exact_replay_passed": true,
+  "unresolved_reason_counts": {
+    "movie_subject_not_explicitly_anchored": 6,
+    "indirect_remake_chain_only": 2,
+    "work_identity_or_novel_type_not_supported": 1,
+    "development_stage_identity_requires_review": 4
+  },
+  "protected_uncertain_examples": [
+    {
+      "review_item": "improved_012",
+      "document_id": "doc:sha256:916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+      "decisions": [
+        {
+          "cue": "based on",
+          "status": "unresolved",
+          "reason": "indirect_remake_chain_only"
+        }
+      ]
+    },
+    {
+      "review_item": "improved_017",
+      "document_id": "doc:sha256:2decd324025367fc02b7dca48cd40efdc573723b553d7c4c5112c3912d8b4f51",
+      "decisions": [
+        {
+          "cue": "based on",
+          "status": "unresolved",
+          "reason": "indirect_remake_chain_only"
+        }
+      ]
+    },
+    {
+      "review_item": "improved_025",
+      "document_id": "doc:sha256:88fe38f6b369024e499e16c839ed8012169c3ffdc0e0d80e353fc4553541ea49",
+      "decisions": [
+        {
+          "cue": "adaptation of",
+          "status": "unresolved",
+          "reason": "development_stage_identity_requires_review"
+        }
+      ]
+    }
+  ],
+  "graph_import_performed": false,
+  "llm_calls": 0,
+  "evaluation_texts_accessed": false,
+  "controlled_comparison": false,
+  "changes": "Sentence segmentation, cue vocabulary, contextual movie/work matching and development entity reference enrichment all changed. Do not attribute any gain to one isolated component.",
+  "metrics": null,
+  "limitations": "Development only. Seed positives are incomplete and are used for tuning. No independent precision/recall/F1 or superiority claim.",
+  "hashes": {
+    "input_documents.jsonl": "676d40fe778dfdb27b83eefebb4f921647709b3f63733dfc4650075dcda85535",
+    "input_work_registry.jsonl": "8d51ffdd2a21241ed218457403ece4dc283a505a4160cf7749a46ac82e554674",
+    "input_non_novel_types.json": "33d654fdef5f094167de575af91065b4da09a620f656b9b85f567aafdd53c7bd",
+    "movie_snapshot.json": "42307d5490bdf42105c0de3164101046685df5918e21cd172c42b2f90e0433c5",
+    "raw_candidates.jsonl": "54c9806b63f5b2ced8c15b4e0fcc8aac2a72d04581f8a1fb62cf5e58534ff045",
+    "evidence.jsonl": "92defe727a3886f5449f112519c98ef7c7dde54ac8668f4e3630c614c93b0e33",
+    "context_extraction_v2.py": "7e6ffe64ebe173e170382ffde3c696775dcf3c77f68cd183206a0631fa76980b",
+    "text_extraction.py": "38ce3117a3d946e63a4aee1db4191c9d03ff83b3d3298639823e0f849a9572d4"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "document_id": "doc:sha256:97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+  "movie_id": "tt6878306",
+  "movie_title": "News of the World",
+  "movie_year": 2020,
+  "title": "News of the World (film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/News_of_the_World_(film)",
+  "source_revision_id": "1378167863",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=News+of+the+World+%28film%29&oldid=1378167863",
+  "retrieved_at_utc": "2026-10-23T21:32:38.609414+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "97d65d3be67eb7f3f81244b94323fae1af5dc45150d789f5131a8f4c695ff9f6",
+  "text": "News of the World is a 2020 American Western film co-written and directed by Paul Greengrass, based on the 2016 novel of the same name by Paulette Jiles, and starring Tom Hanks and introducing Helena Zengel in her international film debut. The film follows an aging Civil War veteran who must return a young girl who was taken in by the Kiowa, and raised as one of them, to her last remaining family.\n",
+  "local_text_path": "data/raw/expanded/texts/tt6878306_1.txt",
+  "split": "development",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "eligible rendered body paragraph 0",
+      "local_start": 0,
+      "local_end": 400
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Western film",
+      "target_url": "https://en.wikipedia.org/wiki/Western_film",
+      "observed_target_title": "Western film"
+    },
+    {
+      "anchor_text": "Paul Greengrass",
+      "target_url": "https://en.wikipedia.org/wiki/Paul_Greengrass",
+      "observed_target_title": "Paul Greengrass"
+    },
+    {
+      "anchor_text": "novel of the same name",
+      "target_url": "https://en.wikipedia.org/wiki/News_of_the_World_(novel)",
+      "observed_target_title": "News of the World (novel)"
+    },
+    {
+      "anchor_text": "Paulette Jiles",
+      "target_url": "https://en.wikipedia.org/wiki/Paulette_Jiles",
+      "observed_target_title": "Paulette Jiles"
+    },
+    {
+      "anchor_text": "Tom Hanks",
+      "target_url": "https://en.wikipedia.org/wiki/Tom_Hanks",
+      "observed_target_title": "Tom Hanks"
+    },
+    {
+      "anchor_text": "Helena Zengel",
+      "target_url": "https://en.wikipedia.org/wiki/Helena_Zengel",
+      "observed_target_title": "Helena Zengel"
+    },
+    {
+      "anchor_text": "Civil War",
+      "target_url": "https://en.wikipedia.org/wiki/American_Civil_War",
+      "observed_target_title": "American Civil War"
+    },
+    {
+      "anchor_text": "Kiowa",
+      "target_url": "https://en.wikipedia.org/wiki/Kiowa",
+      "observed_target_title": "Kiowa"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "3ed151a05b9b39ebdd509339841d4a9f67570f87427798bfecfa40115e4bfa40",
+  "observed_imdb_ids": [
+    "tt6878306"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

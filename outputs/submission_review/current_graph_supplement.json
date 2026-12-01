@@ -1,0 +1,514 @@
+{
+  "captured_at_utc": "2026-11-09T20:54:12.914805+00:00",
+  "counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 24,
+    "BASED_ON": 26
+  },
+  "works": [
+    {
+      "work_id": "work:anonymous:sir-gawain-and-the-green-knight",
+      "title": "Sir Gawain and the Green Knight",
+      "kind": "poem",
+      "author": "",
+      "author_status": "anonymous"
+    },
+    {
+      "work_id": "work:aravind-adiga:the-white-tiger",
+      "title": "The White Tiger",
+      "kind": "novel",
+      "author": "Aravind Adiga",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:daphne-du-maurier:rebecca",
+      "title": "Rebecca",
+      "kind": "novel",
+      "author": "Daphne du Maurier",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:delia-owens:where-the-crawdads-sing",
+      "title": "Where the Crawdads Sing",
+      "kind": "novel",
+      "author": "Delia Owens",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:emma-donoghue:the-wonder",
+      "title": "The Wonder",
+      "kind": "novel",
+      "author": "Emma Donoghue",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:erich-maria-remarque:all-quiet-on-the-western-front",
+      "title": "All Quiet on the Western Front",
+      "kind": "novel",
+      "author": "Erich Maria Remarque",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:frank-herbert:dune",
+      "title": "Dune",
+      "kind": "novel",
+      "author": "Frank Herbert",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:jane-austen:emma",
+      "title": "Emma",
+      "kind": "novel",
+      "author": "Jane Austen",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:louis-bayard:the-pale-blue-eye",
+      "title": "The Pale Blue Eye",
+      "kind": "novel",
+      "author": "Louis Bayard",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+      "title": "The Case of the Missing Marquess",
+      "kind": "novel",
+      "author": "Nancy Springer",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:paul-g-tremblay:the-cabin-at-the-end-of-the-world",
+      "title": "The Cabin at the End of the World",
+      "kind": "novel",
+      "author": "Paul G. Tremblay",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:paulette-jiles:news-of-the-world",
+      "title": "News of the World",
+      "kind": "novel",
+      "author": "Paulette Jiles",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "title": "The Adventures of Pinocchio",
+      "kind": "novel",
+      "author": "Carlo Collodi",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:31f10f00a1180da96db8eedc",
+      "title": "The Nickel Boys",
+      "kind": "novel",
+      "author": "Colson Whitehead",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:61a712e39ea0e9564b037163",
+      "title": "The Amateur",
+      "kind": "novel",
+      "author": "Robert Littell",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:72b71105b91e3408454213e7",
+      "title": "Spaceman of Bohemia",
+      "kind": "novel",
+      "author": "Jaroslav Kalfař",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:84f9a9c51126fed0548792ca",
+      "title": "The Long Walk",
+      "kind": "novel",
+      "author": "Stephen King",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:88b84eef914f8b60e75982fa",
+      "title": "Mickey7",
+      "kind": "novel",
+      "author": "Edward Ashton",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:906ff21f81614f8468195836",
+      "title": "The Friend",
+      "kind": "novel",
+      "author": "Sigrid Nunez",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:9824a8e79fa77c7cc95c8e2a",
+      "title": "Conclave",
+      "kind": "novel",
+      "author": "Robert Harris",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:a8cc36609678fa74106afb4b",
+      "title": "The Thursday Murder Club",
+      "kind": "novel",
+      "author": "Richard Osman",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:d3422723bdfa41b6e3f06009",
+      "title": "Fabbricante di lacrime",
+      "kind": "novel",
+      "author": "Erin Doom",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:debbbbbecacfa8d826e07298",
+      "title": "The Wild Robot",
+      "kind": "novel",
+      "author": "Peter Brown",
+      "author_status": "named"
+    },
+    {
+      "work_id": "work:reviewed:sha256:e72a73095b87ac80e40dd657",
+      "title": "Frankenstein",
+      "kind": "novel",
+      "author": "Mary Shelley",
+      "author_status": "named"
+    }
+  ],
+  "relations": [
+    {
+      "movie_id": "tt0899043",
+      "work_id": "work:reviewed:sha256:61a712e39ea0e9564b037163",
+      "assertion_id": "assertion:sha256:9c536c3126571f2480d8237061c9545969e95f49f441340ac5f5b64db1c2d29e",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c008_p01",
+        "human-review:sha256:91dfdb03416b2a66349fa842f0e3fc8082e7f7d355965ab3187eee03c1617859",
+        "human-signoff:sha256:c82834ae6e0ec35c27ed9cfff47d8c7c75813e42043dc8c5770f80dc6f0f33d5"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt1016150",
+      "work_id": "work:erich-maria-remarque:all-quiet-on-the-western-front",
+      "assertion_id": "assertion:sha256:5e7e07ad82443de01e62ce604e6c3bacc3c437835e9a26a468d1e20f137b10f8",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "human-review:sha256:8129f3098e53ce0f33eef7da7151a86b3cb0c2447f5a3b0cdf85cbaccb8387a5",
+        "human-review:sha256:afa8f4a7631c1c081051765ecd06a368867315530e6f7127c35b37471cfe7013",
+        "human-signoff:sha256:d06aa9fa9e1d28b78e37a5d03a3af2fd8b34d79ac2d6f4738c930ecf179e36f9"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt10374610",
+      "work_id": "work:reviewed:sha256:84f9a9c51126fed0548792ca",
+      "assertion_id": "assertion:sha256:2e713938dd414a6d17fa202b1932842005913e301f1a281f81f5700276138079",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c012_p01",
+        "human-review:sha256:dc3b90338030c177acb971f37ea38655ad0c0646f41704f85ebfe476a0a0fae0",
+        "human-signoff:sha256:8a90d50ed353e66781b4da488223f046dfe8226e641d324e06ba1db4c037d931"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt11097384",
+      "work_id": "work:reviewed:sha256:72b71105b91e3408454213e7",
+      "assertion_id": "assertion:sha256:d53788299fe48c66a04a512e4448d0747ad71105873aa1e0773751d45e81f805",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c005_p01",
+        "human-signoff:sha256:8be0ae33f427c05e9cbb7a145c5a02951d70b9e4b8f908115515db9b1777a566"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt1160419",
+      "work_id": "work:frank-herbert:dune",
+      "assertion_id": "assertion:sha256:1315fef154b1f7d942eb3d882175b66410e63525580f94271a6d2b4fbc0bea30",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb",
+        "human-review:sha256:d01bc4154b354970efff474a2223cda2f24389e9c3dbd14836c65b0abc7f6134",
+        "human-signoff:sha256:ff6bb691080c39c376b0ab7c17807e3d19781396777d754e8261bbc19e0cd3c1"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt12001534",
+      "work_id": "work:reviewed:sha256:a8cc36609678fa74106afb4b",
+      "assertion_id": "assertion:sha256:ce58b103b059baa12fb6c0586ce2fd8bfaa63284dce10778cc36c72ff86127d7",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c013_p01",
+        "human-review:sha256:8e8dbf3d7b41af57ef9a74f88a024024fb02607855ee0b25ec0029d0cfe6ff68",
+        "human-signoff:sha256:9bbda9c955d4ad545775024fd9e0cef1b2d658ed0398a867f5d49afe22c3a965"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt12299608",
+      "work_id": "work:reviewed:sha256:88b84eef914f8b60e75982fa",
+      "assertion_id": "assertion:sha256:86df7d011f47feed752cbde29e3a53a142251f5a9e763d2810a3b7eef5512326",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c007_p01",
+        "human-signoff:sha256:26d10abdcf7f3485a740e58787e18546c1417d7c54d5a8309150bf64c924f36c"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt1312221",
+      "work_id": "work:reviewed:sha256:e72a73095b87ac80e40dd657",
+      "assertion_id": "assertion:sha256:71c21008eda36cd1a2cfc67b70c4181b666efca555c0537bbbd0eee57e75f998",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c011_p01",
+        "human-review:sha256:4540a82d65ba414a33d90dd09f3d5621f32510faf3d91ac02e985d4a087ed295",
+        "human-signoff:sha256:dc505dc2dce299b02d79f7c14c1796cef0c6ab1f7a1007ad3c209017320da1d7"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt14138650",
+      "work_id": "work:louis-bayard:the-pale-blue-eye",
+      "assertion_id": "assertion:sha256:68ffb614e02f693e12a361ddee424003ea8539253c681ed5698d2e8fb29d5a01",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d",
+        "human-signoff:sha256:d0b43cab9b1a8ba69dbb0812583e5b3a1f901023fe25282deabe09460c8c3b13"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt1488589",
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "assertion_id": "assertion:sha256:a5308bd4492e37a0a26eb4cb61e125fd618c5a5dbf2dcd9046fb2c5291116118",
+      "status": "accepted",
+      "relation_type": "loose_adaptation_of",
+      "evidence_ids": [
+        "dev50_c002_p01",
+        "human-signoff:sha256:b0fb1ca0ff39e1192260d4befec9c3a0dca2d61b8ac90110197d42c92cd3bcf6"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt15239678",
+      "work_id": "work:frank-herbert:dune",
+      "assertion_id": "assertion:sha256:61820d7c6f771561f1e2b38774bf05479f72d083e8163e8ea7ce14a3761eee68",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec",
+        "human-signoff:sha256:9af4d994f660f0152cc8c2cfde2f7aea66f0f8bc7f172c93b154399acec765cc"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt15679400",
+      "work_id": "work:paul-g-tremblay:the-cabin-at-the-end-of-the-world",
+      "assertion_id": "assertion:sha256:6508a2797ef6b06d80835c14fb465596002d4ed22a2518abe7591c1062098466",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "human-review:sha256:c3ff38f37bba3c293ebe2dbba31256c69c2d965a21a94e6d7d6b856ae8c80575",
+        "human-review:sha256:219c61e0d879d982a068deae13b84f99d5da81ad8c71805b39f3791e49fb4bf7",
+        "human-review:sha256:5e7c0912f692f227859188aa0c15a82b5b3c3956d5a425104684a855ba89b3c8",
+        "human-review:sha256:82fe5c58e0e43fe7ae14c0367a09b1da2801b90bc6c9fb2197801a59e1892e6b",
+        "human-signoff:sha256:9a3e80c53bf7e4909e0867a88f3b248dc874960bdeb2dc13b6c8e7e194b3c45d"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt18108824",
+      "work_id": "work:reviewed:sha256:906ff21f81614f8468195836",
+      "assertion_id": "assertion:sha256:b58de7b2ad5ea5e9ab1ffbb7d6174eaaae2b8bd341a194e228990f3b09d66f97",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c009_p01",
+        "dev50_c009_p02",
+        "human-review:sha256:644bf2623fd3a321934fe72b4fee1d67f58bca6e20b1a1126317c9c4a6345bdf",
+        "human-signoff:sha256:5429cb94da451089ba7b90fc217a3b863c5827b82f26c2b9d682b9ae20a9473a"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt20215234",
+      "work_id": "work:reviewed:sha256:9824a8e79fa77c7cc95c8e2a",
+      "assertion_id": "assertion:sha256:59e8761602e3b08192058fd1705100630fab685af7deb44817983e2c6f0ad0c0",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c003_p01",
+        "human-review:sha256:03f583b9ea3e6ed573fa318a207771a8157f634c2d8ca2b2163cc30cc40a903e",
+        "human-signoff:sha256:8ce9a2610e083c575fe7fd1c31059d40a8cd098aa1cd0498e6679df9ec8ac2d1"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt2235695",
+      "work_id": "work:daphne-du-maurier:rebecca",
+      "assertion_id": "assertion:sha256:f5a837279da7fe8b11ef1833aae2eed23fee416a30d0071ac4af3c7b11be75bc",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1",
+        "human-signoff:sha256:306f8fe1fbf2473bb0b5851caad4428b34abb0c2cf1a1e276ee5b8f45fad613d"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt23055660",
+      "work_id": "work:reviewed:sha256:31f10f00a1180da96db8eedc",
+      "assertion_id": "assertion:sha256:af9fb22f76c67dd7978b6afecaac09627b89a5a9290aa76c2573e19c0d3f9434",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c004_p01",
+        "human-signoff:sha256:53ba5cfa832a16353f57daf2dd5c5a41faae6e256a77808e3afb1eac3e2973c9"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt29114029",
+      "work_id": "work:reviewed:sha256:d3422723bdfa41b6e3f06009",
+      "assertion_id": "assertion:sha256:805fa6d4834d83c094f9bb50ac9332315ed35efd229808b252eba62bce5f68e3",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c010_p01",
+        "dev50_c010_p02",
+        "human-review:sha256:b0869baeb44225ea484e44b59f9ce1a09c02a6ed08cdbd37ddc0243c96ee4403",
+        "human-signoff:sha256:2d3460069623b21d3ad037940cc408241b389138094e63bfec6694a2ca1eab11"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt29623480",
+      "work_id": "work:reviewed:sha256:debbbbbecacfa8d826e07298",
+      "assertion_id": "assertion:sha256:1748ceb9554d023929e8ce541c0f0ff2bda356c7455cd508ec7d3a0eb2e49914",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "dev50_c006_p01",
+        "human-review:sha256:d3fabbdd3042d38f78177b3b8a2a4e5016011bd5d680c852572d9365436e5139",
+        "human-signoff:sha256:1efcd9488d0667c319ce702cc153347693442adff35ace19047550948cc36317"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt4593060",
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "assertion_id": "assertion:sha256:7fbeef2916a390f3d4367c2ab00f4318ee0ee4b5a070904949c4a463f04cdde1",
+      "status": "withdrawn",
+      "relation_type": null,
+      "evidence_ids": [
+        "dev50_c001_lithub_e01",
+        "human-review:sha256:f0049dc9b7db4317ee8e82da66fbd8c3048d668e149478133aacb5cd62336423"
+      ],
+      "withdrawal_reason": "rel_031: the saved quotation could not be located in the cited source during evidence review."
+    },
+    {
+      "movie_id": "tt6571548",
+      "work_id": "work:aravind-adiga:the-white-tiger",
+      "assertion_id": "assertion:sha256:b8852d26be5512ef813b4167d18327e01d214502ba79a5d7c1308b6aa181bea6",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f",
+        "human-review:sha256:a343a28bbeb591db8b189bc94bb19a1925c5ec4eadc78469e4ce1bc604648ea3",
+        "human-signoff:sha256:e26f758e101c23720ada991b949f51c8da9c7f8cc15e0b709fe162d981aad8e1"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt6878306",
+      "work_id": "work:paulette-jiles:news-of-the-world",
+      "assertion_id": "assertion:sha256:b7d62b9012f1cd9a7693a0b17b75583a7bceb0750f510011179b8e9f75f1b6cc",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19",
+        "human-review:sha256:10ca47a0d85fa512f39701ef907f8e61353a326015444ae27804494d5295fc19",
+        "human-signoff:sha256:43290bb636e3c43b4ed56a2b73c7260ffffb27edab12bed9dd8f5cdadd8420ac"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt7846844",
+      "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+      "assertion_id": "assertion:sha256:9393cc8df351f379c3e424021720421d1eab6831eb15cbd0609ee5998a2b67c5",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391",
+        "human-review:sha256:15b4af4a57bf7de9e102f2a70eea2fab979ba0ac5936c74b4228e7d4e28d397e",
+        "human-review:sha256:5831766591d970dff6f0ceb8dbe827a77d0ac35337dc05372e9c835a382f5f2c",
+        "human-review:sha256:64196010d491df7f6141efedcc807a63be233d1756abc16eaf19d2a3934fe467",
+        "human-signoff:sha256:685d3d7df2358c43cb2d971b24e98ce63aef1213e7600ddc5270e8048f2dcf8a"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt9214832",
+      "work_id": "work:jane-austen:emma",
+      "assertion_id": "assertion:sha256:10c01290572735fc6aa727af70b02c52206c535bd7bf573deb5f6cff03668051",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "human-review:sha256:aa3c4792e8f944f193d7041835ca1ed69ac6d4800fae71868c5006cf9f72d618",
+        "human-signoff:sha256:c53815e431cd9e06eb36e198088f9dcd9954f55dba759e37b917edec0699cdce"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt9243804",
+      "work_id": "work:anonymous:sir-gawain-and-the-green-knight",
+      "assertion_id": "assertion:sha256:1e724d6b9c230aa522e168566586f6a90c8216ef25d59f3be177c44799017f23",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "import-v2:721ed3d740f3b03b7aca84da23af879000638e5586af2e270fcd43817dafe1bb:rel_020"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt9288822",
+      "work_id": "work:emma-donoghue:the-wonder",
+      "assertion_id": "assertion:sha256:c655925287b3e570224446eabb29e7af17066f63a6296d0d262e1dba88c51278",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "human-review:sha256:fbe9f6cea7b88344dea9f7ae04831968db550f1459e6fedd6b6f59c006a8c887",
+        "human-review:sha256:79e9212cf3d89ef3daca4ca3b528505c9168c581660cf21ac07ac63013218614",
+        "human-signoff:sha256:34615a8c145e530104b574ad44af8a99c4a9d63f4ac077d4d359690dac16ddd4"
+      ],
+      "withdrawal_reason": null
+    },
+    {
+      "movie_id": "tt9411972",
+      "work_id": "work:delia-owens:where-the-crawdads-sing",
+      "assertion_id": "assertion:sha256:9872667faefbfcb6fbc1bab0bf74ba0aa0d498b7a80679e70beaef47c033fc9f",
+      "status": "accepted",
+      "relation_type": "adaptation_of",
+      "evidence_ids": [
+        "evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589",
+        "human-signoff:sha256:1b34f47a8393fc41119249edefa83fe6f5714671f054d7025cea1677227092ba"
+      ],
+      "withdrawal_reason": null
+    }
+  ]
+}

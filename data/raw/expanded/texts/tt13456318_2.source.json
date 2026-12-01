@@ -1,0 +1,64 @@
+{
+  "document_id": "doc:sha256:a2647cdf55c73069f09950e8dce317b4498f13c1b2c2c466fd596b1036d8539a",
+  "movie_id": "tt13456318",
+  "movie_title": "Persuasion",
+  "movie_year": 2022,
+  "title": "Persuasion (2022 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/Persuasion_(2022_film)",
+  "source_revision_id": "1370736769",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Persuasion+%282022+film%29&oldid=1370736769",
+  "retrieved_at_utc": "2026-10-23T21:47:50.949026+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "a2647cdf55c73069f09950e8dce317b4498f13c1b2c2c466fd596b1036d8539a",
+  "text": "It's been 8 years since Anne Elliot broke off her engagement to Frederick Wentworth, at the time a young and undistinguished naval officer. He was considered clever, confident and ambitious, but his low social status and lack of wealth made Anne's friends and family view him as an unsuitable partner. Furthermore, Lady Russell, a distant relative whom Anne considers to be a second mother to her after her own died, also saw the relationship as imprudent for one so young, so persuaded Anne to break off the engagement.\n",
+  "local_text_path": "data/raw/expanded/texts/tt13456318_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 2",
+      "local_start": 0,
+      "local_end": 520
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Anne Elliot",
+      "target_url": "https://en.wikipedia.org/wiki/Anne_Elliot",
+      "observed_target_title": "Anne Elliot"
+    },
+    {
+      "anchor_text": "engagement",
+      "target_url": "https://en.wikipedia.org/wiki/Engagement",
+      "observed_target_title": "Engagement"
+    },
+    {
+      "anchor_text": "Frederick Wentworth",
+      "target_url": "https://en.wikipedia.org/wiki/Frederick_Wentworth_(Persuasion)",
+      "observed_target_title": "Frederick Wentworth (Persuasion)"
+    },
+    {
+      "anchor_text": "naval officer",
+      "target_url": "https://en.wikipedia.org/wiki/Officer_(armed_forces)",
+      "observed_target_title": "Officer (armed forces)"
+    },
+    {
+      "anchor_text": "social status",
+      "target_url": "https://en.wikipedia.org/wiki/Social_status",
+      "observed_target_title": "Social status"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "a16f173e427f2530b0ab378fd1c1742bb37aec538bf09cf2b7abf0c31b4fa221",
+  "observed_imdb_ids": [
+    "tt13456318"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

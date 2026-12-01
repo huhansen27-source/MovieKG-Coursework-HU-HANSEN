@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-10-24T11:45:07.076048+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "file": "movies_nodes.csv",
+      "rows": 123293,
+      "content_sha256": "c134f615bc077c0a19ad74bfc88ff1f8fa8bb319fd96278965fd788c41f9a7dc",
+      "exact_baseline_match": true
+    },
+    {
+      "file": "persons_nodes.csv",
+      "rows": 745175,
+      "content_sha256": "7862307906642832101072297b56385cbed17d4ff7db0b27eb8f55c73fc771b1",
+      "exact_baseline_match": true
+    },
+    {
+      "file": "movie_person_edges.csv",
+      "rows": 1538570,
+      "content_sha256": "817854f8999649a8c8dfce4145a7149f7f6475e38c358781fdbf49f79f6ac839",
+      "exact_baseline_match": true
+    }
+  ]
+}

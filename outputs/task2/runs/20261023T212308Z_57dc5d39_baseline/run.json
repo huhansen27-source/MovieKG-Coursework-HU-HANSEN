@@ -1,0 +1,80 @@
+{
+  "run_id": "20261023T212308Z_57dc5d39_baseline",
+  "batch_id": "20261023T212308Z_57dc5d39",
+  "schema_version": "1.0.0",
+  "started_at_utc": "2026-10-23T21:23:08.807629+00:00",
+  "completed_at_utc": "2026-10-23T21:23:08.814368+00:00",
+  "method": "rule",
+  "method_version": "1.0.1",
+  "code_version": "sha256:4a5cbb639349f6709a281f1e584578b47f4bff2c1e3f705d9aa05463f88307b5",
+  "code_files": {
+    "run_text_extraction.py": "6b13b9fab834cfc96593a101ee4871ae9e0121f6e54fbf18435bdf8f74681ff6",
+    "text_extraction.py": "328328aceda0b91a4f938e200431c274ccb0ccdb2cfa8c410e1dd7e72d901ac9"
+  },
+  "python_version": "3.11.9",
+  "settings": {
+    "variant": "baseline",
+    "matching": "conservative registry with title/year movie guard",
+    "sentence_boundary": "punctuation within each saved source passage; never stitch separate excerpts"
+  },
+  "prompt_or_rule_path": "rules.json",
+  "prompt_or_rule_sha256": "c0f9bdfad56c1e36cad0a9f112e8d3f6bd7d5cf21cccb0a54e08b6920a450cab",
+  "input_document_ids": [
+    "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+    "doc:sha256:71343eda3e08b3c7aeac3cd979eed32727c8a22156bf70566a64e28f42c951cd",
+    "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+    "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+    "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7"
+  ],
+  "input_hashes": {
+    "documents": "118ebc48e1bb78badd8db16b9eaefe422bf50f6e2f62de469f5429310dfccfd2",
+    "registry": "7732842484b5b9ad9a2ebe5a4d106d298e47f6b8ba24d2b211a37be306cf317d",
+    "movie_snapshot": "46a5b439866d7b6eaba9caaf2418a4d23756ce5bdc42cd1c7a544a87cb984b38"
+  },
+  "input_paths": {
+    "documents": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\MovieKG-Coursework\\data\\raw\\documents.jsonl",
+    "registry": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\MovieKG-Coursework\\data\\processed\\work_registry.jsonl",
+    "movie_snapshot": "D:\\gpt\\2026-10-23\\https-github-com-huhansen27-source-movie\\MovieKG-Coursework\\outputs\\task1\\movies_nodes.csv"
+  },
+  "raw_output_path": "raw_candidates.jsonl",
+  "raw_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "model_name": null,
+  "model_version": null,
+  "document_splits": {
+    "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94": "development",
+    "doc:sha256:71343eda3e08b3c7aeac3cd979eed32727c8a22156bf70566a64e28f42c951cd": "development",
+    "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2": "development",
+    "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda": "development",
+    "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7": "development"
+  },
+  "live_movie_check": {
+    "performed": true,
+    "database": "neo4j",
+    "basis": "Read-only live graph ID/title/year matching",
+    "counts_before": {
+      "Movie": 123293,
+      "Person": 745175,
+      "PARTICIPATED_IN": 1538570
+    },
+    "counts_after": {
+      "Movie": 123293,
+      "Person": 745175,
+      "PARTICIPATED_IN": 1538570
+    },
+    "counts_stable": true
+  },
+  "graph_import_performed": false,
+  "review_policy": "accepted means automatic evidence/identity guards passed, not human approval; no graph import performed.",
+  "summary": {
+    "variant": "baseline",
+    "run_id": "20261023T212308Z_57dc5d39_baseline",
+    "documents": 5,
+    "raw_candidates": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "unresolved": 0,
+    "distinct_works": 0,
+    "evidence_path": "outputs/task2/runs/20261023T212308Z_57dc5d39_baseline/evidence.jsonl"
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "Q4_all_corpus_directors": [
+    {
+      "director_id": "nm0000709",
+      "director_name": "Robert Zemeckis",
+      "movie_id": "tt4593060",
+      "movie_title": "Pinocchio",
+      "year": 2022,
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "work_title": "The Adventures of Pinocchio",
+      "author": "Carlo Collodi",
+      "evidence_id": "dev50_c001_lithub_e01"
+    },
+    {
+      "director_id": "nm0001060",
+      "director_name": "Chris Columbus",
+      "movie_id": "tt12001534",
+      "movie_title": "The Thursday Murder Club",
+      "year": 2025,
+      "work_id": "work:reviewed:sha256:a8cc36609678fa74106afb4b",
+      "work_title": "The Thursday Murder Club",
+      "author": "Richard Osman",
+      "evidence_id": "dev50_c013_p01"
+    },
+    {
+      "director_id": "nm0074163",
+      "director_name": "Edward Berger",
+      "movie_id": "tt20215234",
+      "movie_title": "Conclave",
+      "year": 2024,
+      "work_id": "work:reviewed:sha256:9824a8e79fa77c7cc95c8e2a",
+      "work_title": "Conclave",
+      "author": "Robert Harris",
+      "evidence_id": "dev50_c003_p01"
+    },
+    {
+      "director_id": "nm0094435",
+      "director_name": "Bong Joon Ho",
+      "movie_id": "tt12299608",
+      "movie_title": "Mickey 17",
+      "year": 2025,
+      "work_id": "work:reviewed:sha256:88b84eef914f8b60e75982fa",
+      "work_title": "Mickey7",
+      "author": "Edward Ashton",
+      "evidence_id": "dev50_c007_p01"
+    },
+    {
+      "director_id": "nm0102873",
+      "director_name": "Harry Bradbeer",
+      "movie_id": "tt7846844",
+      "movie_title": "Enola Holmes",
+      "year": 2020,
+      "work_id": "work:nancy-springer:the-case-of-the-missing-marquess",
+      "work_title": "The Case of the Missing Marquess",
+      "author": "Nancy Springer",
+      "evidence_id": "evidence:sha256:9120fb99af442ac9278abe42175c4707f903c23747774970f8ec220c68bb4391"
+    },
+    {
+      "director_id": "nm0178376",
+      "director_name": "Scott Cooper",
+      "movie_id": "tt14138650",
+      "movie_title": "The Pale Blue Eye",
+      "year": 2022,
+      "work_id": "work:louis-bayard:the-pale-blue-eye",
+      "work_title": "The Pale Blue Eye",
+      "author": "Louis Bayard",
+      "evidence_id": "evidence:sha256:9db1c838ee9dcb130e21a5fa6a0b1d2a48477130364a90efde2209028e11247d"
+    },
+    {
+      "director_id": "nm0339030",
+      "director_name": "Paul Greengrass",
+      "movie_id": "tt6878306",
+      "movie_title": "News of the World",
+      "year": 2020,
+      "work_id": "work:paulette-jiles:news-of-the-world",
+      "work_title": "News of the World",
+      "author": "Paulette Jiles",
+      "evidence_id": "evidence:sha256:565a3a6d9a5b3eb35063a725204593dc0e97d714473474b1dca1433091ab2b19"
+    },
+    {
+      "director_id": "nm0348993",
+      "director_name": "Mark Gustafson",
+      "movie_id": "tt1488589",
+      "movie_title": "Guillermo del Toro's Pinocchio",
+      "year": 2022,
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "work_title": "The Adventures of Pinocchio",
+      "author": "Carlo Collodi",
+      "evidence_id": "dev50_c002_p01"
+    },
+    {
+      "director_id": "nm0369949",
+      "director_name": "James Hawes",
+      "movie_id": "tt0899043",
+      "movie_title": "The Amateur",
+      "year": 2025,
+      "work_id": "work:reviewed:sha256:61a712e39ea0e9564b037163",
+      "work_title": "The Amateur",
+      "author": "Robert Littell",
+      "evidence_id": "dev50_c008_p01"
+    },
+    {
+      "director_id": "nm0569166",
+      "director_name": "Scott McGehee",
+      "movie_id": "tt18108824",
+      "movie_title": "The Friend",
+      "year": 2024,
+      "work_id": "work:reviewed:sha256:906ff21f81614f8468195836",
+      "work_title": "The Friend",
+      "author": "Sigrid Nunez",
+      "evidence_id": "dev50_c009_p01"
+    },
+    {
+      "director_id": "nm0719307",
+      "director_name": "Johan Renck",
+      "movie_id": "tt11097384",
+      "movie_title": "Spaceman",
+      "year": 2024,
+      "work_id": "work:reviewed:sha256:72b71105b91e3408454213e7",
+      "work_title": "Spaceman of Bohemia",
+      "author": "Jaroslav Kalfař",
+      "evidence_id": "dev50_c005_p01"
+    },
+    {
+      "director_id": "nm0761498",
+      "director_name": "Chris Sanders",
+      "movie_id": "tt29623480",
+      "movie_title": "The Wild Robot",
+      "year": 2024,
+      "work_id": "work:reviewed:sha256:debbbbbecacfa8d826e07298",
+      "work_title": "The Wild Robot",
+      "author": "Peter Brown",
+      "evidence_id": "dev50_c006_p01"
+    },
+    {
+      "director_id": "nm0796915",
+      "director_name": "David Siegel",
+      "movie_id": "tt18108824",
+      "movie_title": "The Friend",
+      "year": 2024,
+      "work_id": "work:reviewed:sha256:906ff21f81614f8468195836",
+      "work_title": "The Friend",
+      "author": "Sigrid Nunez",
+      "evidence_id": "dev50_c009_p01"
+    },
+    {
+      "director_id": "nm0868219",
+      "director_name": "Guillermo del Toro",
+      "movie_id": "tt1488589",
+      "movie_title": "Guillermo del Toro's Pinocchio",
+      "year": 2022,
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "work_title": "The Adventures of Pinocchio",
+      "author": "Carlo Collodi",
+      "evidence_id": "dev50_c002_p01"
+    },
+    {
+      "director_id": "nm0868219",
+      "director_name": "Guillermo del Toro",
+      "movie_id": "tt1312221",
+      "movie_title": "Frankenstein",
+      "year": 2025,
+      "work_id": "work:reviewed:sha256:e72a73095b87ac80e40dd657",
+      "work_title": "Frankenstein",
+      "author": "Mary Shelley",
+      "evidence_id": "dev50_c011_p01"
+    },
+    {
+      "director_id": "nm0898288",
+      "director_name": "Denis Villeneuve",
+      "movie_id": "tt1160419",
+      "movie_title": "Dune: Part One",
+      "year": 2021,
+      "work_id": "work:frank-herbert:dune",
+      "work_title": "Dune",
+      "author": "Frank Herbert",
+      "evidence_id": "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb"
+    },
+    {
+      "director_id": "nm0898288",
+      "director_name": "Denis Villeneuve",
+      "movie_id": "tt15239678",
+      "movie_title": "Dune: Part Two",
+      "year": 2024,
+      "work_id": "work:frank-herbert:dune",
+      "work_title": "Dune",
+      "author": "Frank Herbert",
+      "evidence_id": "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec"
+    },
+    {
+      "director_id": "nm1023919",
+      "director_name": "Ramin Bahrani",
+      "movie_id": "tt6571548",
+      "movie_title": "The White Tiger",
+      "year": 2021,
+      "work_id": "work:aravind-adiga:the-white-tiger",
+      "work_title": "The White Tiger",
+      "author": "Aravind Adiga",
+      "evidence_id": "evidence:sha256:08dad4817505b6f6b7bee2f477fcb1f8062dbc8a0c76ef2b54cdc982a6f8450f"
+    },
+    {
+      "director_id": "nm1296554",
+      "director_name": "Ben Wheatley",
+      "movie_id": "tt2235695",
+      "movie_title": "Rebecca",
+      "year": 2020,
+      "work_id": "work:daphne-du-maurier:rebecca",
+      "work_title": "Rebecca",
+      "author": "Daphne du Maurier",
+      "evidence_id": "evidence:sha256:0afba0f5d6a415824ee30de3eec7e4d4279e99babafb1db4a853297546c9baf1"
+    },
+    {
+      "director_id": "nm1349376",
+      "director_name": "Francis Lawrence",
+      "movie_id": "tt10374610",
+      "movie_title": "The Long Walk",
+      "year": 2025,
+      "work_id": "work:reviewed:sha256:84f9a9c51126fed0548792ca",
+      "work_title": "The Long Walk",
+      "author": "Stephen King",
+      "evidence_id": "dev50_c012_p01"
+    },
+    {
+      "director_id": "nm3229507",
+      "director_name": "Olivia Newman",
+      "movie_id": "tt9411972",
+      "movie_title": "Where the Crawdads Sing",
+      "year": 2022,
+      "work_id": "work:delia-owens:where-the-crawdads-sing",
+      "work_title": "Where the Crawdads Sing",
+      "author": "Delia Owens",
+      "evidence_id": "evidence:sha256:44b0bba2fb1daf956ec8a092143e7c55e592140d9f2daba575fbd9ca9a63a589"
+    },
+    {
+      "director_id": "nm3500190",
+      "director_name": "Alessandro Genovesi",
+      "movie_id": "tt29114029",
+      "movie_title": "The Tearsmith",
+      "year": 2024,
+      "work_id": "work:reviewed:sha256:d3422723bdfa41b6e3f06009",
+      "work_title": "Fabbricante di lacrime",
+      "author": "Erin Doom",
+      "evidence_id": "dev50_c010_p01"
+    },
+    {
+      "director_id": "nm8840476",
+      "director_name": "RaMell Ross",
+      "movie_id": "tt23055660",
+      "movie_title": "Nickel Boys",
+      "year": 2024,
+      "work_id": "work:reviewed:sha256:31f10f00a1180da96db8eedc",
+      "work_title": "The Nickel Boys",
+      "author": "Colson Whitehead",
+      "evidence_id": "dev50_c004_p01"
+    }
+  ],
+  "Q5_all_corpus_shared_works": [
+    {
+      "work_id": "work:frank-herbert:dune",
+      "work_title": "Dune",
+      "author": "Frank Herbert",
+      "first_movie_id": "tt1160419",
+      "first_movie": "Dune: Part One",
+      "second_movie_id": "tt15239678",
+      "second_movie": "Dune: Part Two",
+      "first_movie_staff": [
+        {
+          "role": "actor",
+          "name": "Javier Bardem",
+          "person_id": "nm0000849"
+        },
+        {
+          "role": "actor",
+          "name": "Josh Brolin",
+          "person_id": "nm0000982"
+        },
+        {
+          "role": "actor",
+          "name": "Stellan Skarsgård",
+          "person_id": "nm0001745"
+        },
+        {
+          "role": "composer",
+          "name": "Hans Zimmer",
+          "person_id": "nm0001877"
+        },
+        {
+          "role": "producer",
+          "name": "Joseph M. Caracciolo Jr.",
+          "person_id": "nm0135847"
+        },
+        {
+          "role": "actress",
+          "name": "Rebecca Ferguson",
+          "person_id": "nm0272581"
+        },
+        {
+          "role": "cinematographer",
+          "name": "Greig Fraser",
+          "person_id": "nm0292132"
+        },
+        {
+          "role": "actor",
+          "name": "Stephen McKinley Henderson",
+          "person_id": "nm0376610"
+        },
+        {
+          "role": "writer",
+          "name": "Frank Herbert",
+          "person_id": "nm0378541"
+        },
+        {
+          "role": "casting_director",
+          "name": "Jina Jay",
+          "person_id": "nm0419605"
+        },
+        {
+          "role": "casting_director",
+          "name": "Francine Maisler",
+          "person_id": "nm0537892"
+        },
+        {
+          "role": "actor",
+          "name": "Jason Momoa",
+          "person_id": "nm0597388"
+        },
+        {
+          "role": "producer",
+          "name": "Mary Parent",
+          "person_id": "nm0661289"
+        },
+        {
+          "role": "writer",
+          "name": "Eric Roth",
+          "person_id": "nm0744839"
+        },
+        {
+          "role": "production_designer",
+          "name": "Patrice Vermette",
+          "person_id": "nm0894411"
+        },
+        {
+          "role": "director",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "producer",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "writer",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "editor",
+          "name": "Joe Walker",
+          "person_id": "nm0907863"
+        },
+        {
+          "role": "actress",
+          "name": "Sharon Duncan-Brewster",
+          "person_id": "nm1004267"
+        },
+        {
+          "role": "actor",
+          "name": "Oscar Isaac",
+          "person_id": "nm1209966"
+        },
+        {
+          "role": "producer",
+          "name": "Cale Boyter",
+          "person_id": "nm1212547"
+        },
+        {
+          "role": "writer",
+          "name": "Jon Spaihts",
+          "person_id": "nm3123612"
+        },
+        {
+          "role": "actor",
+          "name": "Timothée Chalamet",
+          "person_id": "nm3154303"
+        },
+        {
+          "role": "actress",
+          "name": "Zendaya",
+          "person_id": "nm3918035"
+        }
+      ],
+      "second_movie_staff": [
+        {
+          "role": "actor",
+          "name": "Christopher Walken",
+          "person_id": "nm0000686"
+        },
+        {
+          "role": "actor",
+          "name": "Javier Bardem",
+          "person_id": "nm0000849"
+        },
+        {
+          "role": "actor",
+          "name": "Josh Brolin",
+          "person_id": "nm0000982"
+        },
+        {
+          "role": "composer",
+          "name": "Hans Zimmer",
+          "person_id": "nm0001877"
+        },
+        {
+          "role": "actress",
+          "name": "Rebecca Ferguson",
+          "person_id": "nm0272581"
+        },
+        {
+          "role": "cinematographer",
+          "name": "Greig Fraser",
+          "person_id": "nm0292132"
+        },
+        {
+          "role": "writer",
+          "name": "Frank Herbert",
+          "person_id": "nm0378541"
+        },
+        {
+          "role": "casting_director",
+          "name": "Francine Maisler",
+          "person_id": "nm0537892"
+        },
+        {
+          "role": "producer",
+          "name": "Patrick McCormick",
+          "person_id": "nm0566590"
+        },
+        {
+          "role": "producer",
+          "name": "Mary Parent",
+          "person_id": "nm0661289"
+        },
+        {
+          "role": "production_designer",
+          "name": "Patrice Vermette",
+          "person_id": "nm0894411"
+        },
+        {
+          "role": "director",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "writer",
+          "name": "Denis Villeneuve",
+          "person_id": "nm0898288"
+        },
+        {
+          "role": "editor",
+          "name": "Joe Walker",
+          "person_id": "nm0907863"
+        },
+        {
+          "role": "actor",
+          "name": "Dave Bautista",
+          "person_id": "nm1176985"
+        },
+        {
+          "role": "producer",
+          "name": "Cale Boyter",
+          "person_id": "nm1212547"
+        },
+        {
+          "role": "actress",
+          "name": "Léa Seydoux",
+          "person_id": "nm2244205"
+        },
+        {
+          "role": "actor",
+          "name": "Austin Butler",
+          "person_id": "nm2581521"
+        },
+        {
+          "role": "writer",
+          "name": "Jon Spaihts",
+          "person_id": "nm3123612"
+        },
+        {
+          "role": "actor",
+          "name": "Timothée Chalamet",
+          "person_id": "nm3154303"
+        },
+        {
+          "role": "actress",
+          "name": "Zendaya",
+          "person_id": "nm3918035"
+        },
+        {
+          "role": "actress",
+          "name": "Florence Pugh",
+          "person_id": "nm6073955"
+        },
+        {
+          "role": "producer",
+          "name": "Tanya Lapointe",
+          "person_id": "nm7069070"
+        }
+      ],
+      "first_evidence_id": "evidence:sha256:6194c7366a6e8ab1372a460f0e28741dd7dedc7c5f0435ae0cd4dce37deba6cb",
+      "second_evidence_id": "evidence:sha256:b74105dd1b066fbc064465f22c9f88ec0e34cd461689d64e99d51a8b3c6a78ec"
+    },
+    {
+      "work_id": "work:reviewed:sha256:018f73f3f0fe2a56e2434a2b",
+      "work_title": "The Adventures of Pinocchio",
+      "author": "Carlo Collodi",
+      "first_movie_id": "tt1488589",
+      "first_movie": "Guillermo del Toro's Pinocchio",
+      "second_movie_id": "tt4593060",
+      "second_movie": "Pinocchio",
+      "first_movie_staff": [
+        {
+          "role": "actor",
+          "name": "Ewan McGregor",
+          "person_id": "nm0000191"
+        },
+        {
+          "role": "actor",
+          "name": "Ron Perlman",
+          "person_id": "nm0000579"
+        },
+        {
+          "role": "actress",
+          "name": "Cate Blanchett",
+          "person_id": "nm0000949"
+        },
+        {
+          "role": "actor",
+          "name": "John Turturro",
+          "person_id": "nm0001806"
+        },
+        {
+          "role": "composer",
+          "name": "Alexandre Desplat",
+          "person_id": "nm0006035"
+        },
+        {
+          "role": "actor",
+          "name": "David Bradley",
+          "person_id": "nm0103195"
+        },
+        {
+          "role": "producer",
+          "name": "Alexander Bulkley",
+          "person_id": "nm0119946"
+        },
+        {
+          "role": "producer",
+          "name": "Corey Campodonico",
+          "person_id": "nm0133150"
+        },
+        {
+          "role": "writer",
+          "name": "Carlo Collodi",
+          "person_id": "nm0172830"
+        },
+        {
+          "role": "production_designer",
+          "name": "Curt Enderle",
+          "person_id": "nm0256803"
+        },
+        {
+          "role": "director",
+          "name": "Mark Gustafson",
+          "person_id": "nm0348993"
+        },
+        {
+          "role": "producer",
+          "name": "Lisa Henson",
+          "person_id": "nm0378229"
+        },
+        {
+          "role": "casting_director",
+          "name": "Mary Hidalgo",
+          "person_id": "nm0383076"
+        },
+        {
+          "role": "actor",
+          "name": "Tim Blake Nelson",
+          "person_id": "nm0625789"
+        },
+        {
+          "role": "cinematographer",
+          "name": "Frank Passingham",
+          "person_id": "nm0664896"
+        },
+        {
+          "role": "writer",
+          "name": "Matthew Robbins",
+          "person_id": "nm0730422"
+        },
+        {
+          "role": "editor",
+          "name": "Ken Schretzmann",
+          "person_id": "nm0775350"
+        },
+        {
+          "role": "director",
+          "name": "Guillermo del Toro",
+          "person_id": "nm0868219"
+        },
+        {
+          "role": "producer",
+          "name": "Guillermo del Toro",
+          "person_id": "nm0868219"
+        },
+        {
+          "role": "writer",
+          "name": "Guillermo del Toro",
+          "person_id": "nm0868219"
+        },
+        {
+          "role": "actor",
+          "name": "Christoph Waltz",
+          "person_id": "nm0910607"
+        },
+        {
+          "role": "actor",
+          "name": "Burn Gorman",
+          "person_id": "nm1218607"
+        },
+        {
+          "role": "editor",
+          "name": "Holly Klein",
+          "person_id": "nm1409278"
+        },
+        {
+          "role": "production_designer",
+          "name": "Guy Davis",
+          "person_id": "nm2311459"
+        },
+        {
+          "role": "writer",
+          "name": "Patrick McHale",
+          "person_id": "nm3239034"
+        },
+        {
+          "role": "actor",
+          "name": "Finn Wolfhard",
+          "person_id": "nm6016511"
+        },
+        {
+          "role": "actor",
+          "name": "Gregory Mann",
+          "person_id": "nm9640481"
+        }
+      ],
+      "second_movie_staff": [
+        {
+          "role": "actor",
+          "name": "Tom Hanks",
+          "person_id": "nm0000158"
+        },
+        {
+          "role": "director",
+          "name": "Robert Zemeckis",
+          "person_id": "nm0000709"
+        },
+        {
+          "role": "producer",
+          "name": "Robert Zemeckis",
+          "person_id": "nm0000709"
+        },
+        {
+          "role": "writer",
+          "name": "Robert Zemeckis",
+          "person_id": "nm0000709"
+        },
+        {
+          "role": "actress",
+          "name": "Lorraine Bracco",
+          "person_id": "nm0000966"
+        },
+        {
+          "role": "composer",
+          "name": "Alan Silvestri",
+          "person_id": "nm0006293"
+        },
+        {
+          "role": "editor",
+          "name": "Mick Audsley",
+          "person_id": "nm0041644"
+        },
+        {
+          "role": "actor",
+          "name": "Giuseppe Battiston",
+          "person_id": "nm0061484"
+        },
+        {
+          "role": "casting_director",
+          "name": "Scot Boland",
+          "person_id": "nm0092694"
+        },
+        {
+          "role": "cinematographer",
+          "name": "Don Burgess",
+          "person_id": "nm0121281"
+        },
+        {
+          "role": "casting_director",
+          "name": "Victoria Burrows",
+          "person_id": "nm0123305"
+        },
+        {
+          "role": "production_designer",
+          "name": "Doug Chiang",
+          "person_id": "nm0156956"
+        },
+        {
+          "role": "writer",
+          "name": "Carlo Collodi",
+          "person_id": "nm0172830"
+        },
+        {
+          "role": "production_designer",
+          "name": "Stefan Dechant",
+          "person_id": "nm0213754"
+        },
+        {
+          "role": "actor",
+          "name": "Joseph Gordon-Levitt",
+          "person_id": "nm0330687"
+        },
+        {
+          "role": "producer",
+          "name": "Andrew Miano",
+          "person_id": "nm0583948"
+        },
+        {
+          "role": "producer",
+          "name": "Chris Weitz",
+          "person_id": "nm0919363"
+        },
+        {
+          "role": "writer",
+          "name": "Chris Weitz",
+          "person_id": "nm0919363"
+        },
+        {
+          "role": "actor",
+          "name": "Angus Wright",
+          "person_id": "nm0942202"
+        },
+        {
+          "role": "actor",
+          "name": "Keegan-Michael Key",
+          "person_id": "nm1221047"
+        },
+        {
+          "role": "casting_director",
+          "name": "Robert Sterne",
+          "person_id": "nm1414435"
+        },
+        {
+          "role": "editor",
+          "name": "Jesse Goldsmith",
+          "person_id": "nm3538977"
+        },
+        {
+          "role": "producer",
+          "name": "Derek Hogue",
+          "person_id": "nm5184002"
+        },
+        {
+          "role": "actor",
+          "name": "Jamie Demetriou",
+          "person_id": "nm5857152"
+        },
+        {
+          "role": "actress",
+          "name": "Sheila Atim",
+          "person_id": "nm5956547"
+        },
+        {
+          "role": "actress",
+          "name": "Cynthia Erivo",
+          "person_id": "nm7248827"
+        },
+        {
+          "role": "actor",
+          "name": "Benjamin Evan Ainsworth",
+          "person_id": "nm9974256"
+        }
+      ],
+      "first_evidence_id": "dev50_c002_p01",
+      "second_evidence_id": "dev50_c001_lithub_e01"
+    }
+  ]
+}

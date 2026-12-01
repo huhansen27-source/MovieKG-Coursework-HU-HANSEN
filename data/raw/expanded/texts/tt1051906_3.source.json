@@ -1,0 +1,99 @@
+{
+  "document_id": "doc:sha256:e7a5df7b25ee47bc79076190be1f6c4fb0f57f3ff67faacb477f47f614012c27",
+  "movie_id": "tt1051906",
+  "movie_title": "The Invisible Man",
+  "movie_year": 2020,
+  "title": "The Invisible Man (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Invisible_Man_(2020_film)",
+  "source_revision_id": "1381532687",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Invisible+Man+%282020+film%29&oldid=1381532687",
+  "retrieved_at_utc": "2026-10-23T21:48:17.492308+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "e7a5df7b25ee47bc79076190be1f6c4fb0f57f3ff67faacb477f47f614012c27",
+  "text": "Development of a new The Invisible Man film began as early as 2006 when David S. Goyer was hired to write the screenplay. Goyer remained attached to the project as late as 2011, with little to no further development on the film. In February 2016, the project was revived with Johnny Depp cast as the titular character and Ed Solomon writing the screenplay. It was revealed to be part of an intended cinematic universe featuring Universal Pictures' modern-day reboot of their classic monsters. The would-be film series was set to begin in 2017 with The Mummy, starring Tom Cruise, Sofia Boutella, and Russell Crowe. The Mummy director Alex Kurtzman stated that fans should expect at least one film per year from the series. However, once The Mummy was released to negative critical reception and box office returns deemed by the studio as insufficient, changes were made to the Dark Universe to focus on individual storytelling and move away from the shared universe concept.\n",
+  "local_text_path": "data/raw/expanded/texts/tt1051906_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production / Development",
+      "source_locator": "eligible rendered body paragraph 12",
+      "local_start": 0,
+      "local_end": 974
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "David S. Goyer",
+      "target_url": "https://en.wikipedia.org/wiki/David_S._Goyer",
+      "observed_target_title": "David S. Goyer"
+    },
+    {
+      "anchor_text": "Johnny Depp",
+      "target_url": "https://en.wikipedia.org/wiki/Johnny_Depp",
+      "observed_target_title": "Johnny Depp"
+    },
+    {
+      "anchor_text": "Ed Solomon",
+      "target_url": "https://en.wikipedia.org/wiki/Ed_Solomon",
+      "observed_target_title": "Ed Solomon"
+    },
+    {
+      "anchor_text": "cinematic universe",
+      "target_url": "https://en.wikipedia.org/wiki/Cinematic_universe",
+      "observed_target_title": "Cinematic universe"
+    },
+    {
+      "anchor_text": "Universal Pictures",
+      "target_url": "https://en.wikipedia.org/wiki/Universal_Pictures",
+      "observed_target_title": "Universal Pictures"
+    },
+    {
+      "anchor_text": "reboot",
+      "target_url": "https://en.wikipedia.org/wiki/Reboot_(fiction)",
+      "observed_target_title": "Reboot (fiction)"
+    },
+    {
+      "anchor_text": "classic monsters",
+      "target_url": "https://en.wikipedia.org/wiki/Universal_Classic_Monsters",
+      "observed_target_title": "Universal Classic Monsters"
+    },
+    {
+      "anchor_text": "The Mummy",
+      "target_url": "https://en.wikipedia.org/wiki/The_Mummy_(2017_film)",
+      "observed_target_title": "The Mummy (2017 film)"
+    },
+    {
+      "anchor_text": "Tom Cruise",
+      "target_url": "https://en.wikipedia.org/wiki/Tom_Cruise",
+      "observed_target_title": "Tom Cruise"
+    },
+    {
+      "anchor_text": "Sofia Boutella",
+      "target_url": "https://en.wikipedia.org/wiki/Sofia_Boutella",
+      "observed_target_title": "Sofia Boutella"
+    },
+    {
+      "anchor_text": "Russell Crowe",
+      "target_url": "https://en.wikipedia.org/wiki/Russell_Crowe",
+      "observed_target_title": "Russell Crowe"
+    },
+    {
+      "anchor_text": "Alex Kurtzman",
+      "target_url": "https://en.wikipedia.org/wiki/Alex_Kurtzman",
+      "observed_target_title": "Alex Kurtzman"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "43cf2b2223f8f4fe6464e76fdb0f4156cadcf767fe386dec1fe9e77e9c2e28de",
+  "observed_imdb_ids": [
+    "tt1051906"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

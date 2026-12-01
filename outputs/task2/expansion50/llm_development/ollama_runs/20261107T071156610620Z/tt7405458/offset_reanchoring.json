@@ -1,0 +1,86 @@
+[
+  {
+    "document_id": "doc:sha256:916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+    "original": [
+      0,
+      23
+    ],
+    "grounded": [
+      0,
+      17
+    ],
+    "text": "A Man Called Otto",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+    "original": [
+      145,
+      163
+    ],
+    "grounded": [
+      154,
+      170
+    ],
+    "text": "A Man Called Ove",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+    "original": [
+      201,
+      216
+    ],
+    "grounded": [
+      200,
+      222
+    ],
+    "text": "novel of the same name",
+    "record_type": "entities",
+    "raw_index": 2
+  },
+  {
+    "document_id": "doc:sha256:916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+    "original": [
+      193,
+      246
+    ],
+    "grounded": [
+      172,
+      241
+    ],
+    "text": "which was based on the 2012 novel of the same name by Fredrik Backman",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:916ac1895d96404c566f92ff5935376c4e76379cd5bc1ec14beb0b0ed041b688",
+    "original": [
+      145,
+      163
+    ],
+    "grounded": [
+      154,
+      170
+    ],
+    "text": "A Man Called Ove",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:ebca9e43a5e2025485004ace1f3d5b091b2d1d9de7925a9118e1116de5460eba",
+    "original": [
+      106,
+      124
+    ],
+    "grounded": [
+      122,
+      138
+    ],
+    "text": "A Man Called Ove",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

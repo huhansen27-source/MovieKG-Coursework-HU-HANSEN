@@ -1,0 +1,58 @@
+[
+  {
+    "document_id": "doc:sha256:b5862669ab1990a8f4056958d259dffea2b3ec8259b214f59f82215b350ed4cd",
+    "original": [
+      104,
+      128
+    ],
+    "grounded": [
+      135,
+      154
+    ],
+    "text": "Spaceman of Bohemia",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:b5862669ab1990a8f4056958d259dffea2b3ec8259b214f59f82215b350ed4cd",
+    "original": [
+      50,
+      128
+    ],
+    "grounded": [
+      105,
+      174
+    ],
+    "text": "It is based on the 2017 novel Spaceman of Bohemia by Jaroslav Kalfař.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:b5862669ab1990a8f4056958d259dffea2b3ec8259b214f59f82215b350ed4cd",
+    "original": [
+      50,
+      128
+    ],
+    "grounded": [
+      105,
+      174
+    ],
+    "text": "It is based on the 2017 novel Spaceman of Bohemia by Jaroslav Kalfař.",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:1665fbb480a1d28456407587aa6c6f4b4a9d754380950b17c474c9c15d99996f",
+    "original": [
+      0,
+      9
+    ],
+    "grounded": [
+      0,
+      8
+    ],
+    "text": "Spaceman",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

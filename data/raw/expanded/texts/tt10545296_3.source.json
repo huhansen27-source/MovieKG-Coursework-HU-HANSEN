@@ -1,0 +1,89 @@
+{
+  "document_id": "doc:sha256:c4cf12cbb5428cbdafad8b250f20e86aa4e2f283a6b872e7cdaa10147a53241f",
+  "movie_id": "tt10545296",
+  "movie_title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "movie_year": 2023,
+  "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_The_Ballad_of_Songbirds_&_Snakes",
+  "source_revision_id": "1381581975",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Hunger+Games%3A+The+Ballad+of+Songbirds+%26+Snakes&oldid=1381581975",
+  "retrieved_at_utc": "2026-10-23T21:48:07.213887+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "c4cf12cbb5428cbdafad8b250f20e86aa4e2f283a6b872e7cdaa10147a53241f",
+  "text": "In February 2015, nine months before the release of The Hunger Games: Mockingjay - Part 2, Lionsgate CEO Jon Feltheimer revealed that they were \"actively looking at some development and thinking about prequel and developments possibilities\" for The Hunger Games film series, similar to what Warner Bros. was doing with the Harry Potter franchise, re-launching with the then-upcoming Fantastic Beasts films. The studio reiterated the decision in December 2015. That same month, Jennifer Lawrence, who played Katniss Everdeen in the films, when asked about the idea of spin-offs, she stated, \"I think it's too soon. They've got to let the body get cold, in my opinion.\" She also revealed she would not be involved in the spin-offs. In August 2017, Lionsgate CEO Jon Feltheimer expressed interest in more stories in the franchise, but only with the approval of the series' author, Suzanne Collins.\n",
+  "local_text_path": "data/raw/expanded/texts/tt10545296_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production / Development",
+      "source_locator": "eligible rendered body paragraph 12",
+      "local_start": 0,
+      "local_end": 894
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Jon Feltheimer",
+      "target_url": "https://en.wikipedia.org/wiki/Jon_Feltheimer",
+      "observed_target_title": "Jon Feltheimer"
+    },
+    {
+      "anchor_text": "The Hunger Games",
+      "target_url": "https://en.wikipedia.org/wiki/The_Hunger_Games_(franchise)",
+      "observed_target_title": "The Hunger Games (franchise)"
+    },
+    {
+      "anchor_text": "Warner Bros.",
+      "target_url": "https://en.wikipedia.org/wiki/Warner_Bros.",
+      "observed_target_title": "Warner Bros."
+    },
+    {
+      "anchor_text": "Harry Potter",
+      "target_url": "https://en.wikipedia.org/wiki/Harry_Potter_(film_series)",
+      "observed_target_title": "Harry Potter (film series)"
+    },
+    {
+      "anchor_text": "Fantastic Beasts",
+      "target_url": "https://en.wikipedia.org/wiki/Fantastic_Beasts",
+      "observed_target_title": "Fantastic Beasts"
+    },
+    {
+      "anchor_text": "Jennifer Lawrence",
+      "target_url": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
+      "observed_target_title": "Jennifer Lawrence"
+    },
+    {
+      "anchor_text": "Katniss Everdeen",
+      "target_url": "https://en.wikipedia.org/wiki/Katniss_Everdeen",
+      "observed_target_title": "Katniss Everdeen"
+    },
+    {
+      "anchor_text": "Lionsgate",
+      "target_url": "https://en.wikipedia.org/wiki/Lionsgate_Films",
+      "observed_target_title": "Lionsgate Films"
+    },
+    {
+      "anchor_text": "Jon Feltheimer",
+      "target_url": "https://en.wikipedia.org/wiki/Jon_Feltheimer",
+      "observed_target_title": "Jon Feltheimer"
+    },
+    {
+      "anchor_text": "Suzanne Collins",
+      "target_url": "https://en.wikipedia.org/wiki/Suzanne_Collins",
+      "observed_target_title": "Suzanne Collins"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "5ee2d1ccf34b588def1b7e277c4c1abb92d5f2af5053e386a9c6c673e36e4589",
+  "observed_imdb_ids": [
+    "tt10545296"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

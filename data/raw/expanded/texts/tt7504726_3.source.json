@@ -1,0 +1,114 @@
+{
+  "document_id": "doc:sha256:25aea5e5f9ef6e8ce43aa27ad2c9d06d1ac7d92aa0fbb44ba17c9c49b0820b45",
+  "movie_id": "tt7504726",
+  "movie_title": "The Call of the Wild",
+  "movie_year": 2020,
+  "title": "The Call of the Wild (2020 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild_(2020_film)",
+  "source_revision_id": "1378963061",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Call+of+the+Wild+%282020+film%29&oldid=1378963061",
+  "retrieved_at_utc": "2026-10-23T21:48:22.644425+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "25aea5e5f9ef6e8ce43aa27ad2c9d06d1ac7d92aa0fbb44ba17c9c49b0820b45",
+  "text": "In October 2017, it was announced that 20th Century Fox was developing a new film adaptation of Jack London's 1903 novel The Call of the Wild, set in the Yukon during the 1890s Klondike Gold Rush. The film was set to be directed by Chris Sanders from a script by Michael Green, and produced by Erwin Stoff. In July 2018, Harrison Ford and Dan Stevens were cast in the film, with Ford starring as John Thornton, who goes on the search for gold. In August 2018, Colin Woodell joined the cast. In September, Omar Sy and Karen Gillan were added, while Bradley Whitford came aboard in October, and Cara Gee joined in November.\n",
+  "local_text_path": "data/raw/expanded/texts/tt7504726_3.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Production",
+      "source_locator": "eligible rendered body paragraph 6",
+      "local_start": 0,
+      "local_end": 621
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "20th Century Fox",
+      "target_url": "https://en.wikipedia.org/wiki/20th_Century_Fox",
+      "observed_target_title": "20th Century Fox"
+    },
+    {
+      "anchor_text": "Jack London",
+      "target_url": "https://en.wikipedia.org/wiki/Jack_London",
+      "observed_target_title": "Jack London"
+    },
+    {
+      "anchor_text": "The Call of the Wild",
+      "target_url": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild",
+      "observed_target_title": "The Call of the Wild"
+    },
+    {
+      "anchor_text": "Yukon",
+      "target_url": "https://en.wikipedia.org/wiki/Yukon",
+      "observed_target_title": "Yukon"
+    },
+    {
+      "anchor_text": "Klondike Gold Rush",
+      "target_url": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
+      "observed_target_title": "Klondike Gold Rush"
+    },
+    {
+      "anchor_text": "Chris Sanders",
+      "target_url": "https://en.wikipedia.org/wiki/Chris_Sanders",
+      "observed_target_title": "Chris Sanders"
+    },
+    {
+      "anchor_text": "Michael Green",
+      "target_url": "https://en.wikipedia.org/wiki/Michael_Green_(writer)",
+      "observed_target_title": "Michael Green (writer)"
+    },
+    {
+      "anchor_text": "Erwin Stoff",
+      "target_url": "https://en.wikipedia.org/wiki/Erwin_Stoff",
+      "observed_target_title": "Erwin Stoff"
+    },
+    {
+      "anchor_text": "Harrison Ford",
+      "target_url": "https://en.wikipedia.org/wiki/Harrison_Ford",
+      "observed_target_title": "Harrison Ford"
+    },
+    {
+      "anchor_text": "Dan Stevens",
+      "target_url": "https://en.wikipedia.org/wiki/Dan_Stevens",
+      "observed_target_title": "Dan Stevens"
+    },
+    {
+      "anchor_text": "Colin Woodell",
+      "target_url": "https://en.wikipedia.org/wiki/Colin_Woodell",
+      "observed_target_title": "Colin Woodell"
+    },
+    {
+      "anchor_text": "Omar Sy",
+      "target_url": "https://en.wikipedia.org/wiki/Omar_Sy",
+      "observed_target_title": "Omar Sy"
+    },
+    {
+      "anchor_text": "Karen Gillan",
+      "target_url": "https://en.wikipedia.org/wiki/Karen_Gillan",
+      "observed_target_title": "Karen Gillan"
+    },
+    {
+      "anchor_text": "Bradley Whitford",
+      "target_url": "https://en.wikipedia.org/wiki/Bradley_Whitford",
+      "observed_target_title": "Bradley Whitford"
+    },
+    {
+      "anchor_text": "Cara Gee",
+      "target_url": "https://en.wikipedia.org/wiki/Cara_Gee",
+      "observed_target_title": "Cara Gee"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "2491f69384d6914f53a384018be5942d56679b64ce4be29af2a6c371bd11f683",
+  "observed_imdb_ids": [
+    "tt7504726"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

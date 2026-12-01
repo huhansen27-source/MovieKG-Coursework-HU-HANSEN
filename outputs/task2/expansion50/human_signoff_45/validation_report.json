@@ -1,0 +1,64 @@
+{
+  "status": "ready_for_live_check",
+  "signed_rows": 25,
+  "eligible_novel_pairs": 24,
+  "scope_excluded": [
+    {
+      "index": "8",
+      "relation_id": "rel_020",
+      "movie_id": "tt9243804",
+      "movie_title": "The Green Knight",
+      "work_title": "Sir Gawain and the Green Knight",
+      "work_author": "",
+      "work_kind": "poem",
+      "relation_type": "adaptation_of",
+      "evidence_quote": "It is an adaptation from the 14th-century poem Sir Gawain and the Green Knight and stars Dev Patel as Gawain, who sets out on a journey to test his courage and face the Green Knight.",
+      "evidence_hits": "1",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Green+Knight+%28film%29&oldid=1380909321",
+      "document_id": "doc:sha256:29a39faeb22ce500d80a3e47792431159d507f905eb38fc2bfae79b24502243e",
+      "acceptance_status": "Accepted",
+      "acceptance_reviewer": "HU HANSEN",
+      "acceptance_date": "2026-11-07",
+      "prior_human_decision": "Pending",
+      "human_decision": "Accept",
+      "human_signoff_status": "Signed off",
+      "human_signoff_date": "2026-11-07",
+      "graph_import_authorized": "Yes",
+      "exclusion_reason": "signed_but_outside_existing_novel_only_schema"
+    }
+  ],
+  "merged_rows_not_independently_imported": 16,
+  "held_rows": 3,
+  "rejected_rows": 1,
+  "reanchored": [
+    {
+      "relation_id": "rel_001",
+      "signed_document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+      "anchored_document_id": "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9"
+    },
+    {
+      "relation_id": "rel_003",
+      "signed_document_id": "doc:sha256:71343eda3e08b3c7aeac3cd979eed32727c8a22156bf70566a64e28f42c951cd",
+      "anchored_document_id": "doc:sha256:ee3a526bf3c76adc332f6ce2a348b1b8d1a85ab027f10a62fa9b19016e08332a"
+    },
+    {
+      "relation_id": "rel_006",
+      "signed_document_id": "doc:sha256:a85a0ab7e08f4abc646bbb333d6102da3ead88ca8a1ed37113112012c82bf8c2",
+      "anchored_document_id": "doc:sha256:4f446095a1991ed6e9356a6e9a665d2e02e4be2ffe87ba0da7ebac7058d2ff4f"
+    },
+    {
+      "relation_id": "rel_009",
+      "signed_document_id": "doc:sha256:8c10da45dc3764285aa09a29c0b046169c183f88dd6a56d5b3248ac1fa91fdda",
+      "anchored_document_id": "doc:sha256:072ca88b6f974bfd231a59f07fa599a48505be0a49104b35923cbd06a3af81c8"
+    },
+    {
+      "relation_id": "rel_012",
+      "signed_document_id": "doc:sha256:9700e1eb11f79928ad232181df6bdb9cb18136cb093c24790f78334fc5d6f7b7",
+      "anchored_document_id": "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326"
+    }
+  ],
+  "original_upload_preserved": true,
+  "source_archive_sha256": "f4e3878df33d5d6ee2feb40964d618de6f4d6160ab96c92026057141bb991176",
+  "frozen_verified": true,
+  "graph_import_performed": false
+}

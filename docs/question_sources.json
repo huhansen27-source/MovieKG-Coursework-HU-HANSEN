@@ -1,0 +1,29 @@
+{
+  "purpose": "Question feasibility and development examples, NOT held-out evaluation data",
+  "sources": [
+    {
+      "source_id": "S1",
+      "publisher": "Legendary Entertainment",
+      "publication_date": "2021-10-25",
+      "title": "Legendary Comics Announces the Official Graphic Novel Adaptation of Denis Villeneuve’s Epic Film Dune",
+      "url": "https://www.legendary.com/legendary-comics-announces-the-official-graphic-novel-adaptation-of-denis-villeneuves-epic-film-dune/",
+      "accessed_on": "2026-10-23",
+      "access_status": "Article text read successfully",
+      "supports": "The 2021 film adapts Frank Herbert’s novel; its director and credited staff provide identity context.",
+      "short_verbatim_excerpt": "Dune, based on Frank Herbert’s seminal novel",
+      "caution": "The article also discusses a graphic novel adapted FROM the film. Do not reverse this relation or confuse that graphic novel with the original novel."
+    },
+    {
+      "source_id": "S2",
+      "publisher": "Netflix Tudum",
+      "publication_date": "2025-01-31",
+      "title": "Dune: Part Two Is Here for Your Next Out-of-This-World Movie Night",
+      "url": "https://www.netflix.com/tudum/articles/dune-part-two-netflix-date-cast-details",
+      "accessed_on": "2026-10-23",
+      "access_status": "Article text read successfully",
+      "supports": "The 2021 predecessor and 2024 sequel adapt the same Frank Herbert novel, rather than two different novels.",
+      "section": "Is Dune: Part Two based on a book?",
+      "short_verbatim_excerpt": "Like its predecessor, Dune, the sequel is based on the 1965 novel of the same name by Frank Herbert."
+    }
+  ]
+}

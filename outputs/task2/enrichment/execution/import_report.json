@@ -1,0 +1,20 @@
+{
+  "before": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 0,
+    "BASED_ON": 0
+  },
+  "after": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 7,
+    "BASED_ON": 8
+  },
+  "counters": {
+    "nodes_created": 7,
+    "relationships_created": 8
+  }
+}

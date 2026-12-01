@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-10-24T11:45:07.078719+00:00",
+  "database": "moviekg-full-20261024t114057z-227d79",
+  "before_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 0,
+    "BASED_ON": 0
+  },
+  "after_counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 7,
+    "BASED_ON": 8
+  },
+  "validation": {
+    "q1_q3_unchanged": true,
+    "q1_q3_match_saved_task1": true,
+    "q4_matches_independent_director_source_join": true,
+    "q5_matches_shared_work_evidence_and_source_staff": true
+  },
+  "repeated_import_created_zero": true,
+  "questions": [
+    {
+      "question": "Q1",
+      "before_rows": 15,
+      "after_rows": 15,
+      "changed": false
+    },
+    {
+      "question": "Q2",
+      "before_rows": 15,
+      "after_rows": 15,
+      "changed": false
+    },
+    {
+      "question": "Q3",
+      "before_rows": 9,
+      "after_rows": 9,
+      "changed": false
+    },
+    {
+      "question": "Q4",
+      "before_rows": 0,
+      "after_rows": 2,
+      "changed": true
+    },
+    {
+      "question": "Q5",
+      "before_rows": 0,
+      "after_rows": 1,
+      "changed": true
+    }
+  ],
+  "scope": "IMDb principal credits and selected development-text adaptations only; missing adaptation edges do not prove no adaptation exists.",
+  "evaluation": "Independent held-out metrics unchanged; no evaluation gold facts were imported."
+}

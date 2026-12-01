@@ -1,0 +1,82 @@
+{
+  "tt0805647": [
+    {
+      "tconst": "tt0805647",
+      "title": "The Witches",
+      "year": 2020,
+      "genres": "Adventure,Family,Fantasy"
+    }
+  ],
+  "tt1051906": [
+    {
+      "tconst": "tt1051906",
+      "title": "The Invisible Man",
+      "year": 2020,
+      "genres": "Drama,Horror,Mystery"
+    }
+  ],
+  "tt10545296": [
+    {
+      "tconst": "tt10545296",
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "year": 2023,
+      "genres": "Action,Adventure,Drama"
+    }
+  ],
+  "tt13456318": [
+    {
+      "tconst": "tt13456318",
+      "title": "Persuasion",
+      "year": 2022,
+      "genres": "Comedy,Drama,Romance"
+    }
+  ],
+  "tt22687790": [
+    {
+      "tconst": "tt22687790",
+      "title": "A Haunting in Venice",
+      "year": 2023,
+      "genres": "Crime,Drama,Horror"
+    }
+  ],
+  "tt2702920": [
+    {
+      "tconst": "tt2702920",
+      "title": "The Secret Garden",
+      "year": 2020,
+      "genres": "Drama,Family,Fantasy"
+    }
+  ],
+  "tt3089630": [
+    {
+      "tconst": "tt3089630",
+      "title": "Artemis Fowl",
+      "year": 2020,
+      "genres": "Adventure,Family,Fantasy"
+    }
+  ],
+  "tt6166392": [
+    {
+      "tconst": "tt6166392",
+      "title": "Wonka",
+      "year": 2023,
+      "genres": "Adventure,Comedy,Family"
+    }
+  ],
+  "tt7504726": [
+    {
+      "tconst": "tt7504726",
+      "title": "The Call of the Wild",
+      "year": 2020,
+      "genres": "Adventure,Drama,Family"
+    }
+  ],
+  "tt7657566": [
+    {
+      "tconst": "tt7657566",
+      "title": "Death on the Nile",
+      "year": 2022,
+      "genres": "Crime,Drama,Mystery"
+    }
+  ]
+}

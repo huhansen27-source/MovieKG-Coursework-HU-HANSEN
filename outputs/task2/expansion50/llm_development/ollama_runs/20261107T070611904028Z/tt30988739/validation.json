@@ -1,0 +1,11 @@
+{
+  "movie_id": "tt30988739",
+  "request_id": "llm-dev-request:sha256:edbadf282811951b1f3ee103e9b40826564099880a817a76bed77835d66cb53f",
+  "status": "needs_review",
+  "elapsed_seconds": 6.375,
+  "done_reason": "stop",
+  "prompt_tokens": 860,
+  "output_tokens": 247,
+  "error_type": "ValueError",
+  "error": "Non-verbatim or ambiguous quote; numeric offsets could not be grounded."
+}

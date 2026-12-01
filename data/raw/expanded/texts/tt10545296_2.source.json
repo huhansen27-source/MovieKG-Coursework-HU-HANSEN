@@ -1,0 +1,59 @@
+{
+  "document_id": "doc:sha256:70092fbe12e81a6ccc7955928f9b50982271da645007e7111c36ce9edc7b983f",
+  "movie_id": "tt10545296",
+  "movie_title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "movie_year": 2023,
+  "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "source_url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_The_Ballad_of_Songbirds_&_Snakes",
+  "source_revision_id": "1381581975",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Hunger+Games%3A+The+Ballad+of+Songbirds+%26+Snakes&oldid=1381581975",
+  "retrieved_at_utc": "2026-10-23T21:48:07.212885+00:00",
+  "retrieved_at": "2026-10-23",
+  "text_sha256": "70092fbe12e81a6ccc7955928f9b50982271da645007e7111c36ce9edc7b983f",
+  "text": "In a war-ravaged Panem, Coriolanus Snow is selected to be a mentor for a tribute in the 10th Annual Hunger Games. The winning tribute's mentor is to be awarded the Plinth Prize scholarship, which Snow hopes to use to restore his family's prosperity. Coriolanus is assigned Lucy Gray Baird from District 12, who makes an impression when she sings to the crowd during the televised reaping ceremony. Coriolanus earns Lucy Gray's trust while accompanying her to the Capitol Zoo, where tributes are publicly caged. Fellow mentor Arachne Crane is killed by her tribute Brandy after taunting her, and Snow tries in vain to save her while Brandy is shot.\n",
+  "local_text_path": "data/raw/expanded/texts/tt10545296_2.txt",
+  "split": "evaluation",
+  "language": "en",
+  "source_passages": [
+    {
+      "section": "Plot",
+      "source_locator": "eligible rendered body paragraph 3",
+      "local_start": 0,
+      "local_end": 647
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "Panem",
+      "target_url": "https://en.wikipedia.org/wiki/The_Hunger_Games",
+      "observed_target_title": "The Hunger Games"
+    },
+    {
+      "anchor_text": "Coriolanus Snow",
+      "target_url": "https://en.wikipedia.org/wiki/Coriolanus_Snow",
+      "observed_target_title": "Coriolanus Snow"
+    },
+    {
+      "anchor_text": "Lucy Gray Baird",
+      "target_url": "https://en.wikipedia.org/wiki/Lucy_Gray_Baird",
+      "observed_target_title": "Lucy Gray Baird"
+    },
+    {
+      "anchor_text": "Capitol Zoo",
+      "target_url": "https://en.wikipedia.org/wiki/Human_zoo",
+      "observed_target_title": "Human zoo"
+    }
+  ],
+  "content_scope": "one_complete_rendered_body_paragraph",
+  "selection_policy": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "source_api_response_sha256": "5ee2d1ccf34b588def1b7e277c4c1abb92d5f2af5053e386a9c6c673e36e4589",
+  "observed_imdb_ids": [
+    "tt10545296"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "access_notes": "Public Wikipedia API, no sign-in or bypass. Article body paragraph, not an infobox.",
+  "changes": "Rendered text extraction; removed citation superscripts/edit controls, normalized whitespace, stripped HTML formatting; no sentence rewriting or generated facts."
+}

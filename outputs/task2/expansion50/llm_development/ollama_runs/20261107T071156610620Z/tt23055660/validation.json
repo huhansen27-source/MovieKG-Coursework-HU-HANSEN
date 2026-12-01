@@ -1,0 +1,26 @@
+{
+  "movie_id": "tt23055660",
+  "request_id": "llm-dev-request:sha256:2f21695c10a37d005fe1c31232038f3afc5d7447d5816877e5effbba17b6f2d4",
+  "status": "screened_with_record_errors",
+  "response_source": "new_inference",
+  "elapsed_seconds": 13.234,
+  "done_reason": "stop",
+  "prompt_tokens": 946,
+  "output_tokens": 539,
+  "reanchored_spans": 4,
+  "document_coverage_valid": true,
+  "invalid_entities": 1,
+  "invalid_relations": 0,
+  "raw_relations": 1,
+  "raw_supported_relations": 1,
+  "relation_outcomes": {
+    "rule_aligned_candidate": 1
+  },
+  "semantic_claims_independently_verified": false,
+  "graph_import_performed": false,
+  "relation_status_counts": {
+    "supported": 1,
+    "uncertain": 0,
+    "negated": 0
+  }
+}

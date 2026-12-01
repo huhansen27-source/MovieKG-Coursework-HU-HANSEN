@@ -1,0 +1,30 @@
+{
+  "batch_id": "20261023T212308Z_57dc5d39",
+  "results": [
+    {
+      "variant": "baseline",
+      "run_id": "20261023T212308Z_57dc5d39_baseline",
+      "documents": 5,
+      "raw_candidates": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "unresolved": 0,
+      "distinct_works": 0,
+      "evidence_path": "outputs/task2/runs/20261023T212308Z_57dc5d39_baseline/evidence.jsonl"
+    },
+    {
+      "variant": "improved",
+      "run_id": "20261023T212308Z_57dc5d39_improved",
+      "documents": 5,
+      "raw_candidates": 5,
+      "accepted": 5,
+      "rejected": 0,
+      "unresolved": 0,
+      "distinct_works": 4,
+      "evidence_path": "outputs/task2/runs/20261023T212308Z_57dc5d39_improved/evidence.jsonl"
+    }
+  ],
+  "graph_import_performed": false,
+  "only_changed_component": "Adaptation cue vocabulary; extraction object boundaries, guards, registry, movie matches and scoring policy are fixed.",
+  "limitations": "Pilot development snippets only; candidate counts are not precision, recall or F1. No held-out human annotations or graph imports in this step."
+}

@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "instructor_confirmation": "pending",
+  "total_films": 25,
+  "development_films": 15,
+  "evaluation_films": 10,
+  "evaluation_passages": 30,
+  "selection": "Complete rendered body paragraphs only, 20-250 words, excluding infoboxes, lists, quote blocks and long embedded quotations. Development: first eligible lead. Evaluation: first eligible lead, first Plot, first Production; if a named section is absent, next eligible non-reference/non-cast body paragraph. No cue-based selection or truncation.",
+  "comparison": "Only adaptation-cue vocabulary changes. Guards, candidate spans, matching registry, movie snapshot and scoring policy are identical.",
+  "entity_task": "Exact typed mention detection for Movie and literary-novel Work. Include named titles, clear descriptive noun phrases and clear Movie/Work coreference. Annotate all eligible mentions, not only detector outputs. Exclude people, fictional characters, poems, nonfiction, series as such and other non-novel objects.",
+  "spans": "Python Unicode code points, start inclusive/end exclusive. Minimal full referential noun phrase including identifying title/year/author modifiers; exclude trailing casting/plot/screenplay clauses. Named titles include their actual displayed title text. Pronouns only when a film or novel referent is clear.",
+  "prediction_adapter": "Cue endpoints are mention predictions; metadata-only names are excluded. Explicit novel signal or resolved novel identity is required for Work. Locally negated/hypothetical mentions may still be entities. Positive unlinked relations require accepted decisions or novel-supported work-identity ambiguity; ambiguous movie subjects/relative-film clauses do not assert relations.",
+  "entity_metrics": "Micro precision/recall/F1 with exact document, type and mention offsets; also report Movie/Work separately.",
+  "relation_metrics": "Primary relations metrics require BASED_ON direction, exact typed endpoint mentions and correct resolved canonical IDs. Unlinked endpoint-span text_relations metrics are an additional diagnostic. References with unresolved IDs are excluded only from grounded relation scoring, with exclusion counts reported.",
+  "matching_metrics": "Correct, incorrect-resolved, unresolved-checked and all checked predicted mentions. A resolved prediction without a matching gold span is incorrect. Gold spans with uncertain identity are excluded from matching accuracy and counted. Also report total predicted unresolved mentions and reference identity coverage.",
+  "zero_denominator_policy": "Precision/recall/F1 and matching accuracy use 0.0 for zero denominators in completed scoring only. Pending annotations produce null metrics, never synthetic zeros.",
+  "independence": "Split by film and source article. No evaluation-text-driven tuning or registry additions. Human annotation is blinded to predictions; source and movie metadata remain available. A future method change requires new independent hold-out data.",
+  "review": "Every document requires actual human reviewer, timestamp and approved annotation_method=human. Blank arrays are not reference labels until explicitly reviewed. Do not relabel machine output as human gold.",
+  "provenance": "Archive untouched raw detector output, decisions, entity/relation predictions and checksums before human correction. Snapshot each completed human gold version on scoring.",
+  "sampling_limitations": "Purposive 25-film coursework sample, one publisher, not representative of all movies. Existing five development documents remain short excerpts. Teacher confirmation of scale/sample/materials is pending."
+}

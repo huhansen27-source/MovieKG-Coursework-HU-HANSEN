@@ -1,0 +1,94 @@
+{
+  "recorded_at_utc": "2026-11-06T21:01:41.200205+00:00",
+  "status": "automatic_development_runs_complete_not_final_evaluation",
+  "development_films": 30,
+  "complete_paragraphs": 90,
+  "retained_excerpt_documents": 6,
+  "total_documents": 96,
+  "newly_collected_paragraphs": 35,
+  "registry_works": 24,
+  "results": [
+    {
+      "variant": "baseline",
+      "run_id": "20261106T210027Z_c2281c07_baseline",
+      "documents": 96,
+      "raw_candidates": 25,
+      "accepted": 7,
+      "rejected": 0,
+      "unresolved": 18,
+      "distinct_works": 7,
+      "evidence_path": "outputs/task2/expansion50/automatic_development_complete/runs/20261106T210027Z_c2281c07_baseline/evidence.jsonl",
+      "replay_verification": {
+        "run_id": "20261106T210027Z_c2281c07_baseline",
+        "variant": "baseline",
+        "hashes_valid": true,
+        "exact_raw_replay": true,
+        "exact_evidence_replay": true,
+        "span_validation": true,
+        "decision_files_valid": true,
+        "decision_counts": {
+          "accepted": 7,
+          "rejected": 0,
+          "unresolved": 18
+        },
+        "candidates": 25,
+        "accepted": 7,
+        "graph_or_model_calls_during_replay": 0
+      },
+      "distinct_accepted_pairs": 7,
+      "positive_seed_pair_overlap": 4,
+      "positive_seed_pairs": 13,
+      "nonaccepted_reasons": {
+        "explicit_subject_does_not_match_article_movie": 3,
+        "work_identity_or_novel_type_not_supported": 14,
+        "relative_clause_may_describe_other_film": 1
+      }
+    },
+    {
+      "variant": "improved",
+      "run_id": "20261106T210027Z_c2281c07_improved",
+      "documents": 96,
+      "raw_candidates": 47,
+      "accepted": 18,
+      "rejected": 1,
+      "unresolved": 28,
+      "distinct_works": 11,
+      "evidence_path": "outputs/task2/expansion50/automatic_development_complete/runs/20261106T210027Z_c2281c07_improved/evidence.jsonl",
+      "replay_verification": {
+        "run_id": "20261106T210027Z_c2281c07_improved",
+        "variant": "improved",
+        "hashes_valid": true,
+        "exact_raw_replay": true,
+        "exact_evidence_replay": true,
+        "span_validation": true,
+        "decision_files_valid": true,
+        "decision_counts": {
+          "accepted": 18,
+          "rejected": 1,
+          "unresolved": 28
+        },
+        "candidates": 47,
+        "accepted": 18,
+        "graph_or_model_calls_during_replay": 0
+      },
+      "distinct_accepted_pairs": 12,
+      "positive_seed_pair_overlap": 4,
+      "positive_seed_pairs": 13,
+      "nonaccepted_reasons": {
+        "explicit_subject_does_not_match_article_movie": 5,
+        "work_identity_or_novel_type_not_supported": 22,
+        "relative_clause_may_describe_other_film": 1,
+        "hypothetical_adaptation": 1
+      }
+    }
+  ],
+  "precision_recall_f1": null,
+  "metrics_status": "No exhaustive human development gold; candidate counts and seed overlap are not accuracy metrics.",
+  "graph_import_performed": false,
+  "llm_calls": 0,
+  "new_evaluation_texts_accessed": false,
+  "original_frozen_inputs_and_predictions_unchanged": true,
+  "sampling_caveats": "The 15 newly added development films retain previously reviewed paragraph selections with no retained body links; the 15 original development films use structural completion with links. Cohort sampling and link availability differ; development counts are not independent accuracy estimates.",
+  "body_links": "Preserved for historical and newly collected original-film paragraphs; absent in reviewed-workbook text. No links reconstructed.",
+  "inherited_runner_limitations_note": "The unchanged historical runner emits a generic pilot-development-snippets label. This companion report records the actual 90 complete paragraphs and 6 excerpts; it does not reinterpret these as held-out data."
+}

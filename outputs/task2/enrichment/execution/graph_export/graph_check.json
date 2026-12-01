@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-10-24T11:28:20.318612+00:00",
+  "passed": true,
+  "counts": {
+    "Movie": 123293,
+    "Person": 745175,
+    "PARTICIPATED_IN": 1538570,
+    "Work": 7,
+    "BASED_ON": 8
+  },
+  "unique_pairs": 8,
+  "evidence_ids_valid": true,
+  "required_properties_valid": true,
+  "all_new_nodes_connected": true,
+  "task1_source_quality_exceptions": "Unchanged; see Task 1 audit."
+}

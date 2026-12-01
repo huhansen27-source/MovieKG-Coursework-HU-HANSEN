@@ -1,0 +1,351 @@
+{
+  "status": "complete",
+  "films": 30,
+  "complete_paragraphs": 90,
+  "excerpt_documents": 6,
+  "total_documents": 96,
+  "newly_collected_documents": 35,
+  "inventory": [
+    {
+      "movie_id": "tt1160419",
+      "title": "Dune: Part One",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 1
+    },
+    {
+      "movie_id": "tt15239678",
+      "title": "Dune: Part Two",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 1
+    },
+    {
+      "movie_id": "tt6571548",
+      "title": "The White Tiger",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 1
+    },
+    {
+      "movie_id": "tt7846844",
+      "title": "Enola Holmes",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 1
+    },
+    {
+      "movie_id": "tt14138650",
+      "title": "The Pale Blue Eye",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 1
+    },
+    {
+      "movie_id": "tt9214832",
+      "title": "Emma.",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt2235695",
+      "title": "Rebecca",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt6878306",
+      "title": "News of the World",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt4244994",
+      "title": "The Last Duel",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt9243804",
+      "title": "The Green Knight",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt9288822",
+      "title": "The Wonder",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt9411972",
+      "title": "Where the Crawdads Sing",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt7405458",
+      "title": "A Man Called Otto",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt1016150",
+      "title": "All Quiet on the Western Front",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt15679400",
+      "title": "Knock at the Cabin",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt4593060",
+      "title": "Pinocchio",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 1
+    },
+    {
+      "movie_id": "tt1488589",
+      "title": "Guillermo del Toro's Pinocchio",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt20215234",
+      "title": "Conclave",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt23055660",
+      "title": "Nickel Boys",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt11097384",
+      "title": "Spaceman",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt29623480",
+      "title": "The Wild Robot",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt12299608",
+      "title": "Mickey 17",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt0899043",
+      "title": "The Amateur",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt18108824",
+      "title": "The Friend",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt29114029",
+      "title": "The Tearsmith",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt1312221",
+      "title": "Frankenstein",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt10374610",
+      "title": "The Long Walk",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt12001534",
+      "title": "The Thursday Murder Club",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt30988739",
+      "title": "Black Bag",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    },
+    {
+      "movie_id": "tt16311594",
+      "title": "F1: The Movie",
+      "complete_paragraphs": 3,
+      "excerpt_documents": 0
+    }
+  ],
+  "collection_receipts": [
+    {
+      "movie_id": "tt1160419",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Dune_(2021_film)&oldid=1380568702",
+      "added_document_ids": [
+        "doc:sha256:80ee1c362c4d8e9ba40a21204c33ebc19c4d131a6e827f636136a820707ac1a9",
+        "doc:sha256:6ba70ac66882a80c4f332ab0a2c906ac07574fd3eb2c98c5c128e18e79e9c970",
+        "doc:sha256:c6cf6b54b986f52924ed85aa1182e2fa25d17a54ce58af6f534cabd940108a5f"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt1160419_1380568702.json",
+      "retrieved_at_utc": "2026-11-06T20:57:33.125108+00:00"
+    },
+    {
+      "movie_id": "tt15239678",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Dune:_Part_Two&oldid=1380719911",
+      "added_document_ids": [
+        "doc:sha256:ee3a526bf3c76adc332f6ce2a348b1b8d1a85ab027f10a62fa9b19016e08332a",
+        "doc:sha256:54d3213d8f9fde4536c42798564054f72bb2bc7bd91b0df0f35a8ecb9e6e82bd",
+        "doc:sha256:73de3d9079eff09f2aa4fc855da47c9210c3db820f71f7a8d3c38c12d5aa7639"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt15239678_1380719911.json",
+      "retrieved_at_utc": "2026-11-06T20:57:43.800116+00:00"
+    },
+    {
+      "movie_id": "tt6571548",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The_White_Tiger_(2021_film)&oldid=1379136852",
+      "added_document_ids": [
+        "doc:sha256:4f446095a1991ed6e9356a6e9a665d2e02e4be2ffe87ba0da7ebac7058d2ff4f",
+        "doc:sha256:50cb2dfd3a6e552054de3e24eda449b1d27bdaa134ae547bc68c7127015c4d2f",
+        "doc:sha256:620373cae152c5664a5c7166eb06cc2f1494aacab05eef8891e815a1ba7b0ab5"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt6571548_1379136852.json",
+      "retrieved_at_utc": "2026-11-06T20:57:50.236991+00:00"
+    },
+    {
+      "movie_id": "tt7846844",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Enola_Holmes_(film)&oldid=1381147107",
+      "added_document_ids": [
+        "doc:sha256:072ca88b6f974bfd231a59f07fa599a48505be0a49104b35923cbd06a3af81c8",
+        "doc:sha256:088622ff87d36951480885e290be3bccd9b40e78eaa2e23297da50fee6d4dca6",
+        "doc:sha256:797fbf92d3a98c74a2e18c0f096efd87fe4eb8356bd873a1f32c69f710255a74"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt7846844_1381147107.json",
+      "retrieved_at_utc": "2026-11-06T20:57:55.870963+00:00"
+    },
+    {
+      "movie_id": "tt14138650",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The_Pale_Blue_Eye&oldid=1381311390",
+      "added_document_ids": [
+        "doc:sha256:81386c2afc39ce92ae7e5af1f9e29c41707bb418c18e4d31251eebb4a7eb8326",
+        "doc:sha256:b86a9c4ff56956cd7555786aebfe65415d2d99a26a5dbc245a1b509152d6422a",
+        "doc:sha256:bfa2950a2485d385f2e372d3739ca27a042065b410998fe5385542249fa90d6b"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt14138650_1381311390.json",
+      "retrieved_at_utc": "2026-11-06T20:58:00.977044+00:00"
+    },
+    {
+      "movie_id": "tt9214832",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Emma+%282020+film%29&oldid=1381585941",
+      "added_document_ids": [
+        "doc:sha256:66e0f568016c21f8c9ee4ccab73fd8e2166686b2b8784a5229032498a5ef5e02",
+        "doc:sha256:05df822af3ce0628d8f21b9966b1d08de6fc0e5e9a3744bffdd37003e25ef778"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt9214832_1381585941.json",
+      "retrieved_at_utc": "2026-11-06T20:58:05.801039+00:00"
+    },
+    {
+      "movie_id": "tt2235695",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Rebecca+%282020+film%29&oldid=1374004684",
+      "added_document_ids": [
+        "doc:sha256:72fbe488a1b3a4c3c8e0998504cc1af87d3b6527a5f7b92c2eac9c5066739583",
+        "doc:sha256:6513700199574e314f95f17cf3796bbf44a6976e5f8806dcc839ebdbd5dd5170"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt2235695_1374004684.json",
+      "retrieved_at_utc": "2026-11-06T20:58:11.148236+00:00"
+    },
+    {
+      "movie_id": "tt6878306",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=News+of+the+World+%28film%29&oldid=1378167863",
+      "added_document_ids": [
+        "doc:sha256:ef03c21aa46c81ef3a6d7b6573eb6260684876b01c7fe90ee74481bc9b6e7e83",
+        "doc:sha256:2e7c60e3074762001f7120bd4e3368eaf870c7890f31a2fbaad526d0bd272fea"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt6878306_1378167863.json",
+      "retrieved_at_utc": "2026-11-06T20:58:16.118736+00:00"
+    },
+    {
+      "movie_id": "tt4244994",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Last+Duel+%282021+film%29&oldid=1381473408",
+      "added_document_ids": [
+        "doc:sha256:a9bbbb3db07a62677458b275cd1aa03c1ee70b580603f9ec1a694e795d99cd00",
+        "doc:sha256:fde9bf2dc9141b1bc4b1b23256113d5be1908b013124a688db0ba3dec68d964d"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt4244994_1381473408.json",
+      "retrieved_at_utc": "2026-11-06T20:58:22.631029+00:00"
+    },
+    {
+      "movie_id": "tt9243804",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Green+Knight+%28film%29&oldid=1380909321",
+      "added_document_ids": [
+        "doc:sha256:52e7ec3fb512f374f18bd9ae817e97516debf9e996ed449ed5677308754d49a5",
+        "doc:sha256:4c2376971e5180d86053bf774c6117a4fa4ab2f9d8ced824708bd51a549aae4f"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt9243804_1380909321.json",
+      "retrieved_at_utc": "2026-11-06T20:58:27.861884+00:00"
+    },
+    {
+      "movie_id": "tt9288822",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=The+Wonder+%28film%29&oldid=1374005102",
+      "added_document_ids": [
+        "doc:sha256:e1d4fb37878cd0c72019816638a656498ca5d350ebb2b5ef39d4030d9d9d8433",
+        "doc:sha256:ebefc057a7fd3b66bb6aefb1fd23eebfab4b5770328e4074f0a16cc419c6688f"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt9288822_1374005102.json",
+      "retrieved_at_utc": "2026-11-06T20:58:32.958725+00:00"
+    },
+    {
+      "movie_id": "tt9411972",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Where+the+Crawdads+Sing+%28film%29&oldid=1374235443",
+      "added_document_ids": [
+        "doc:sha256:d45efc0d253c370a8e5ddc096b106f43dc6cf5276d1de251a02d4dc380c3e487",
+        "doc:sha256:e12c669607d3bab7606751af8f5a3bd6931cf81e3fdd6590979f8804321abfb4"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt9411972_1374235443.json",
+      "retrieved_at_utc": "2026-11-06T20:58:38.983147+00:00"
+    },
+    {
+      "movie_id": "tt7405458",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=A+Man+Called+Otto&oldid=1377016174",
+      "added_document_ids": [
+        "doc:sha256:55e63d1d9ddf29eca381b9ee7b1433ec16dc2bf7c49c4cfe41063244a1f41aae",
+        "doc:sha256:ebca9e43a5e2025485004ace1f3d5b091b2d1d9de7925a9118e1116de5460eba"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt7405458_1377016174.json",
+      "retrieved_at_utc": "2026-11-06T20:58:44.026047+00:00"
+    },
+    {
+      "movie_id": "tt1016150",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=All+Quiet+on+the+Western+Front+%282022+film%29&oldid=1380212508",
+      "added_document_ids": [
+        "doc:sha256:8c9495e4081bdb1935c05c7842f87d7ff8a085af3e61e78f5c36fb24b102a7f1",
+        "doc:sha256:acdc1eb5fc32f63f673af1dff32623dbd53f5b215864b2043d077b08023669e3"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt1016150_1380212508.json",
+      "retrieved_at_utc": "2026-11-06T20:58:49.991334+00:00"
+    },
+    {
+      "movie_id": "tt15679400",
+      "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Knock+at+the+Cabin&oldid=1381286225",
+      "added_document_ids": [
+        "doc:sha256:9744e4f3dfa4ce382b5bb82dbee74a54c7b8c86716710699820ad79d17b02835",
+        "doc:sha256:3ae6b621b3bb0bc959c3f53ef0af1537e0d785ccef0e44b3ba17dc47f7fc604c"
+      ],
+      "source_cache": "data/raw/expansion50/development/source_cache/tt15679400_1381286225.json",
+      "retrieved_at_utc": "2026-11-06T21:00:20.224686+00:00"
+    }
+  ],
+  "errors": [],
+  "evaluation_texts_accessed": false,
+  "graph_writes": false,
+  "caveat": "The 15 newly added development films retain previously reviewed paragraph selections with no retained body links; the 15 original development films use structural completion with links. Cohort sampling and link availability differ; development counts are not independent accuracy estimates."
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "document_id": "doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+    "movie_id": "tt10655524",
+    "movie_title": "It Ends with Us",
+    "movie_year": 2024,
+    "title": "It Ends with Us (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/It_Ends_with_Us_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=It+Ends+with+Us+%28film%29&oldid=1381383115",
+    "source_revision_id": "1381383115",
+    "retrieved_at_utc": "2026-11-07T08:47:24.873052+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "It Ends with Us is a 2024 American romantic drama film directed by Justin Baldoni and written by Christy Hall, based on the 2016 novel by Colleen Hoover. The film stars Blake Lively alongside Baldoni, Brandon Sklenar, Jenny Slate, and Hasan Minhaj. The story follows florist Lily Bloom (Lively), whose abusive relationship with neurosurgeon Ryle Kincaid (Baldoni) is compounded when her ex-boyfriend Atlas Corrigan (Sklenar) re-enters her life.\n",
+    "text_sha256": "25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt10655524_1.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Lead",
+        "source_locator": "eligible rendered paragraph 0",
+        "local_start": 0,
+        "local_end": 444
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "romantic drama film",
+        "target_url": "https://en.wikipedia.org/wiki/Romantic_drama_film",
+        "observed_target_title": "Romantic drama film"
+      },
+      {
+        "anchor_text": "Justin Baldoni",
+        "target_url": "https://en.wikipedia.org/wiki/Justin_Baldoni",
+        "observed_target_title": "Justin Baldoni"
+      },
+      {
+        "anchor_text": "Christy Hall",
+        "target_url": "https://en.wikipedia.org/wiki/Christy_Hall",
+        "observed_target_title": "Christy Hall"
+      },
+      {
+        "anchor_text": "the 2016 novel",
+        "target_url": "https://en.wikipedia.org/wiki/It_Ends_with_Us",
+        "observed_target_title": "It Ends with Us"
+      },
+      {
+        "anchor_text": "Colleen Hoover",
+        "target_url": "https://en.wikipedia.org/wiki/Colleen_Hoover",
+        "observed_target_title": "Colleen Hoover"
+      },
+      {
+        "anchor_text": "Blake Lively",
+        "target_url": "https://en.wikipedia.org/wiki/Blake_Lively",
+        "observed_target_title": "Blake Lively"
+      },
+      {
+        "anchor_text": "Brandon Sklenar",
+        "target_url": "https://en.wikipedia.org/wiki/Brandon_Sklenar",
+        "observed_target_title": "Brandon Sklenar"
+      },
+      {
+        "anchor_text": "Jenny Slate",
+        "target_url": "https://en.wikipedia.org/wiki/Jenny_Slate",
+        "observed_target_title": "Jenny Slate"
+      },
+      {
+        "anchor_text": "Hasan Minhaj",
+        "target_url": "https://en.wikipedia.org/wiki/Hasan_Minhaj",
+        "observed_target_title": "Hasan Minhaj"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt10655524"
+    ],
+    "source_api_response_sha256": "d6239465af56817213a5a5456f5e6ae379d05f4fa2b769fc714729464808bcd9",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:c70f3abf15f89d8b5494770ec51ffec120a49f83b459b9714bc8045eea77076e",
+    "movie_id": "tt10655524",
+    "movie_title": "It Ends with Us",
+    "movie_year": 2024,
+    "title": "It Ends with Us (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/It_Ends_with_Us_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=It+Ends+with+Us+%28film%29&oldid=1381383115",
+    "source_revision_id": "1381383115",
+    "retrieved_at_utc": "2026-11-07T08:47:24.873052+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "Lily Bloom returns to her hometown of Plethora, Maine, to deliver a eulogy at her recently deceased father Andrew's funeral. From the podium, she announces that she will list five of her favorite things about him, then stands in silence before walking off.\n",
+    "text_sha256": "c70f3abf15f89d8b5494770ec51ffec120a49f83b459b9714bc8045eea77076e",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt10655524_2.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Plot",
+        "source_locator": "eligible rendered paragraph 2",
+        "local_start": 0,
+        "local_end": 256
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Maine",
+        "target_url": "https://en.wikipedia.org/wiki/Maine",
+        "observed_target_title": "Maine"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt10655524"
+    ],
+    "source_api_response_sha256": "d6239465af56817213a5a5456f5e6ae379d05f4fa2b769fc714729464808bcd9",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  },
+  {
+    "document_id": "doc:sha256:c4dcbcceec48c0614d372af32a66a9310dbfb6139fc370364f1295f23678fda1",
+    "movie_id": "tt10655524",
+    "movie_title": "It Ends with Us",
+    "movie_year": 2024,
+    "title": "It Ends with Us (film)",
+    "publisher": "Wikipedia",
+    "attribution": "Wikipedia contributors",
+    "source_url": "https://en.wikipedia.org/wiki/It_Ends_with_Us_(film)",
+    "source_revision_url": "https://en.wikipedia.org/w/index.php?title=It+Ends+with+Us+%28film%29&oldid=1381383115",
+    "source_revision_id": "1381383115",
+    "retrieved_at_utc": "2026-11-07T08:47:24.873052+00:00",
+    "retrieved_at": "2026-11-07",
+    "text": "In July 2019, Justin Baldoni optioned the novel for a film adaptation, to be produced through his Wayfarer Studios company. In January 2023, Blake Lively was cast in the role of Lily Bloom. Baldoni, who plays Ryle Kincaid, also signed on as director with Christy Hall adapting the script. In April 2023, Brandon Sklenar was cast to play the role of Atlas.\n",
+    "text_sha256": "c4dcbcceec48c0614d372af32a66a9310dbfb6139fc370364f1295f23678fda1",
+    "local_text_path": "outputs/task2/expansion50/fresh_evaluation_10/texts/tt10655524_3.txt",
+    "split": "evaluation",
+    "language": "en",
+    "content_scope": "one_complete_rendered_body_paragraph",
+    "source_passages": [
+      {
+        "section": "Production",
+        "source_locator": "eligible rendered paragraph 13",
+        "local_start": 0,
+        "local_end": 355
+      }
+    ],
+    "body_links": [
+      {
+        "anchor_text": "Justin Baldoni",
+        "target_url": "https://en.wikipedia.org/wiki/Justin_Baldoni",
+        "observed_target_title": "Justin Baldoni"
+      },
+      {
+        "anchor_text": "film adaptation",
+        "target_url": "https://en.wikipedia.org/wiki/Film_adaptation",
+        "observed_target_title": "Film adaptation"
+      },
+      {
+        "anchor_text": "Wayfarer Studios",
+        "target_url": "https://en.wikipedia.org/wiki/Wayfarer_Studios",
+        "observed_target_title": "Wayfarer Studios"
+      },
+      {
+        "anchor_text": "Blake Lively",
+        "target_url": "https://en.wikipedia.org/wiki/Blake_Lively",
+        "observed_target_title": "Blake Lively"
+      },
+      {
+        "anchor_text": "Brandon Sklenar",
+        "target_url": "https://en.wikipedia.org/wiki/Brandon_Sklenar",
+        "observed_target_title": "Brandon Sklenar"
+      }
+    ],
+    "observed_imdb_ids": [
+      "tt10655524"
+    ],
+    "source_api_response_sha256": "d6239465af56817213a5a5456f5e6ae379d05f4fa2b769fc714729464808bcd9",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Removed rendered citations/markup and normalized whitespace; complete paragraphs, no rewriting."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "replay_with_authorized_pinned_movie_csv": "passed",
+  "five_method_scores_match_archive": true,
+  "snapshot_in_package": false,
+  "live_rebuild_rerun_for_this_packaging": false,
+  "existing_v2_rebuild_evidence": "outputs/full_rebuild_v2/latest_run.json"
+}

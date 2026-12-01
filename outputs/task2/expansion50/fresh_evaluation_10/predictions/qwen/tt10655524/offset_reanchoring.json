@@ -1,0 +1,72 @@
+[
+  {
+    "document_id": "doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+    "original": [
+      0,
+      37
+    ],
+    "grounded": [
+      0,
+      15
+    ],
+    "text": "It Ends with Us",
+    "record_type": "entities",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+    "original": [
+      108,
+      123
+    ],
+    "grounded": [
+      129,
+      134
+    ],
+    "text": "novel",
+    "record_type": "entities",
+    "raw_index": 1
+  },
+  {
+    "document_id": "doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+    "original": [
+      93,
+      123
+    ],
+    "grounded": [
+      111,
+      152
+    ],
+    "text": "based on the 2016 novel by Colleen Hoover",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:25d3aaf7d930fe07946a35f6d35e1c4c6fecfc5cef161579ff836372cdcb22fc",
+    "original": [
+      93,
+      123
+    ],
+    "grounded": [
+      111,
+      152
+    ],
+    "text": "based on the 2016 novel by Colleen Hoover",
+    "record_type": "relations",
+    "raw_index": 0
+  },
+  {
+    "document_id": "doc:sha256:c4dcbcceec48c0614d372af32a66a9310dbfb6139fc370364f1295f23678fda1",
+    "original": [
+      56,
+      61
+    ],
+    "grounded": [
+      42,
+      47
+    ],
+    "text": "novel",
+    "record_type": "entities",
+    "raw_index": 0
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "document_id": "doc:sha256:ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+  "movie_id": "tt1160419",
+  "movie_title": "Dune: Part One",
+  "movie_year": 2021,
+  "source_url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+  "source_revision_url": "https://en.wikipedia.org/w/index.php?title=Dune_(2021_film)&oldid=1380568702",
+  "source_revision_id": "1380568702",
+  "title": "Dune (2021 film)",
+  "publisher": "Wikipedia",
+  "attribution": "Wikipedia contributors",
+  "retrieved_at": "2026-10-23",
+  "retrieved_at_utc": "2026-10-23T20:39:01.099135+00:00",
+  "retrieval_timestamp_scope": "Collection-session completion; not an HTTP modification timestamp.",
+  "local_text_path": "data/raw/texts/tt1160419.txt",
+  "text_sha256": "ec5c60ec430620e5c3bebb56c9c186d70120fa4f32011ac4075c0f6239b4ce94",
+  "text": "Dune: Part One\n\nIt is the first of a two-part adaptation of the 1965 novel by Frank Herbert\n",
+  "split": "development",
+  "language": "en",
+  "content_scope": "short_verbatim_body_excerpts_not_full_article",
+  "source_passages": [
+    {
+      "section": "Lead",
+      "source_locator": "opening paragraph, on-screen title",
+      "local_start": 0,
+      "local_end": 14
+    },
+    {
+      "section": "Lead",
+      "source_locator": "opening paragraph, adaptation clause",
+      "local_start": 16,
+      "local_end": 91
+    }
+  ],
+  "body_links": [
+    {
+      "anchor_text": "1965 novel",
+      "target_url": "https://en.wikipedia.org/wiki/Dune_(novel)",
+      "observed_target_title": "Dune (novel)"
+    }
+  ],
+  "access_notes": "Public article body accessed without sign-in or bypass. Original prose only; no images, infobox data or third-party quotation blocks copied.",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_guidance_url": "https://en.wikipedia.org/wiki/Wikipedia:Reusing_Wikipedia_content",
+  "attribution_notice": "Excerpted from the Wikipedia article \"Dune (2021 film)\" by Wikipedia contributors, available under CC BY-SA 4.0. Source: https://en.wikipedia.org/w/index.php?title=Dune_(2021_film)&oldid=1380568702",
+  "changes": "Selected exact prose substrings; removed rendered hyperlink markup; joined separate source spans with a blank line and added one final LF. No sentence rewriting or generated factual text."
+}
